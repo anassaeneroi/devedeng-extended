@@ -68,8 +68,11 @@ def compile_translations():
     except:
         pass
 
+try:
+    compile_translations()
+except:
+    print("Failed to generate the translations")
 
-compile_translations()
 try:
     if os.path.isfile('data/devede.1'):
         os.system("gzip -c data/devede.1 > data/devede.1.gz")
@@ -81,7 +84,7 @@ except:
 setup(
     name='devedeng',
 
-    version='4.11.0',
+    version='4.12.0',
 
     description='A video DVD creator',
     long_description="A program that allows to create video DVDs",

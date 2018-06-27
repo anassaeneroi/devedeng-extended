@@ -1,5 +1,8 @@
 # History of versions #
 
+* version 4.12.0 (2018-06-28)
+      * Now ensures that the audio bitrate is always a legal value
+
 * version 4.11.0 (2018-05-01)
       * Added support for XFBurn
       * Added experimental support for 16:9 menues
