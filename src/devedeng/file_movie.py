@@ -438,7 +438,7 @@ class file_movie(devedeng.interface_manager.interface_manager):
 
     def on_help_clicked(self, b):
 
-        help_file = devedeng.help.help("file.html")
+        devedeng.help.help("file.html")
 
     def properties(self):
 
