@@ -33,11 +33,9 @@ class opensave_window:
         builder.set_translation_domain(self.config.gettext_domain)
 
         if self.save:
-            builder.add_from_file(os.path.join(
-                self.config.glade, "wsave_project.ui"))
+            builder.add_from_file(os.path.join(self.config.glade, "wsave_project.ui"))
         else:
-            builder.add_from_file(os.path.join(
-                self.config.glade, "wopen_project.ui"))
+            builder.add_from_file(os.path.join(self.config.glade, "wopen_project.ui"))
         builder.connect_signals(self)
         w_window = builder.get_object("data_project")
         if current_file is not None:
