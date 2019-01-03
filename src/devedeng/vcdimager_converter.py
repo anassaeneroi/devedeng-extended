@@ -43,6 +43,8 @@ class vcdimager_converter(devedeng.executor.executor):
         else:
             self.command_var.append("svcd")
         for element in file_movies:
+            if element.element_type != "file_movie":
+                continue
             self.command_var.append(element.converted_filename)
         self.text = _("Creating CD image")
 
