@@ -64,7 +64,6 @@ class dvdauthor_converter(devedeng.executor.executor):
                 continue
             file_movies.append(element)
 
-        print(file_movies)
         xmlpath = os.path.join(movie_folder, "xml_data")
         xml_file_path = os.path.join(xmlpath, "dvdauthor.xml")
         datapath = os.path.join(movie_folder, "dvd_tree")

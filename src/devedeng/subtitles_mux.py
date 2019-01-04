@@ -60,7 +60,6 @@ class subtitles_mux(devedeng.executor.executor):
         out_xml.write(str(font_size))
         if subt_upper:
             out_xml.write('" bottom-margin="50')
-        print("Punto clave")
         out_xml.write('" fill-color="#%02X%02X%02X"' %
                       tuple([int(fill_color[i] * 255) for i in range(len(fill_color))]))
         out_xml.write(' outline-color="#%02X%02X%02X"' %
