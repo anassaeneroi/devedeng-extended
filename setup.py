@@ -84,7 +84,7 @@ except:
 setup(
     name='devedeng',
 
-    version='4.12.0',
+    version='4.12.99',
 
     description='A video DVD creator',
     long_description="A program that allows to create video DVDs",
