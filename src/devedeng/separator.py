@@ -29,7 +29,7 @@ class separator(devedeng.interface_manager.interface_manager):
     def __init__(self):
         self.element_type = "separator"
         devedeng.interface_manager.interface_manager.__init__(self)
-        self.add_toggle("page_jump", True)
+        self.add_toggle("page_jump", False)
         self.add_text("separator_name", _("Separator"))
 
     def set_name(self, new_name):
