@@ -165,7 +165,6 @@ class interface_manager(GObject.GObject):
 
         for key in self.interface_groups:
             obj = self.__dict__[key]
-            obj2 = eval("self."+key)
             builder.get_object(obj).set_active(True)
             callback = self.interface_groups[key][1]
             if (callback is not None):
