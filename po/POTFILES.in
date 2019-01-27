@@ -1,60 +1,60 @@
-src/devedeng/about.py
-src/devedeng/add_files.py
-src/devedeng/ask.py
-src/devedeng/ask_subtitles.py
-src/devedeng/avbase.py
-src/devedeng/avconv.py
-src/devedeng/avprobe.py
-src/devedeng/brasero.py
-src/devedeng/choose_disc_type.py
-src/devedeng/configuration_data.py
-src/devedeng/converter.py
-src/devedeng/create_disk_window.py
-src/devedeng/dvdauthor_converter.py
-src/devedeng/dvd_menu.py
-src/devedeng/end_job.py
-src/devedeng/error.py
-src/devedeng/executor.py
-src/devedeng/ffmpeg.py
-src/devedeng/ffprobe.py
-src/devedeng/file_copy.py
-src/devedeng/file_movie.py
-src/devedeng/genisoimage.py
-src/devedeng/help.py
-src/devedeng/__init__.py
-src/devedeng/interface_manager.py
-src/devedeng/k3b.py
-src/devedeng/message.py
-src/devedeng/mkisofs.py
-src/devedeng/mplayer.py
-src/devedeng/mpv.py
-src/devedeng/mux_dvd_menu.py
-src/devedeng/opensave.py
-src/devedeng/preview.py
-src/devedeng/project.py
-src/devedeng/runner.py
-src/devedeng/settings.py
-src/devedeng/shutdown.py
-src/devedeng/subtitles_mux.py
-src/devedeng/title.py
-src/devedeng/vcdimager_converter.py
-src/devedeng/vlc.py
-[type: gettext/glade]data/interface/wabout.ui
-[type: gettext/glade]data/interface/wadd_files.ui
-[type: gettext/glade]data/interface/wask_subtitles.ui
-[type: gettext/glade]data/interface/wask.ui
-[type: gettext/glade]data/interface/wcreate.ui
-[type: gettext/glade]data/interface/wdone.ui
-[type: gettext/glade]data/interface/werror.ui
-[type: gettext/glade]data/interface/wfile_properties.ui
-[type: gettext/glade]data/interface/wmain.ui
-[type: gettext/glade]data/interface/wmenu.ui
-[type: gettext/glade]data/interface/wmessage.ui
-[type: gettext/glade]data/interface/wneeded.ui
-[type: gettext/glade]data/interface/wopen_project.ui
-[type: gettext/glade]data/interface/wpreview.ui
-[type: gettext/glade]data/interface/wprogress.ui
-[type: gettext/glade]data/interface/wsave_project.ui
-[type: gettext/glade]data/interface/wselect_disk.ui
-[type: gettext/glade]data/interface/wsettings.ui
-[type: gettext/glade]data/interface/wtitle_properties.ui
+../src/devedeng/about.py
+../src/devedeng/add_files.py
+../src/devedeng/ask.py
+../src/devedeng/ask_subtitles.py
+../src/devedeng/avbase.py
+../src/devedeng/avconv.py
+../src/devedeng/avprobe.py
+../src/devedeng/brasero.py
+../src/devedeng/choose_disc_type.py
+../src/devedeng/configuration_data.py
+../src/devedeng/converter.py
+../src/devedeng/create_disk_window.py
+../src/devedeng/dvdauthor_converter.py
+../src/devedeng/dvd_menu.py
+../src/devedeng/end_job.py
+../src/devedeng/error.py
+../src/devedeng/executor.py
+../src/devedeng/ffmpeg.py
+../src/devedeng/ffprobe.py
+../src/devedeng/file_copy.py
+../src/devedeng/file_movie.py
+../src/devedeng/genisoimage.py
+../src/devedeng/help.py
+../src/devedeng/__init__.py
+../src/devedeng/interface_manager.py
+../src/devedeng/k3b.py
+../src/devedeng/message.py
+../src/devedeng/mkisofs.py
+../src/devedeng/mplayer.py
+../src/devedeng/mpv.py
+../src/devedeng/mux_dvd_menu.py
+../src/devedeng/opensave.py
+../src/devedeng/preview.py
+../src/devedeng/project.py
+../src/devedeng/runner.py
+../src/devedeng/settings.py
+../src/devedeng/shutdown.py
+../src/devedeng/subtitles_mux.py
+../src/devedeng/title.py
+../src/devedeng/vcdimager_converter.py
+../src/devedeng/vlc.py
+../data/interface/wabout.ui
+../data/interface/wadd_files.ui
+../data/interface/wask_subtitles.ui
+../data/interface/wask.ui
+../data/interface/wcreate.ui
+../data/interface/wdone.ui
+../data/interface/werror.ui
+../data/interface/wfile_properties.ui
+../data/interface/wmain.ui
+../data/interface/wmenu.ui
+../data/interface/wmessage.ui
+../data/interface/wneeded.ui
+../data/interface/wopen_project.ui
+../data/interface/wpreview.ui
+../data/interface/wprogress.ui
+../data/interface/wsave_project.ui
+../data/interface/wselect_disk.ui
+../data/interface/wsettings.ui
+../data/interface/wtitle_properties.ui
