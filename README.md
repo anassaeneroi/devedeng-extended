@@ -6,13 +6,11 @@ Devede NG is a rewrite of the Devede DVD disc authoring program. This new
 code has been written from scratch, and uses Python3 and Gtk3. It is also
 cleaner, which will allow to add new features in the future.
 
-
 ## INSTALLING DEVEDE NG ##
 
 Just type:
 
-	sudo ./setup.py install
-
+    sudo ./setup.py install
 
 ## USING DEVEDE NG ##
 
@@ -34,7 +32,6 @@ The current visible changes are quite small in number:
 * Allows to choose the subtitle colors
 * Allows to choose between MP2 and AC3 audio for menus
 
-
 ## THINGS TO DO ##
 
 Some of the future ideas to add to Devede NG are, without an specific order:
@@ -43,7 +40,6 @@ Some of the future ideas to add to Devede NG are, without an specific order:
 * add more output formats
 * allow to replace the movie's audio track with one or several MP3 or OGG audio files
 * preview of a converted menu
-
 
 ## CONTACTING THE AUTHOR ##
 

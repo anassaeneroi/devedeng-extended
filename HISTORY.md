@@ -1,5 +1,8 @@
 # History of versions #
 
+* version 4.13.0 (2019-01-27)
+      * Allows to add separators in the menu, to group videos in pages
+
 * version 4.12.0 (2018-06-28)
       * Now ensures that the audio bitrate is always a legal value
 
