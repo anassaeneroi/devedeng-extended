@@ -1,5 +1,10 @@
 # History of versions #
 
+* version 4.15.0 (2019-07-21)
+  * Fixed a bug when using "set multiproperties"
+  * Now sets the ISO label to the menu title (when defined)
+  * Removed country code in localization where is not needed
+
 * version 4.14.0 (2019-02-04)
   * Moved the configuration file inside XDG_CONFIG_HOME
 
