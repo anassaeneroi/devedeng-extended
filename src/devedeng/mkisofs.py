@@ -51,16 +51,21 @@ class mkisofs(devedeng.executor.executor):
         devedeng.executor.executor.__init__(self)
         self.config = devedeng.configuration_data.configuration.get_config()
 
-    def create_iso(self, path, name):
+    def create_iso(self, path, name, title):
 
         filesystem_path = os.path.join(path, "dvd_tree")
         final_path = os.path.join(path, name + ".iso")
+
+        if title == "":
+            final_title = "DVDVIDEO"
+        else:
+            final_title = title.upper().replace(" ", "_")[:31]
 
         self.command_var = []
         self.command_var.append("mkisofs")
         self.command_var.append("-dvd-video")
         self.command_var.append("-V")
-        self.command_var.append("DVDVIDEO")
+        self.command_var.append(final_title)
         self.command_var.append("-v")
         self.command_var.append("-udf")
         self.command_var.append("-o")

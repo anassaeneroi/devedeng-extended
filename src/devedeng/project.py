@@ -579,7 +579,10 @@ class devede_project:
 
             cv = devedeng.converter.converter.get_converter()
             isocreator = cv.get_mkiso()()
-            isocreator.create_iso(data.path, data.name)
+            title = self.menu.title_text
+            if title is None:
+                title = ""
+            isocreator.create_iso(data.path, data.name, title.strip())
             isocreator.add_dependency(dvdauthor)
             run_window.add_process(isocreator)
             self.disc_image_name = os.path.join(data.path, data.name + ".iso")
