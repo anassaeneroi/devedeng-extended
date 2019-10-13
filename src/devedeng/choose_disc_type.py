@@ -42,6 +42,7 @@ class choose_disc_type(GObject.GObject):
         svcd = True
         divx = True
         mkv = True
+        hevc = True
         analizers, players, converters, menuers, burners, mkiso = self.cv.get_needed_programs()
 
         if (analizers is not None) or (converters is not None):
@@ -51,6 +52,7 @@ class choose_disc_type(GObject.GObject):
             svcd = False
             divx = False
             mkv = False
+            hevc = False
 
         if menuers is not None:
             dvd = False
@@ -82,6 +84,8 @@ class choose_disc_type(GObject.GObject):
             divx = False
         if self.cv.discs.count("mkv") == 0:
             mkv = False
+        if self.cv.discs.count("hevc") == 0:
+            hevc = False
 
         builder.get_object("button_dvd").set_sensitive(dvd)
         builder.get_object("button_vcd").set_sensitive(vcd)
@@ -89,6 +93,7 @@ class choose_disc_type(GObject.GObject):
         builder.get_object("button_cvd").set_sensitive(cvd)
         builder.get_object("button_divx").set_sensitive(divx)
         builder.get_object("button_mkv").set_sensitive(mkv)
+        builder.get_object("button_hevc").set_sensitive(hevc)
 
         self.wask_window.show_all()
 
@@ -132,6 +137,10 @@ class choose_disc_type(GObject.GObject):
     def on_button_mkv_clicked(self, b):
 
         self.set_type("mkv")
+
+    def on_button_hevc_clicked(self, b):
+
+        self.set_type("hevc")
 
     def on_help_clicked(self, b):
 

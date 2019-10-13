@@ -140,7 +140,7 @@ class devede_project:
         self.set_interface_status(None)
 
         # Set the default disc size
-        if (self.disc_type == "dvd") or (self.disc_type == "mkv"):
+        if (self.disc_type == "dvd") or (self.disc_type == "mkv") or (self.disc_type == "hevc"):
             self.wdisc_size.set_active(1)  # 4.7 GB DVD
         else:
             self.wdisc_size.set_active(3)  # 700 MB CD
@@ -368,7 +368,7 @@ class devede_project:
             max_bps_base = devede_project.divx_max_bps_base.copy()
             min_bps = devede_project.divx_min_bps
             max_total = devede_project.divx_max_total
-        elif (self.disc_type == "mkv"):
+        elif (self.disc_type == "mkv") or (self.disc_type == "hevc"):
             max_bps_base = devede_project.mkv_max_bps_base.copy()
             min_bps = devede_project.mkv_min_bps
             max_total = devede_project.mkv_max_total
@@ -468,7 +468,7 @@ class devede_project:
         elif (self.disc_type == "dvd"):
             minvrate = 400
             maxvrate = 8500
-        elif (self.disc_type == "divx") or (self.disc_type == "mkv"):
+        elif (self.disc_type == "divx") or (self.disc_type == "mkv") or (self.disc_type == "hevc"):
             minvrate = 300
             maxvrate = 6000
         else:
@@ -551,7 +551,7 @@ class devede_project:
         counter = 0
         if self.disc_type == "divx":
             extension = "avi"
-        elif self.disc_type == "mkv":
+        elif (self.disc_type == "mkv") or (self.disc_type == "hevc"):
             extension = "mkv"
         else:
             extension = "mpg"
