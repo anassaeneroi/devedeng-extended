@@ -1,5 +1,9 @@
 # History of versions #
 
+* version 4.16.0 (2019-10-13)
+  * Added support for creating HEVC video in Matroska files
+  * Changed distribution permissions to GPLv3 only
+
 * version 4.15.0 (2019-07-21)
   * Fixed a bug when using "set multiproperties"
   * Now sets the ISO label to the menu title (when defined)
