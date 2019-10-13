@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: DeVeDe 3.12.2 (win32)\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-05-20 12:55+0200\n"
+"POT-Creation-Date: 2019-10-13 22:07+0200\n"
 "PO-Revision-Date: 2010-01-25 09:08+0300\n"
 "Last-Translator: Stamatis H. Stamatellos <ydatografida@gmail.com>\n"
 "Language-Team: Ydatografida <ydatografida@gmail.com>\n"
@@ -21,1299 +21,1215 @@ msgstr ""
 "X-Poedit-Language: Greek\n"
 "X-Poedit-Country: GREECE\n"
 
-#: ../devede_bincue.py:39
-msgid "Creating BIN/CUE files"
-msgstr "Δημιουργία BIN/CUE αρχείων"
+#: ../src/devedeng/add_files.py:44
+msgid "Video files"
+msgstr "Αρχεία βίντεο"
 
-#: ../devede_bincue.py:56
-msgid ""
-"Failed to create the BIN/CUE files\n"
-"Maybe you ran out of disk space"
+#: ../src/devedeng/add_files.py:49 ../src/devedeng/ask_subtitles.py:92
+#: ../src/devedeng/dvd_menu.py:146 ../src/devedeng/dvd_menu.py:158
+#: ../src/devedeng/opensave.py:48
+msgid "All files"
+msgstr "Όλα τα αρχεία"
+
+#: ../src/devedeng/ask_subtitles.py:81
+#, fuzzy
+msgid "Subtitle files"
+msgstr "Υπότιτλοι "
+
+#: ../src/devedeng/avconv.py:114 ../src/devedeng/ffmpeg.py:114
+#, python-format
+msgid "Converting %(X)s (pass 2)"
 msgstr ""
-"Αποτυχία δημιουργίας BIN/CUE αρχείων\n"
-"Πιθανόν δεν έχετε αρκετό χώρο στο δίσκο"
 
-#: ../devede_bincue.py:77
-msgid "Creating ISO file"
-msgstr "Δημιουργία ISO αρχείων"
-
-#: ../devede_bincue.py:82
-msgid ""
-"Failed to create the ISO image\n"
-"Maybe you ran out of disk space"
+#: ../src/devedeng/avconv.py:117 ../src/devedeng/ffmpeg.py:117
+#, python-format
+msgid "Converting %(X)s (pass 1)"
 msgstr ""
-"Αποτυχία δημιουργίας ISO αρχείων\n"
-"Πιθανόν δεν έχετε αρκετό χώρο στο δίσκο"
 
-#: ../devede_convert.py:147
+#: ../src/devedeng/avconv.py:127
+#, python-format
+msgid "Converting %(X)s"
+msgstr ""
+
+#: ../src/devedeng/avconv.py:507
+#, fuzzy, python-format
+msgid "Creating menu %(X)d"
+msgstr "Δημιουργία μενού %(menu_number)d"
+
+#: ../src/devedeng/choose_disc_type.py:156
+#: ../src/devedeng/choose_disc_type.py:167
+#: ../src/devedeng/choose_disc_type.py:183
+#: ../src/devedeng/choose_disc_type.py:194
+#: ../src/devedeng/choose_disc_type.py:205
+#: ../src/devedeng/choose_disc_type.py:215
+#: ../src/devedeng/choose_disc_type.py:221
+#: ../src/devedeng/choose_disc_type.py:227
+#, python-format
+msgid "\t%(program_name)s (not installed)\n"
+msgstr ""
+
+#: ../src/devedeng/choose_disc_type.py:159
+#: ../src/devedeng/choose_disc_type.py:170
+#: ../src/devedeng/choose_disc_type.py:186
+#: ../src/devedeng/choose_disc_type.py:197
+#: ../src/devedeng/choose_disc_type.py:208
+#: ../src/devedeng/choose_disc_type.py:218
+#: ../src/devedeng/choose_disc_type.py:224
+#: ../src/devedeng/choose_disc_type.py:230
+#, python-format
+msgid "\t%(program_name)s (installed)\n"
+msgstr ""
+
+#: ../src/devedeng/choose_disc_type.py:161
 #, python-format
 msgid ""
-"Insuficient free space. To create this disc\n"
-"%(total)d MBytes are needed, but only %(free)d MBytes are available."
+"Movie identifiers (install at least one of these):\n"
+"\n"
+"%(program_list)s\n"
 msgstr ""
-"Ανεπαρκής ελεύθερος χώρος. Γιά τη δημιουργία δίσκου\n"
-"%(total)d MBytes απαιτούνται, αλλά μόνο %(free)d MBytes είναι διαθέσιμα."
 
-#: ../devede_convert.py:275 ../devede_subtitles.py:75
-#: ../devede_subtitles.py:92 ../devede_xml_menu.py:138
-#: ../devede_xml_menu.py:489 ../devede_xml_menu.py:497
-#: ../devede_xml_menu.py:501 ../devede_xml_menu.py:505
-msgid ""
-"Failed to write to the destination directory.\n"
-"Check that you have privileges and free space there."
-msgstr ""
-"Αποτυχία εγγραφής στο κατάλογο προορισμού.\n"
-"Ελέγξτε άν έχετε τα απαραίτιτα δικαιώματα και αρκετό ελεύθερο χώρο."
-
-#: ../devede_convert.py:376
+#: ../src/devedeng/choose_disc_type.py:172
 #, python-format
 msgid ""
-"The file or folder\n"
+"Movie players (install at least one of these):\n"
 "\n"
-"%(folder)s\n"
-"\n"
-"already exists. If you continue, it will be deleted."
+"%(program_list)s\n"
 msgstr ""
-"Το αρχείο ή ο φάκελος\n"
-"\n"
-"%(folder)s\n"
-"\n"
-"υπάρχει ήδη. Αν συνεχίσετε, αυτό θα διαγράφει."
 
-#: ../devede_convert.py:472
-msgid "Unknown error"
-msgstr "Άγνωστο σφάλμα"
+#: ../src/devedeng/choose_disc_type.py:188
+#, python-format
+msgid ""
+"Movie Converters (install at least one of these):\n"
+"\n"
+"%(program_list)s\n"
+msgstr ""
 
-#: ../devede_dvd.py:36
-msgid "Creating DVD tree structure"
+#: ../src/devedeng/choose_disc_type.py:200
+#, python-format
+msgid ""
+"CD/DVD burners (install at least one of these):\n"
+"\n"
+"%(program_list)s\n"
+msgstr ""
+
+#: ../src/devedeng/choose_disc_type.py:210
+#, python-format
+msgid ""
+"ISO creators (install at least one of these):\n"
+"\n"
+"%(program_list)s\n"
+msgstr ""
+
+#: ../src/devedeng/choose_disc_type.py:233
+#, python-format
+msgid ""
+"Other programs:\n"
+"\n"
+"%(program_list)s\n"
+msgstr ""
+
+#: ../src/devedeng/dvdauthor_converter.py:48
+#, fuzzy
+msgid "Creating DVD structure"
 msgstr "Δημιουργία δομής DVD"
 
-#: ../devede_dvd.py:42
-msgid ""
-"Failed to create the DVD tree\n"
-"Maybe you ran out of disk space"
+#: ../src/devedeng/dvd_menu.py:51 ../src/devedeng/dvd_menu.py:418
+msgid "Play all"
 msgstr ""
-"Αποτυχία δημιουργίας της δομης του DVD\n"
-"Πιθανόν δεν έχετε αρκετό ελεύθερο χώρο στο δίσκο."
 
-#: ../devede_dvdmenu.py:228 ../devede_loadsave.py:212
-msgid "The menu soundtrack seems damaged. Using the default silent soundtrack."
+#: ../src/devedeng/dvd_menu.py:93
+msgid "The selected file is a video, not an audio file"
 msgstr ""
-"Το αρχείο soundtrack του μένού υπέστη ζημιά. Θα χρησιμοποιήσει βουβό μενού."
 
-#: ../devede_dvdmenu.py:402 ../devede_xml_menu.py:493
-msgid ""
-"Can't find the menu background.\n"
-"Check the menu options."
+#: ../src/devedeng/dvd_menu.py:93 ../src/devedeng/dvd_menu.py:96
+msgid "Error"
+msgstr "Σφάλμα"
+
+#: ../src/devedeng/dvd_menu.py:96
+#, fuzzy
+msgid "The selected file is not an audio file"
+msgstr "Το εν λόγω αρχείο δεν είναι αρχείο ήχου."
+
+#: ../src/devedeng/dvd_menu.py:141
+#, fuzzy
+msgid "Picture files"
+msgstr "Αρχεία βίντεο"
+
+#: ../src/devedeng/dvd_menu.py:153
+#, fuzzy
+msgid "Sound files"
+msgstr "Αρχεία βίντεο"
+
+#: ../src/devedeng/dvd_menu.py:409
+#, python-brace-format
+msgid "Page {0} of {1}"
 msgstr ""
-"Αποτυχία εύρεσης του υποβάθρου μενού.\n"
-"Ελέξτε τις ρυθμίσεις μενού."
 
-#: ../devede_loadsave.py:78
-msgid "Can't open the file."
+#: ../src/devedeng/dvd_menu.py:416
+msgid "Play_all"
+msgstr ""
+
+#: ../src/devedeng/file_copy.py:31
+#, fuzzy, python-format
+msgid "Copying file %(X)s"
+msgstr "Αντιγραφή αρχείου"
+
+#: ../src/devedeng/genisoimage.py:73 ../src/devedeng/mkisofs.py:73
+#, fuzzy
+msgid "Creating ISO image"
+msgstr "Δημιουργία ISO αρχείων"
+
+#: ../src/devedeng/help.py:37
+#, fuzzy
+msgid "Can't open the help files."
 msgstr "Αδυναμία ανοίγματος αρχείου."
 
-#: ../devede_loadsave.py:85 ../devede_loadsave.py:90
-msgid "That file doesn't contain a disc structure."
-msgstr "Αυτό το αρχείο δεν περιέχει δομή δίσκου."
-
-#: ../devede_loadsave.py:99
-msgid "That file doesn't contain a DeVeDe structure."
-msgstr "Αυτό το αρχείο δεν περιέχει δομή DeVeDe."
-
-#: ../devede_loadsave.py:165
-msgid ""
-"Can't find the following movie files. Please, add them and try to load the "
-"disc structure again.\n"
+#: ../src/devedeng/mux_dvd_menu.py:34
+#, python-format
+msgid "Mixing menu %(X)d"
 msgstr ""
-"Αδυναμία εύρεσης των παρακάτω αρχείων ταινίας. Παρακαλώ, προσθέστε τα και "
-"προσπαθήστε να επαναδημιουργήσετε τη δομή του δίσκου.\n"
 
-#: ../devede_loadsave.py:175
-msgid ""
-"Can't find the menu background. I'll open the disc structure anyway with the "
-"default menu background, so don't forget to fix it before creating the disc."
+#: ../src/devedeng/opensave.py:44
+msgid "DevedeNG projects"
 msgstr ""
-"Αδυναμία εύρεσης εικόνας φόντου για το μενού. Παρόλα αυτά θα η δομή δίσκου "
-"θα χρησιμοποιήσει τη προεπιλεγμένη εικόνα φόντου για το μενού, οπότε μην "
-"ξεχάσετε να το επιδιορθώσετε πριν τη δημιουργία δίσκου."
 
-#: ../devede_loadsave.py:190
-msgid ""
-"Can't find the menu soundtrack file. I'll open the disc structure anyway "
-"with a silent soundtrack, so don't forget to fix it before creating the disc."
+#: ../src/devedeng/project.py:231
+msgid "Abort the current DVD and exit?"
+msgstr "Διακοπη των εργασιων δημιουργίας δίσκου και έξοδος;"
+
+#: ../src/devedeng/project.py:231
+msgid "Exit DeVeDe"
+msgstr "Έξοδος από DeVeDe"
+
+#: ../src/devedeng/project.py:285 ../src/devedeng/project.py:738
+msgid "In menu"
 msgstr ""
-"Αδυναμία εύρεσης αρχείου soundtrack για το μενού. Παρόλα αυτά η δομή δίσκου "
-"θα χρησιμοποιήσει βουβό μενού, οπότε μην ξεχάσετε να το επιδιορθώσετε πριν "
-"τη δημιουργία δίσκου."
 
-#: ../devede_loadsave.py:282
-msgid "No filename"
-msgstr "Χωρίς όνομα αρχείου"
-
-#: ../devede_loadsave.py:334
-msgid "Can't save the file."
-msgstr "Αδυναμία αποθήκευσης αρχείου."
-
-#: ../devede_main.py:345
-msgid ""
-"Too many videos for this disc size.\n"
-"Please, select a bigger disc type or remove some videos."
+#: ../src/devedeng/project.py:287
+msgid "The following files could not be added:"
 msgstr ""
-"Πάρα πολλά αρχεία βίντεο για το συγκεκριμένο μέγεθος δίσκου.\n"
-"Παρακαλώ, επιλέξτε δίσκο μεγαλύτερης χωρητικότητας ή αφαιρέστε μερικά αρχεία "
-"βίντεο."
 
-#: ../devede_main.py:406
-msgid ""
-"Some files weren't video files.\n"
-"None added."
+#: ../src/devedeng/project.py:288 ../src/devedeng/project.py:746
+msgid "Error while adding files"
 msgstr ""
-"Κάποια από τα αρχεία δεν είναι αρχεία βίντεο.\n"
-"Τίποτε δεν προστέθηκε."
 
-#: ../devede_main.py:455
+#: ../src/devedeng/project.py:299
+#, python-format
+msgid "The file <b>%(X)s</b> <i>(%(Y)s)</i> will be removed."
+msgstr ""
+
+#: ../src/devedeng/project.py:299
+#, fuzzy
+msgid "Delete file"
+msgstr "Διαγραφή τίτλου"
+
+#: ../src/devedeng/project.py:499
+#, python-format
+msgid "The limit for this format is %(l)d files, but your project has %(h)d."
+msgstr ""
+
+#: ../src/devedeng/project.py:499
+msgid "Too many files in the project"
+msgstr ""
+
+#: ../src/devedeng/project.py:508
 #, python-format
 msgid ""
-"Your project contains %(X)d movie files, but the maximum is %(MAX)d. Please, "
-"remove some files and try again."
+"The selected folder already exists. To create the project, Devede must "
+"delete it.\n"
+"If you continue, the folder\n"
+"\n"
+" <b>%s</b>\n"
+"\n"
+" and all its contents <b>will be deleted</b>. Continue?"
 msgstr ""
-"Το έργο σας περιέχει %(X)d αρχεία ταινίας, όμως το μέγιστο είναι %(MAX)d. "
-"Παρακαλώ, αφαίρέστε ορισμένα αρχεία και προσπαθήστε ξανά."
 
-#: ../devede_main.py:892
-msgid "no chapters"
-msgstr "δεν υπάρχουν κεφάλαια"
+#: ../src/devedeng/project.py:508
+#, fuzzy
+msgid "Delete folder"
+msgstr "Διαγραφή τίτλου"
 
-#: ../devede_main.py:952
-msgid "Unsaved disc structure"
-msgstr "Μη αποθηκευμένη δομή δίσκου"
+#: ../src/devedeng/project.py:643
+msgid "Close current project and start a fresh one?"
+msgstr ""
 
-#: ../devede_main.py:1020
+#: ../src/devedeng/project.py:643
+msgid "New project"
+msgstr ""
+
+#: ../src/devedeng/project.py:678
+msgid "The file already exists. Overwrite it?"
+msgstr ""
+
+#: ../src/devedeng/project.py:678
+msgid "The file already exists"
+msgstr ""
+
+#: ../src/devedeng/project.py:744 ../src/devedeng/project.py:766
+msgid "Page jump"
+msgstr ""
+
+#: ../src/devedeng/project.py:746
+msgid "The following files in the project could not be added again:"
+msgstr ""
+
+#: ../src/devedeng/runner.py:90 ../src/devedeng/runner.py:91
+#, fuzzy
+msgid "Cancel the current job?"
+msgstr "Ακύρωση έργου;"
+
+#: ../src/devedeng/settings.py:45 ../src/devedeng/settings.py:63
+msgid "Use all cores"
+msgstr ""
+
+#: ../src/devedeng/settings.py:50
+#, python-format
+msgid "Use %(X)d core"
+msgid_plural "Use %(X)d cores"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../src/devedeng/settings.py:57
+#, python-format
+msgid "Use all except %(X)d core"
+msgid_plural "Use all except %(X)d cores"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../src/devedeng/settings.py:128
+msgid "No discs supported"
+msgstr ""
+
+#: ../src/devedeng/subtitles_mux.py:43
+#, fuzzy, python-format
+msgid "Adding %(L)s subtitles to %(X)s"
+msgstr "Προσθήκη υπότιτλων σε"
+
+#: ../src/devedeng/title.py:32
 #, python-format
 msgid "Title %(X)d"
 msgstr "Τίτλος %(X)d"
 
-#: ../devede_newfiles.py:486
-msgid "Subtitle"
-msgstr "Υπότιτλοι "
-
-#: ../devede_newfiles.py:489
-msgid "Codepage"
-msgstr "Κωδικοποίηση χαρακτήρων"
-
-#: ../devede_newfiles.py:492
-msgid "Language"
-msgstr "Γλώσσα"
-
-#: ../devede_newfiles.py:566
-msgid "Video files"
-msgstr "Αρχεία βίντεο"
-
-#: ../devede_newfiles.py:573
-msgid "All files"
-msgstr "Όλα τα αρχεία"
-
-#. it's not a video file
-#. it's not a multimedia file
-#: ../devede_newfiles.py:920
-msgid "File doesn't seem to be a video file."
-msgstr "Το εν λόγω αρχείο δεν είναι αρχείο βίντεο."
-
-#: ../devede_newfiles.py:922
-msgid "File seems to be an audio file."
-msgstr "Το εν λόγω αρχείο δεν είναι αρχείο ήχου."
-
-#: ../devede_newfiles.py:1045
-msgid "Please, add only one file each time."
-msgstr "Παρακαλώ, προσθέστε μόνο ένα αρχείο κάθε φορά."
-
-#: ../devede_newfiles.py:1058
-msgid "Please, add a movie file before adding subtitles."
-msgstr ""
-"Παρακαλώ, προσθέστε το αρχείο της ταινίας πρίν από τη προσθήκη των υπότιτλων."
-
-#: ../devede_subtitles.py:61
-msgid "Adding subtitles to"
-msgstr "Προσθήκη υπότιτλων σε"
-
-#: ../devede_subtitles.py:186 ../devede_subtitles.py:197
-msgid ""
-"Conversion failed.\n"
-"It seems a bug of SPUMUX."
-msgstr ""
-"Η μετατροπή απέτυχε.\n"
-"Πιθανό σφάλμα του SPUMUX."
-
-#: ../devede_video_convert.py:90
-msgid ""
-"File copy failed\n"
-"Maybe you ran out of disk space?"
-msgstr ""
-"Απέτυχε η αντιγραφή αρχείου\n"
-"Πιθανόν δεν έχετε επαρκή ελεύθερο χώρο."
-
-#: ../devede_video_convert.py:92
-msgid "Copying the file"
-msgstr "Αντιγραφή αρχείου"
-
-#: ../devede_video_convert.py:94 ../devede_video_convert.py:124
-msgid "Creating preview"
-msgstr "Δημιουργία προεπισκόπισης"
-
-#: ../devede_video_convert.py:121
-#, python-format
-msgid ""
-"Converting files from title %(title_number)s (pass %(pass_number)s)\n"
-"\n"
-"%(file_name)s"
-msgstr ""
-"Μετατροπή αρχείων από τίτλο %(title_number)s (pass %(pass_number)s)\n"
-"\n"
-"%(file_name)s"
-
-#: ../devede_video_convert.py:534
-msgid ""
-"Conversion failed.\n"
-"It seems a bug of Mencoder."
-msgstr ""
-"Η μετατροπή απέτυχε.\n"
-"Πιθανό σφάλμα του Mencoder."
-
-#: ../devede_video_convert.py:536
-msgid "Also check the extra params passed to Mencoder for syntax errors."
-msgstr ""
-"Επίσης, ελέγξτε για συντακτικά λάθη στις πρόσθετες παραμέτρους που "
-"διαβιβάστηκαν από το Mencoder."
-
-#: ../devede_video_convert.py:569
-msgid ""
-"Conversion failed\n"
-"Maybe you ran out of disk space?"
-msgstr ""
-"Η μετατροπή απέτυχε\n"
-"Πιθανόν δεν έχετε επαρκή ελεύθερο χώρο."
-
-#: ../devede_xml_menu.py:42
-msgid "Failed to create the menues."
-msgstr "Απέτυχε η δημιουργία των μενού."
-
-#: ../devede_xml_menu.py:118 ../devede_xml_menu.py:509
-msgid "Menu generation failed."
-msgstr "Απέτυχε η δημιουργία μενού."
-
-#: ../devede_xml_menu.py:125 ../devede_xml_menu.py:518
-msgid ""
-"Can't add the buttons to the menus.\n"
-"It seems a bug of SPUMUX."
-msgstr ""
-"Αδυναμία προσθήκης πλήκτρων επιλογής στα μενού.\n"
-"Πιθανό λάθος στο SPUMUX."
-
-#: ../devede_xml_menu.py:484
-#, python-format
-msgid "Creating menu %(menu_number)d"
-msgstr "Δημιουργία μενού %(menu_number)d"
-
-#: ../interface/wno_mp3lame.ui.h:1
-msgid ""
-"Your FFMPEG version is compiled\n"
-"without MP3LAME support, so\n"
-"Devede can't create DivX.\n"
-"\n"
-"Recompile your FFMPEG code, or\n"
-"install a version with MP3LAME\n"
-"support."
-msgstr ""
-
-#: ../interface/use_ffmpeg.ui.h:1
-msgid ""
-"This version of Devede allows to use FFMPEG instead\n"
-"of Mencoder for movie conversion. This code is still\n"
-"EXPERIMENTAL, but quite complete.\n"
-"\n"
-"If you see glitches in the video when using FFMPEG, try\n"
-"to disable the multicore support before filling a bug.\n"
-"\n"
-"To test this mode, active it in Edit->Preferences"
-msgstr ""
-
-#: ../interface/use_ffmpeg.ui.h:9
-msgid "Don't show this message at startup again"
-msgstr ""
-
-#: ../interface/settings.ui.h:1
-msgid "Erase temporary files"
-msgstr "Διαγραφή προσωρινών αρχείων"
-
-#: ../interface/settings.ui.h:2
-msgid "Use optimizations for multicore CPUs"
-msgstr "Βελτιστοποίηση λειτουργίας για χρήση σε πολυπύρηνους επεξεργαστές"
-
-#: ../interface/settings.ui.h:3
-msgid "Don't use hyperthreading"
-msgstr ""
-
-#: ../interface/settings.ui.h:4
-msgid "Use FFMPEG instead of Mencoder for videos"
-msgstr ""
-
-#: ../interface/settings.ui.h:5
-msgid "Use FFMPEG instead of Mencoder for menu"
-msgstr ""
-
-#: ../interface/settings.ui.h:6
-msgid "<b>Options</b>"
-msgstr "<b>Ρυθμίσεις</b>"
-
-#: ../interface/settings.ui.h:7
-msgid "Temporary files folder:"
-msgstr "Φάκελος προσωρινών αρχείων:"
-
-#: ../interface/settings.ui.h:8
-msgid "Folder for temporary file"
-msgstr "Φάκελος για το προσωρινό αρχείο"
-
-#: ../interface/settings.ui.h:9
+#: ../src/devedeng/vcdimager_converter.py:48
 #, fuzzy
-msgid "<b>Folders</b>"
-msgstr "<b>Αρχεία</b>"
+msgid "Creating CD image"
+msgstr "Δημιουργία ISO αρχείων"
 
-#: ../interface/settings.ui.h:10
-msgid ""
-"AC3_FIXED workaround to fix discs without sound when using Mencoder beta"
-msgstr ""
+#~ msgid "Creating BIN/CUE files"
+#~ msgstr "Δημιουργία BIN/CUE αρχείων"
 
-#: ../interface/settings.ui.h:11
+#~ msgid ""
+#~ "Failed to create the BIN/CUE files\n"
+#~ "Maybe you ran out of disk space"
+#~ msgstr ""
+#~ "Αποτυχία δημιουργίας BIN/CUE αρχείων\n"
+#~ "Πιθανόν δεν έχετε αρκετό χώρο στο δίσκο"
+
+#~ msgid ""
+#~ "Failed to create the ISO image\n"
+#~ "Maybe you ran out of disk space"
+#~ msgstr ""
+#~ "Αποτυχία δημιουργίας ISO αρχείων\n"
+#~ "Πιθανόν δεν έχετε αρκετό χώρο στο δίσκο"
+
+#~ msgid ""
+#~ "Insuficient free space. To create this disc\n"
+#~ "%(total)d MBytes are needed, but only %(free)d MBytes are available."
+#~ msgstr ""
+#~ "Ανεπαρκής ελεύθερος χώρος. Γιά τη δημιουργία δίσκου\n"
+#~ "%(total)d MBytes απαιτούνται, αλλά μόνο %(free)d MBytes είναι διαθέσιμα."
+
+#~ msgid ""
+#~ "Failed to write to the destination directory.\n"
+#~ "Check that you have privileges and free space there."
+#~ msgstr ""
+#~ "Αποτυχία εγγραφής στο κατάλογο προορισμού.\n"
+#~ "Ελέγξτε άν έχετε τα απαραίτιτα δικαιώματα και αρκετό ελεύθερο χώρο."
+
+#~ msgid ""
+#~ "The file or folder\n"
+#~ "\n"
+#~ "%(folder)s\n"
+#~ "\n"
+#~ "already exists. If you continue, it will be deleted."
+#~ msgstr ""
+#~ "Το αρχείο ή ο φάκελος\n"
+#~ "\n"
+#~ "%(folder)s\n"
+#~ "\n"
+#~ "υπάρχει ήδη. Αν συνεχίσετε, αυτό θα διαγράφει."
+
+#~ msgid "Unknown error"
+#~ msgstr "Άγνωστο σφάλμα"
+
+#~ msgid ""
+#~ "Failed to create the DVD tree\n"
+#~ "Maybe you ran out of disk space"
+#~ msgstr ""
+#~ "Αποτυχία δημιουργίας της δομης του DVD\n"
+#~ "Πιθανόν δεν έχετε αρκετό ελεύθερο χώρο στο δίσκο."
+
+#~ msgid ""
+#~ "The menu soundtrack seems damaged. Using the default silent soundtrack."
+#~ msgstr ""
+#~ "Το αρχείο soundtrack του μένού υπέστη ζημιά. Θα χρησιμοποιήσει βουβό "
+#~ "μενού."
+
+#~ msgid ""
+#~ "Can't find the menu background.\n"
+#~ "Check the menu options."
+#~ msgstr ""
+#~ "Αποτυχία εύρεσης του υποβάθρου μενού.\n"
+#~ "Ελέξτε τις ρυθμίσεις μενού."
+
+#~ msgid "That file doesn't contain a disc structure."
+#~ msgstr "Αυτό το αρχείο δεν περιέχει δομή δίσκου."
+
+#~ msgid "That file doesn't contain a DeVeDe structure."
+#~ msgstr "Αυτό το αρχείο δεν περιέχει δομή DeVeDe."
+
+#~ msgid ""
+#~ "Can't find the following movie files. Please, add them and try to load "
+#~ "the disc structure again.\n"
+#~ msgstr ""
+#~ "Αδυναμία εύρεσης των παρακάτω αρχείων ταινίας. Παρακαλώ, προσθέστε τα και "
+#~ "προσπαθήστε να επαναδημιουργήσετε τη δομή του δίσκου.\n"
+
+#~ msgid ""
+#~ "Can't find the menu background. I'll open the disc structure anyway with "
+#~ "the default menu background, so don't forget to fix it before creating "
+#~ "the disc."
+#~ msgstr ""
+#~ "Αδυναμία εύρεσης εικόνας φόντου για το μενού. Παρόλα αυτά θα η δομή "
+#~ "δίσκου θα χρησιμοποιήσει τη προεπιλεγμένη εικόνα φόντου για το μενού, "
+#~ "οπότε μην ξεχάσετε να το επιδιορθώσετε πριν τη δημιουργία δίσκου."
+
+#~ msgid ""
+#~ "Can't find the menu soundtrack file. I'll open the disc structure anyway "
+#~ "with a silent soundtrack, so don't forget to fix it before creating the "
+#~ "disc."
+#~ msgstr ""
+#~ "Αδυναμία εύρεσης αρχείου soundtrack για το μενού. Παρόλα αυτά η δομή "
+#~ "δίσκου θα χρησιμοποιήσει βουβό μενού, οπότε μην ξεχάσετε να το "
+#~ "επιδιορθώσετε πριν τη δημιουργία δίσκου."
+
+#~ msgid "No filename"
+#~ msgstr "Χωρίς όνομα αρχείου"
+
+#~ msgid "Can't save the file."
+#~ msgstr "Αδυναμία αποθήκευσης αρχείου."
+
+#~ msgid ""
+#~ "Too many videos for this disc size.\n"
+#~ "Please, select a bigger disc type or remove some videos."
+#~ msgstr ""
+#~ "Πάρα πολλά αρχεία βίντεο για το συγκεκριμένο μέγεθος δίσκου.\n"
+#~ "Παρακαλώ, επιλέξτε δίσκο μεγαλύτερης χωρητικότητας ή αφαιρέστε μερικά "
+#~ "αρχεία βίντεο."
+
+#~ msgid ""
+#~ "Some files weren't video files.\n"
+#~ "None added."
+#~ msgstr ""
+#~ "Κάποια από τα αρχεία δεν είναι αρχεία βίντεο.\n"
+#~ "Τίποτε δεν προστέθηκε."
+
+#~ msgid ""
+#~ "Your project contains %(X)d movie files, but the maximum is %(MAX)d. "
+#~ "Please, remove some files and try again."
+#~ msgstr ""
+#~ "Το έργο σας περιέχει %(X)d αρχεία ταινίας, όμως το μέγιστο είναι %(MAX)d. "
+#~ "Παρακαλώ, αφαίρέστε ορισμένα αρχεία και προσπαθήστε ξανά."
+
+#~ msgid "no chapters"
+#~ msgstr "δεν υπάρχουν κεφάλαια"
+
+#~ msgid "Unsaved disc structure"
+#~ msgstr "Μη αποθηκευμένη δομή δίσκου"
+
+#~ msgid "Codepage"
+#~ msgstr "Κωδικοποίηση χαρακτήρων"
+
+#~ msgid "Language"
+#~ msgstr "Γλώσσα"
+
+#~ msgid "File doesn't seem to be a video file."
+#~ msgstr "Το εν λόγω αρχείο δεν είναι αρχείο βίντεο."
+
+#~ msgid "Please, add only one file each time."
+#~ msgstr "Παρακαλώ, προσθέστε μόνο ένα αρχείο κάθε φορά."
+
+#~ msgid "Please, add a movie file before adding subtitles."
+#~ msgstr ""
+#~ "Παρακαλώ, προσθέστε το αρχείο της ταινίας πρίν από τη προσθήκη των "
+#~ "υπότιτλων."
+
+#~ msgid ""
+#~ "Conversion failed.\n"
+#~ "It seems a bug of SPUMUX."
+#~ msgstr ""
+#~ "Η μετατροπή απέτυχε.\n"
+#~ "Πιθανό σφάλμα του SPUMUX."
+
+#~ msgid ""
+#~ "File copy failed\n"
+#~ "Maybe you ran out of disk space?"
+#~ msgstr ""
+#~ "Απέτυχε η αντιγραφή αρχείου\n"
+#~ "Πιθανόν δεν έχετε επαρκή ελεύθερο χώρο."
+
+#~ msgid "Creating preview"
+#~ msgstr "Δημιουργία προεπισκόπισης"
+
+#~ msgid ""
+#~ "Converting files from title %(title_number)s (pass %(pass_number)s)\n"
+#~ "\n"
+#~ "%(file_name)s"
+#~ msgstr ""
+#~ "Μετατροπή αρχείων από τίτλο %(title_number)s (pass %(pass_number)s)\n"
+#~ "\n"
+#~ "%(file_name)s"
+
+#~ msgid ""
+#~ "Conversion failed.\n"
+#~ "It seems a bug of Mencoder."
+#~ msgstr ""
+#~ "Η μετατροπή απέτυχε.\n"
+#~ "Πιθανό σφάλμα του Mencoder."
+
+#~ msgid "Also check the extra params passed to Mencoder for syntax errors."
+#~ msgstr ""
+#~ "Επίσης, ελέγξτε για συντακτικά λάθη στις πρόσθετες παραμέτρους που "
+#~ "διαβιβάστηκαν από το Mencoder."
+
+#~ msgid ""
+#~ "Conversion failed\n"
+#~ "Maybe you ran out of disk space?"
+#~ msgstr ""
+#~ "Η μετατροπή απέτυχε\n"
+#~ "Πιθανόν δεν έχετε επαρκή ελεύθερο χώρο."
+
+#~ msgid "Failed to create the menues."
+#~ msgstr "Απέτυχε η δημιουργία των μενού."
+
+#~ msgid "Menu generation failed."
+#~ msgstr "Απέτυχε η δημιουργία μενού."
+
+#~ msgid ""
+#~ "Can't add the buttons to the menus.\n"
+#~ "It seems a bug of SPUMUX."
+#~ msgstr ""
+#~ "Αδυναμία προσθήκης πλήκτρων επιλογής στα μενού.\n"
+#~ "Πιθανό λάθος στο SPUMUX."
+
+#~ msgid "Erase temporary files"
+#~ msgstr "Διαγραφή προσωρινών αρχείων"
+
+#~ msgid "Use optimizations for multicore CPUs"
+#~ msgstr "Βελτιστοποίηση λειτουργίας για χρήση σε πολυπύρηνους επεξεργαστές"
+
+#~ msgid "<b>Options</b>"
+#~ msgstr "<b>Ρυθμίσεις</b>"
+
+#~ msgid "Temporary files folder:"
+#~ msgstr "Φάκελος προσωρινών αρχείων:"
+
+#~ msgid "Folder for temporary file"
+#~ msgstr "Φάκελος για το προσωρινό αρχείο"
+
 #, fuzzy
-msgid "<b>Workarounds</b>"
-msgstr "<b>Περιστροφή</b>"
+#~ msgid "<b>Folders</b>"
+#~ msgstr "<b>Αρχεία</b>"
 
-#: ../interface/add_subtitle2.ui.h:1 ../interface/add_subtitle.ui.h:2
-msgid "File:"
-msgstr "Αρχείο:"
-
-#: ../interface/add_subtitle2.ui.h:2 ../interface/add_subtitle.ui.h:4
-msgid "Clear"
-msgstr "Καθαρός"
-
-#: ../interface/add_subtitle2.ui.h:3 ../interface/add_subtitle.ui.h:6
-msgid "Encoding:"
-msgstr "Κωδικοποίηση:"
-
-#: ../interface/add_subtitle2.ui.h:4 ../interface/add_subtitle.ui.h:5
-msgid "Language:"
-msgstr "Γλώσσα:"
-
-#: ../interface/add_subtitle2.ui.h:5 ../interface/add_subtitle.ui.h:7
-msgid "Put subtitles upper"
-msgstr "Τοποθέτηση υπότιτλων από πάνω"
-
-#: ../interface/add_subtitle.ui.h:1
-msgid "Add subtitles"
-msgstr "Προσθήκη υπότιτλων "
-
-#: ../interface/add_subtitle.ui.h:3
-msgid "Choose a file"
-msgstr "Επιλογή αρχείου"
-
-#: ../interface/waborted_dialog.ui.h:1
-msgid "Aborted. There can be temporary files at the destination directory."
-msgstr "Διεκόπη. Τα προσωρινά αρχεία ίσως παραμένουν στο φάκελο προορισμού."
-
-#: ../interface/wcancel_dialog.ui.h:1
-msgid "Exit DeVeDe"
-msgstr "Έξοδος από DeVeDe"
-
-#: ../interface/wcancel_dialog.ui.h:2
-msgid "Abort the current DVD and exit?"
-msgstr "Διακοπη των εργασιων δημιουργίας δίσκου και έξοδος;"
-
-#: ../interface/wcancel_job_dialog.ui.h:1
-msgid "Cancel job?"
-msgstr "Ακύρωση έργου;"
-
-#: ../interface/wdel_chapter_dialog.ui.h:1
-msgid "Delete chapter"
-msgstr "Διαγραφή κεφαλαίου"
-
-#: ../interface/wdel_chapter_dialog.ui.h:2
-msgid ""
-"You chose to delete this chapter and\n"
-"reorder the other ones:"
-msgstr ""
-"Επιλέξατε τη διαγραφή αυτού του κεφαλαίου και\n"
-"αναδιοργάνωση του άλλου:"
-
-#: ../interface/wdel_chapter_dialog.ui.h:4
-#: ../interface/wdel_title_dialog.ui.h:4
-msgid "Proceed?"
-msgstr "Να συνεχίσω;"
-
-#: ../interface/wdel_subtitle.ui.h:1
-msgid "Delete subtitle"
-msgstr "Διαγραφή υπότιτλων"
-
-#: ../interface/wdel_subtitle.ui.h:2
-msgid "Remove the selected subtitle file?"
-msgstr "Να αφαιρεθεί το επιλεγμένο αρχείο υποτίτλων;"
-
-#: ../interface/wdel_title_dialog.ui.h:1
-msgid "Delete title"
-msgstr "Διαγραφή τίτλου"
-
-#: ../interface/wdel_title_dialog.ui.h:2
-msgid ""
-"You chose to delete this title and\n"
-"reorder the other ones:"
-msgstr ""
-"Επιλέγετε τη διαγραφή αυτού του τίτλου και\n"
-"αναδιοργάνωση του άλλου:"
-
-#: ../interface/wdisk_type.ui.h:1
-msgid "Disc type selection"
-msgstr "Επιλογή του τύπου δίσκου"
-
-#: ../interface/wdisk_type.ui.h:2
-msgid "<b>Choose the disc type you want to create with DeVeDe</b>"
-msgstr ""
-"<b>Επιλέξτε τον τύπο του δίσκου που θέλετε να δημιουργήσετε με το DeVeDe</b>"
-
-#: ../interface/wdisk_type.ui.h:3
-msgid ""
-"<b>Video DVD</b>\n"
-"Creates a video DVD suitable for all DVD home players"
-msgstr ""
-"<b>Video DVD</b>\n"
-"Δημιουργία video DVD, συμβατού με όλους τους οικιακούς αναπαραγωγείς"
-
-#: ../interface/wdisk_type.ui.h:5
-msgid ""
-"<b>VideoCD</b>\n"
-"Creates a VideoCD, with a picture quality equivalent to VHS"
-msgstr ""
-"<b>VideoCD</b>\n"
-"Δημιουργία VideoCD, με ποιότητα εικόνας ισοδύναμης με VHS"
-
-#: ../interface/wdisk_type.ui.h:7
-msgid ""
-"<b>Super VideoCD</b>\n"
-"Creates a VideoCD with better picture quality"
-msgstr ""
-"<b>Super VideoCD</b>\n"
-"Δημιουργία VideoCD, με τη μέγιστη δυνατή ποιότητα εικόνας"
-
-#: ../interface/wdisk_type.ui.h:9
-msgid ""
-"<b>China VideoDisc</b>\n"
-"Another kind of Super VideoCD"
-msgstr ""
-"<b>China VideoDisc</b>\n"
-"Μία άλλη μορφή Super VideoCD"
-
-#: ../interface/wdisk_type.ui.h:11
-msgid ""
-"<b>DivX / MPEG-4</b>\n"
-"Creates files compliant with DivX home players"
-msgstr ""
-"<b>DivX / MPEG-4</b>\n"
-"Δημιουργία αρχείων συμβατών με οικιακό αναπαραγωγέα πολυμέσων DivX "
-
-#: ../interface/wempty_titles_dialog.ui.h:1
-msgid ""
-"Your DVD structure contains empty titles.\n"
-"Continue anyway?"
-msgstr ""
-"Η δομή του DVD σας περιέχει κενούς τίτλους.\n"
-"Παρόλα αυτά να συνεχιστει;"
-
-#. Means: "Burn the ISO image in a CD/DVD"
-#: ../interface/wend_dialog.ui.h:2
-msgctxt "Means:"
-msgid "Burn"
-msgstr ""
-
-#: ../interface/wend_dialog.ui.h:3
-msgid "Job done!"
-msgstr "Το έργο ολοκληρώθηκε!"
-
-#: ../interface/werase_dialog.ui.h:1
-msgid "Delete current disc structure?"
-msgstr "Διαγραφή της τρέχουσας δομής δίσκου;"
-
-#: ../interface/werase_dialog.ui.h:2
-msgid "Delete the current disc structure and start again?"
-msgstr "Διαγραφή της τρέχουσας δομής δίσκου και ξεκίνημα από την αρχή;"
-
-#: ../interface/werror_dialog.ui.h:1 ../interface/wprograms.ui.h:1
-msgid "Error"
-msgstr "Σφάλμα"
-
-#: ../interface/wfile.ui.h:1
-msgid "File properties"
-msgstr "Ιδιότητες αρχείου"
-
-#: ../interface/wfile.ui.h:2
-msgid "<b>File</b>"
-msgstr "<b>Αρχείο</b>"
-
-#: ../interface/wfile.ui.h:3 ../interface/wmain.ui.h:15
-msgid "Frames per second:"
-msgstr "Καρέ ανά δευτερόλεπτο:"
-
-#: ../interface/wfile.ui.h:4
-msgid "Original length (seconds):"
-msgstr "Αρχικό μήκος (δευτερόλεπτα):"
-
-#: ../interface/wfile.ui.h:5
-msgid "Original audio rate (Kbits/sec):"
-msgstr "Αρχικός ρυθμός ήχου (Kbits/sec):"
-
-#: ../interface/wfile.ui.h:6
-msgid "Original video rate (Kbits/sec):"
-msgstr "Αρχικός ρυθμός βίντεο (Kbits/sec):"
-
-#: ../interface/wfile.ui.h:7 ../interface/wmain.ui.h:20
-msgid "Original size (pixels):"
-msgstr "Αρχικό μέγεθος (εικονοστοιχεία):"
-
-#: ../interface/wfile.ui.h:8 ../interface/wmain.ui.h:16
-msgid "Final size (pixels):"
-msgstr "Τελικό μέγεθος (εικονοστοιχεία):"
-
-#: ../interface/wfile.ui.h:9
-msgid "Estimated final length (MBytes):"
-msgstr "Εκτιμώμενο τελικό μέγεθος (MBytes):"
-
-#: ../interface/wfile.ui.h:10 ../interface/wmain.ui.h:24
-msgid "<b>File info</b>"
-msgstr "<b>Πληροφορίες αρχείου</b>"
-
-#: ../interface/wfile.ui.h:11
-msgid "PAL/SECAM"
-msgstr "PAL/SECAM"
-
-#: ../interface/wfile.ui.h:12 ../interface/wmain.ui.h:31
-msgid "NTSC"
-msgstr "NTSC"
-
-#: ../interface/wfile.ui.h:13
-msgid "<b>Video format</b>"
-msgstr "<b>Μορφή βίντεο</b>"
-
-#: ../interface/wfile.ui.h:14
-msgid "Audio track:"
-msgstr "Κομμάτι ήχου:"
-
-#: ../interface/wfile.ui.h:15
-msgid "This video file has no audio tracks."
-msgstr "Το βίντεο αυτό δεν περιέχει κανένα κομμάτι ήχου"
-
-#: ../interface/wfile.ui.h:16
-msgid "<b>Audio tracks</b>"
-msgstr "<b>Κομμάτια ήχου</b>"
-
-#: ../interface/wfile.ui.h:17
-msgid "Reset"
-msgstr "Επαναφορά"
-
-#: ../interface/wfile.ui.h:19
-#, no-c-format
-msgid "Resets the volume to 100%"
-msgstr "Επαναφορά έντασης σε 100%"
-
-#: ../interface/wfile.ui.h:21
-#, no-c-format
-msgid "<b>Volume (%)</b>"
-msgstr "<b>Ένταση</b>"
-
-#: ../interface/wfile.ui.h:22
-msgid "Store full length"
-msgstr "Αποθήκευση πλήρους μεγέθους"
-
-#: ../interface/wfile.ui.h:23
-msgid "Store the first half"
-msgstr "Αποθήκευση πρώτου μισού"
-
-#: ../interface/wfile.ui.h:24
-msgid "Store the second half"
-msgstr "Αποθήκευση δεύτερου μισού"
-
-#: ../interface/wfile.ui.h:25
-msgid "<b>File split</b>"
-msgstr "<b>Τεμαχισμός αρχείου</b>"
-
-#: ../interface/wfile.ui.h:26
-msgid "Font size:"
-msgstr "Μέγεθος γραμμάτοσειράς:"
-
-#: ../interface/wfile.ui.h:27
-msgid "Force subtitles"
-msgstr "Ενίσχυση υπότιτλων "
-
-#: ../interface/wfile.ui.h:28
-msgid "DivX format doesn't support subtitles. Please, read the FAQ."
-msgstr ""
-"Η μορφή DivX δεν υποστηρίζει υπότιτλους. Παρακαλώ, διαβάστε την τεκμηρίωση."
-
-#: ../interface/wfile.ui.h:29
-msgid "<b>Subtitles</b>"
-msgstr "<b>Υπότιτλοι</b>"
-
-#: ../interface/wfile.ui.h:30
-msgid "<b>Video rate (Kbits/sec)</b>"
-msgstr "<b>Ρυθμός βίντεο (Kbits/sec)</b>"
-
-#: ../interface/wfile.ui.h:31
-msgid "<b>Audio rate (Kbits/sec)</b>"
-msgstr "<b>Ρυθμός ροής ήχου (Kbits/sec)</b>"
-
-#: ../interface/wfile.ui.h:32
-msgid "Split the file in chapters (for easy seeking)"
-msgstr "Τεμαχισμός αρχείου σε κεφάλαια (για εύκολη θέαση)"
-
-#: ../interface/wfile.ui.h:33
-msgid "Size (in minutes) for each chapter:"
-msgstr "Μέγεθος κάθε κεφαλαίου (σε λεπτά):"
-
-#: ../interface/wfile.ui.h:34
-msgid "<b>Division in chapters</b>"
-msgstr "<b>Διαίρεση σε κεφάλαια</b>"
-
-#: ../interface/wfile.ui.h:35
-msgid "General"
-msgstr "Γενικές"
-
-#: ../interface/wfile.ui.h:36
-msgid "352x240"
-msgstr "352x240"
-
-#: ../interface/wfile.ui.h:37
-msgid "Default"
-msgstr "Προεπιλογή"
-
-#: ../interface/wfile.ui.h:38
-msgid "352x480"
-msgstr "352x480"
-
-#: ../interface/wfile.ui.h:39
-msgid "480x480"
-msgstr "480x480"
-
-#: ../interface/wfile.ui.h:40
-msgid "720x480"
-msgstr "720x480"
-
-#: ../interface/wfile.ui.h:41
-msgid "704x480"
-msgstr "704x480"
-
-#: ../interface/wfile.ui.h:42
-msgid "1920x1080"
-msgstr "1920x1080"
-
-#: ../interface/wfile.ui.h:43
-msgid "1280x720"
-msgstr "1280x720"
-
-#: ../interface/wfile.ui.h:44
-msgid "160x128"
-msgstr "160x128"
-
-#: ../interface/wfile.ui.h:45
-msgid "<b>Final size</b>"
-msgstr "<b>Τελικό μέγεθος</b>"
-
-#: ../interface/wfile.ui.h:46
-msgid "4:3"
-msgstr "4:3"
-
-#: ../interface/wfile.ui.h:47
-msgid "16:9"
-msgstr "16:9"
-
-#: ../interface/wfile.ui.h:48
-msgid "<b>Aspect ratio</b>"
-msgstr "<b>Λόγος θέασης</b>"
-
-#: ../interface/wfile.ui.h:49
-msgid "Video format"
-msgstr "Μορφοποίηση βίντεο"
-
-#: ../interface/wfile.ui.h:50
-msgid "No rotation"
-msgstr "Χωρίς περιστροφή"
-
-#: ../interface/wfile.ui.h:51
-msgid "Rotate 180 degrees"
-msgstr "Περιστροφή 180 μοιρών"
-
-#: ../interface/wfile.ui.h:52
-msgid "Rotate 90 degrees clockwise"
-msgstr "Περιστροφή 90 μοιρών προς τα δεξιά"
-
-#: ../interface/wfile.ui.h:53
-msgid "Rotate 90 degrees counter-clockwise"
-msgstr "Περιστροφή 90 μοιρών προς τ' αριστερά"
-
-#: ../interface/wfile.ui.h:54
-msgid "<b>Rotation</b>"
-msgstr "<b>Περιστροφή</b>"
-
-#: ../interface/wfile.ui.h:55
-msgid "Horizontal mirror"
-msgstr "Οριζόντιος κατοπτρισμός"
-
-#: ../interface/wfile.ui.h:56
-msgid "Vertical mirror"
-msgstr "Κάθετος κατοπρισμός"
-
-#: ../interface/wfile.ui.h:57
-msgid "<b>Mirror</b>"
-msgstr "<b>Κατοπτρισμός</b>"
-
-#: ../interface/wfile.ui.h:58
-msgid "Swap fields"
-msgstr "Ανταλλαγή πεδίων"
-
-#: ../interface/wfile.ui.h:59
-msgid "<b>Field order</b>"
-msgstr "<b>Σειρά πεδίου</b>"
-
-#: ../interface/wfile.ui.h:60
-msgid "Add black bars"
-msgstr "Προσθήκη μαύρων λορίδων"
-
-#: ../interface/wfile.ui.h:61
-msgid "Scale picture"
-msgstr "Κλιμάκωση εικόνας"
-
-#: ../interface/wfile.ui.h:62
-msgid "<b>Scaling mode</b>"
-msgstr "<b>Κατάσταση κλιμάκωσης</b>"
-
-#: ../interface/wfile.ui.h:63
-msgid "Video options"
-msgstr "Επιλογές βίντεο"
-
-#: ../interface/wfile.ui.h:64
-msgid "Use MBCMP (faster)"
-msgstr "Χρήση του MBCMP (συντομότερο)"
-
-#: ../interface/wfile.ui.h:65
-msgid "Select MBD mode which needs the fewest bits"
-msgstr "Επιλογή λειτουργίας ΜΒD που απαιτεί τα λιγότερα bits"
-
-#: ../interface/wfile.ui.h:66
-msgid "Select the MBD mode which has the best rate distortion (better quality)"
-msgstr ""
-"Επιλογή λειτουργίας ΜΒD με καλύτερη παραμόρφωση ρυθμού (καλύτερη ποιότητα)"
-
-#: ../interface/wfile.ui.h:67
-msgid "Use Trellis Searched Quantization (better quality, slower conversion)"
-msgstr ""
-"Χρήση του Trellis Searched Quantization (καλύτερη ποιότητα, αργή μετατροπή)"
-
-#: ../interface/wfile.ui.h:68
 #, fuzzy
-msgid "<b>MacroBlock decision algorithm and Trellis searched quantization</b>"
-msgstr "<b>Αλγόριθμος MacroBlock decision</b>"
+#~ msgid "<b>Workarounds</b>"
+#~ msgstr "<b>Περιστροφή</b>"
 
-#: ../interface/wfile.ui.h:69
-msgid "Use dual pass encoding (better quality, much slower conversion)"
-msgstr "Κωδικοποίηση σε δύο περάσματα(καλύτερη ποιότητα, αργή μετατροπή)"
+#~ msgid "File:"
+#~ msgstr "Αρχείο:"
 
-#: ../interface/wfile.ui.h:70
-msgid "Turbo 1st pass"
-msgstr "Ενισχυμένο 1ο πέρασμα"
+#~ msgid "Clear"
+#~ msgstr "Καθαρός"
 
-#: ../interface/wfile.ui.h:71
-msgid "<b>Two pass encoding</b>"
-msgstr "<b>Κωδικοποίηση δύο σταδίων</b>"
+#~ msgid "Encoding:"
+#~ msgstr "Κωδικοποίηση:"
 
-#: ../interface/wfile.ui.h:72
-msgid "Median deinterlacing filter"
-msgstr "Μεσαίο φίλτρο απόπλεξης"
+#~ msgid "Language:"
+#~ msgstr "Γλώσσα:"
 
-#: ../interface/wfile.ui.h:73
-msgid "Don't deinterlace"
-msgstr "Να μη γίνει απόπλεξη"
+#~ msgid "Put subtitles upper"
+#~ msgstr "Τοποθέτηση υπότιτλων από πάνω"
 
-#: ../interface/wfile.ui.h:74
-msgid "YADIF deinterlacing filter"
-msgstr "YADIF φίλτρο απόπλεξης"
+#~ msgid "Add subtitles"
+#~ msgstr "Προσθήκη υπότιτλων "
 
-#: ../interface/wfile.ui.h:75
-msgid "FFMpeg deinterlacing filter"
-msgstr "FFMpeg φίλτρο απόπλεξης"
+#~ msgid "Choose a file"
+#~ msgstr "Επιλογή αρχείου"
 
-#: ../interface/wfile.ui.h:76
-msgid "Linear blend"
-msgstr "Γραμμική απόπλεξη"
+#~ msgid "Aborted. There can be temporary files at the destination directory."
+#~ msgstr "Διεκόπη. Τα προσωρινά αρχεία ίσως παραμένουν στο φάκελο προορισμού."
 
-#: ../interface/wfile.ui.h:77
-msgid "Lowpass5 deinterlacing filter"
-msgstr "Lowpass5 φίλτρο απόπλεξης"
+#~ msgid "Delete chapter"
+#~ msgstr "Διαγραφή κεφαλαίου"
 
-#: ../interface/wfile.ui.h:78
-msgid "<b>Deinterlacing</b>"
-msgstr "<b>Απόπλεξη</b>"
+#~ msgid ""
+#~ "You chose to delete this chapter and\n"
+#~ "reorder the other ones:"
+#~ msgstr ""
+#~ "Επιλέξατε τη διαγραφή αυτού του κεφαλαίου και\n"
+#~ "αναδιοργάνωση του άλλου:"
 
-#: ../interface/wfile.ui.h:79
-msgid "Quality"
-msgstr "Ποιότητα"
+#~ msgid "Proceed?"
+#~ msgstr "Να συνεχίσω;"
 
-#: ../interface/wfile.ui.h:80
-msgid "Audio delay (in seconds):"
-msgstr "Καθυστέρηση ήχου (σε δευτερολεπτα):"
+#~ msgid "Delete subtitle"
+#~ msgstr "Διαγραφή υπότιτλων"
 
-#: ../interface/wfile.ui.h:81
-msgid "Create DVD with 5.1 channel sound"
-msgstr "Δημιουργία DVD μέ ήχο 5.1 καναλιών"
+#~ msgid "Remove the selected subtitle file?"
+#~ msgstr "Να αφαιρεθεί το επιλεγμένο αρχείο υποτίτλων;"
 
-#: ../interface/wfile.ui.h:82
-msgid ""
-"This file already has AC3 sound (copy audio data instead of recompress it)"
-msgstr ""
-"Αυτό το αρχείο περιέχει ήδη AC3 ήχο (αντιγραφή των αρχείων ήχου και όχι "
-"επανασυμπίεση τους)"
+#~ msgid ""
+#~ "You chose to delete this title and\n"
+#~ "reorder the other ones:"
+#~ msgstr ""
+#~ "Επιλέγετε τη διαγραφή αυτού του τίτλου και\n"
+#~ "αναδιοργάνωση του άλλου:"
 
-#: ../interface/wfile.ui.h:83
-msgid "<b>Audio</b>"
-msgstr "<b>Ήχος</b>"
+#~ msgid "Disc type selection"
+#~ msgstr "Επιλογή του τύπου δίσκου"
 
-#: ../interface/wfile.ui.h:84
-msgid "Audio"
-msgstr "Ήχος"
+#~ msgid "<b>Choose the disc type you want to create with DeVeDe</b>"
+#~ msgstr ""
+#~ "<b>Επιλέξτε τον τύπο του δίσκου που θέλετε να δημιουργήσετε με το DeVeDe</"
+#~ "b>"
 
-#: ../interface/wfile.ui.h:85
-msgid "This file is already a DVD/xCD-suitable MPEG-PS file"
-msgstr "Αυτό το αρχείο είναι ήδη DVD/xCD-προσαρμόσιμο MPEG-PS αρχείο."
+#~ msgid ""
+#~ "<b>Video DVD</b>\n"
+#~ "Creates a video DVD suitable for all DVD home players"
+#~ msgstr ""
+#~ "<b>Video DVD</b>\n"
+#~ "Δημιουργία video DVD, συμβατού με όλους τους οικιακούς αναπαραγωγείς"
 
-#: ../interface/wfile.ui.h:86
-msgid "Repack audio and video without reencoding (useful for VOB files)"
-msgstr ""
-"Πακετάρισμα ήχου και εικόνας χωρίς επανακωδικοποίηση (χρήσιμο για VOB αρχεία)"
+#~ msgid ""
+#~ "<b>VideoCD</b>\n"
+#~ "Creates a VideoCD, with a picture quality equivalent to VHS"
+#~ msgstr ""
+#~ "<b>VideoCD</b>\n"
+#~ "Δημιουργία VideoCD, με ποιότητα εικόνας ισοδύναμης με VHS"
 
-#: ../interface/wfile.ui.h:87
-msgid "Use a GOP of 12 frames (improves compatibility)"
-msgstr "Χρήση του GOP των 12 καρέ (βελτίωση συμβατότητας)"
+#~ msgid ""
+#~ "<b>Super VideoCD</b>\n"
+#~ "Creates a VideoCD with better picture quality"
+#~ msgstr ""
+#~ "<b>Super VideoCD</b>\n"
+#~ "Δημιουργία VideoCD, με τη μέγιστη δυνατή ποιότητα εικόνας"
 
-#: ../interface/wfile.ui.h:88
-msgid "<b>Special</b>"
-msgstr "<b>Ειδικές</b>"
+#~ msgid ""
+#~ "<b>China VideoDisc</b>\n"
+#~ "Another kind of Super VideoCD"
+#~ msgstr ""
+#~ "<b>China VideoDisc</b>\n"
+#~ "Μία άλλη μορφή Super VideoCD"
 
-#: ../interface/wfile.ui.h:89
-msgid "Main (-X -Y)"
-msgstr "Κύριες (-X -Y)"
+#~ msgid ""
+#~ "<b>DivX / MPEG-4</b>\n"
+#~ "Creates files compliant with DivX home players"
+#~ msgstr ""
+#~ "<b>DivX / MPEG-4</b>\n"
+#~ "Δημιουργία αρχείων συμβατών με οικιακό αναπαραγωγέα πολυμέσων DivX "
 
-#: ../interface/wfile.ui.h:90
-msgid "-VF (X,Y)"
-msgstr "-VF (X,Y)"
+#~ msgid ""
+#~ "Your DVD structure contains empty titles.\n"
+#~ "Continue anyway?"
+#~ msgstr ""
+#~ "Η δομή του DVD σας περιέχει κενούς τίτλους.\n"
+#~ "Παρόλα αυτά να συνεχιστει;"
 
-#: ../interface/wfile.ui.h:91
-msgid "-LAVCOPTS (X:Y)"
-msgstr "-LAVCOPTS (X:Y)"
+#~ msgid "Job done!"
+#~ msgstr "Το έργο ολοκληρώθηκε!"
 
-#: ../interface/wfile.ui.h:92
-msgid "-LAMEOPTS (X:Y)"
-msgstr "-LAMEOPTS (X:Y)"
+#~ msgid "Delete current disc structure?"
+#~ msgstr "Διαγραφή της τρέχουσας δομής δίσκου;"
 
-#: ../interface/wfile.ui.h:93
+#~ msgid "Delete the current disc structure and start again?"
+#~ msgstr "Διαγραφή της τρέχουσας δομής δίσκου και ξεκίνημα από την αρχή;"
+
+#~ msgid "File properties"
+#~ msgstr "Ιδιότητες αρχείου"
+
+#~ msgid "<b>File</b>"
+#~ msgstr "<b>Αρχείο</b>"
+
+#~ msgid "Frames per second:"
+#~ msgstr "Καρέ ανά δευτερόλεπτο:"
+
+#~ msgid "Original length (seconds):"
+#~ msgstr "Αρχικό μήκος (δευτερόλεπτα):"
+
+#~ msgid "Original audio rate (Kbits/sec):"
+#~ msgstr "Αρχικός ρυθμός ήχου (Kbits/sec):"
+
+#~ msgid "Original video rate (Kbits/sec):"
+#~ msgstr "Αρχικός ρυθμός βίντεο (Kbits/sec):"
+
+#~ msgid "Original size (pixels):"
+#~ msgstr "Αρχικό μέγεθος (εικονοστοιχεία):"
+
+#~ msgid "Final size (pixels):"
+#~ msgstr "Τελικό μέγεθος (εικονοστοιχεία):"
+
+#~ msgid "Estimated final length (MBytes):"
+#~ msgstr "Εκτιμώμενο τελικό μέγεθος (MBytes):"
+
+#~ msgid "<b>File info</b>"
+#~ msgstr "<b>Πληροφορίες αρχείου</b>"
+
+#~ msgid "PAL/SECAM"
+#~ msgstr "PAL/SECAM"
+
+#~ msgid "NTSC"
+#~ msgstr "NTSC"
+
+#~ msgid "<b>Video format</b>"
+#~ msgstr "<b>Μορφή βίντεο</b>"
+
+#~ msgid "Audio track:"
+#~ msgstr "Κομμάτι ήχου:"
+
+#~ msgid "This video file has no audio tracks."
+#~ msgstr "Το βίντεο αυτό δεν περιέχει κανένα κομμάτι ήχου"
+
+#~ msgid "<b>Audio tracks</b>"
+#~ msgstr "<b>Κομμάτια ήχου</b>"
+
+#~ msgid "Reset"
+#~ msgstr "Επαναφορά"
+
+#~ msgid "Resets the volume to 100%"
+#~ msgstr "Επαναφορά έντασης σε 100%"
+
+#~ msgid "<b>Volume (%)</b>"
+#~ msgstr "<b>Ένταση</b>"
+
+#~ msgid "Store full length"
+#~ msgstr "Αποθήκευση πλήρους μεγέθους"
+
+#~ msgid "Store the first half"
+#~ msgstr "Αποθήκευση πρώτου μισού"
+
+#~ msgid "Store the second half"
+#~ msgstr "Αποθήκευση δεύτερου μισού"
+
+#~ msgid "<b>File split</b>"
+#~ msgstr "<b>Τεμαχισμός αρχείου</b>"
+
+#~ msgid "Font size:"
+#~ msgstr "Μέγεθος γραμμάτοσειράς:"
+
+#~ msgid "Force subtitles"
+#~ msgstr "Ενίσχυση υπότιτλων "
+
+#~ msgid "DivX format doesn't support subtitles. Please, read the FAQ."
+#~ msgstr ""
+#~ "Η μορφή DivX δεν υποστηρίζει υπότιτλους. Παρακαλώ, διαβάστε την "
+#~ "τεκμηρίωση."
+
+#~ msgid "<b>Subtitles</b>"
+#~ msgstr "<b>Υπότιτλοι</b>"
+
+#~ msgid "<b>Video rate (Kbits/sec)</b>"
+#~ msgstr "<b>Ρυθμός βίντεο (Kbits/sec)</b>"
+
+#~ msgid "<b>Audio rate (Kbits/sec)</b>"
+#~ msgstr "<b>Ρυθμός ροής ήχου (Kbits/sec)</b>"
+
+#~ msgid "Split the file in chapters (for easy seeking)"
+#~ msgstr "Τεμαχισμός αρχείου σε κεφάλαια (για εύκολη θέαση)"
+
+#~ msgid "Size (in minutes) for each chapter:"
+#~ msgstr "Μέγεθος κάθε κεφαλαίου (σε λεπτά):"
+
+#~ msgid "<b>Division in chapters</b>"
+#~ msgstr "<b>Διαίρεση σε κεφάλαια</b>"
+
+#~ msgid "General"
+#~ msgstr "Γενικές"
+
+#~ msgid "352x240"
+#~ msgstr "352x240"
+
+#~ msgid "Default"
+#~ msgstr "Προεπιλογή"
+
+#~ msgid "352x480"
+#~ msgstr "352x480"
+
+#~ msgid "480x480"
+#~ msgstr "480x480"
+
+#~ msgid "720x480"
+#~ msgstr "720x480"
+
+#~ msgid "704x480"
+#~ msgstr "704x480"
+
+#~ msgid "1920x1080"
+#~ msgstr "1920x1080"
+
+#~ msgid "1280x720"
+#~ msgstr "1280x720"
+
+#~ msgid "160x128"
+#~ msgstr "160x128"
+
+#~ msgid "<b>Final size</b>"
+#~ msgstr "<b>Τελικό μέγεθος</b>"
+
+#~ msgid "4:3"
+#~ msgstr "4:3"
+
+#~ msgid "16:9"
+#~ msgstr "16:9"
+
+#~ msgid "<b>Aspect ratio</b>"
+#~ msgstr "<b>Λόγος θέασης</b>"
+
+#~ msgid "Video format"
+#~ msgstr "Μορφοποίηση βίντεο"
+
+#~ msgid "No rotation"
+#~ msgstr "Χωρίς περιστροφή"
+
+#~ msgid "Rotate 180 degrees"
+#~ msgstr "Περιστροφή 180 μοιρών"
+
+#~ msgid "Rotate 90 degrees clockwise"
+#~ msgstr "Περιστροφή 90 μοιρών προς τα δεξιά"
+
+#~ msgid "Rotate 90 degrees counter-clockwise"
+#~ msgstr "Περιστροφή 90 μοιρών προς τ' αριστερά"
+
+#~ msgid "<b>Rotation</b>"
+#~ msgstr "<b>Περιστροφή</b>"
+
+#~ msgid "Horizontal mirror"
+#~ msgstr "Οριζόντιος κατοπτρισμός"
+
+#~ msgid "Vertical mirror"
+#~ msgstr "Κάθετος κατοπρισμός"
+
+#~ msgid "<b>Mirror</b>"
+#~ msgstr "<b>Κατοπτρισμός</b>"
+
+#~ msgid "Swap fields"
+#~ msgstr "Ανταλλαγή πεδίων"
+
+#~ msgid "<b>Field order</b>"
+#~ msgstr "<b>Σειρά πεδίου</b>"
+
+#~ msgid "Add black bars"
+#~ msgstr "Προσθήκη μαύρων λορίδων"
+
+#~ msgid "Scale picture"
+#~ msgstr "Κλιμάκωση εικόνας"
+
+#~ msgid "<b>Scaling mode</b>"
+#~ msgstr "<b>Κατάσταση κλιμάκωσης</b>"
+
+#~ msgid "Video options"
+#~ msgstr "Επιλογές βίντεο"
+
+#~ msgid "Use MBCMP (faster)"
+#~ msgstr "Χρήση του MBCMP (συντομότερο)"
+
+#~ msgid "Select MBD mode which needs the fewest bits"
+#~ msgstr "Επιλογή λειτουργίας ΜΒD που απαιτεί τα λιγότερα bits"
+
+#~ msgid ""
+#~ "Select the MBD mode which has the best rate distortion (better quality)"
+#~ msgstr ""
+#~ "Επιλογή λειτουργίας ΜΒD με καλύτερη παραμόρφωση ρυθμού (καλύτερη ποιότητα)"
+
+#~ msgid ""
+#~ "Use Trellis Searched Quantization (better quality, slower conversion)"
+#~ msgstr ""
+#~ "Χρήση του Trellis Searched Quantization (καλύτερη ποιότητα, αργή "
+#~ "μετατροπή)"
+
 #, fuzzy
-msgid "<b>Extra parameters for coder</b>"
-msgstr "<b>Πρόσθετες παράμετροι για το Mencoder</b>"
+#~ msgid ""
+#~ "<b>MacroBlock decision algorithm and Trellis searched quantization</b>"
+#~ msgstr "<b>Αλγόριθμος MacroBlock decision</b>"
 
-#: ../interface/wfile.ui.h:94
-msgid "Misc"
-msgstr "Πρόσθετες"
+#~ msgid "Use dual pass encoding (better quality, much slower conversion)"
+#~ msgstr "Κωδικοποίηση σε δύο περάσματα(καλύτερη ποιότητα, αργή μετατροπή)"
 
-#: ../interface/wfile.ui.h:95 ../interface/wmain.ui.h:41
-msgid "Advanced options"
-msgstr "Εξειδικευμένες ρυθμίσεις"
+#~ msgid "Turbo 1st pass"
+#~ msgstr "Ενισχυμένο 1ο πέρασμα"
 
-#: ../interface/wfile.ui.h:96 ../interface/wmain.ui.h:13
-msgid "Preview"
-msgstr "Προεπισκόπιση"
+#~ msgid "<b>Two pass encoding</b>"
+#~ msgstr "<b>Κωδικοποίηση δύο σταδίων</b>"
 
-#: ../interface/wfolder_dialog.ui.h:1
-msgid ""
-"Choose the folder where DeVeDe will create the DVD image and a name for it. "
-"Don't use a folder in a VFAT/FAT32 drive. Characters /, | and \\ are not "
-"allowed and will be replaced by underscores."
-msgstr ""
-"Επιλέξτε το φάκελο όπου DeVeDe θα δημιουργήσει το εικονικό αρχείο DVD και "
-"όνομα για το αρχείο αυτό. Μη χρησιμοποιήσετε φακέλους με σύστημα αρχείων "
-"VFAT/FAT32.Αποφεύγετε ειδικούς χαρακτήρες /, | και \\ που θα αντικαθίστανται "
-"με underscores."
+#~ msgid "Median deinterlacing filter"
+#~ msgstr "Μεσαίο φίλτρο απόπλεξης"
 
-#: ../interface/wfolder_dialog.ui.h:2
+#~ msgid "Don't deinterlace"
+#~ msgstr "Να μη γίνει απόπλεξη"
+
+#~ msgid "YADIF deinterlacing filter"
+#~ msgstr "YADIF φίλτρο απόπλεξης"
+
+#~ msgid "FFMpeg deinterlacing filter"
+#~ msgstr "FFMpeg φίλτρο απόπλεξης"
+
+#~ msgid "Linear blend"
+#~ msgstr "Γραμμική απόπλεξη"
+
+#~ msgid "Lowpass5 deinterlacing filter"
+#~ msgstr "Lowpass5 φίλτρο απόπλεξης"
+
+#~ msgid "<b>Deinterlacing</b>"
+#~ msgstr "<b>Απόπλεξη</b>"
+
+#~ msgid "Quality"
+#~ msgstr "Ποιότητα"
+
+#~ msgid "Audio delay (in seconds):"
+#~ msgstr "Καθυστέρηση ήχου (σε δευτερολεπτα):"
+
+#~ msgid "Create DVD with 5.1 channel sound"
+#~ msgstr "Δημιουργία DVD μέ ήχο 5.1 καναλιών"
+
+#~ msgid ""
+#~ "This file already has AC3 sound (copy audio data instead of recompress it)"
+#~ msgstr ""
+#~ "Αυτό το αρχείο περιέχει ήδη AC3 ήχο (αντιγραφή των αρχείων ήχου και όχι "
+#~ "επανασυμπίεση τους)"
+
+#~ msgid "<b>Audio</b>"
+#~ msgstr "<b>Ήχος</b>"
+
+#~ msgid "Audio"
+#~ msgstr "Ήχος"
+
+#~ msgid "This file is already a DVD/xCD-suitable MPEG-PS file"
+#~ msgstr "Αυτό το αρχείο είναι ήδη DVD/xCD-προσαρμόσιμο MPEG-PS αρχείο."
+
+#~ msgid "Repack audio and video without reencoding (useful for VOB files)"
+#~ msgstr ""
+#~ "Πακετάρισμα ήχου και εικόνας χωρίς επανακωδικοποίηση (χρήσιμο για VOB "
+#~ "αρχεία)"
+
+#~ msgid "Use a GOP of 12 frames (improves compatibility)"
+#~ msgstr "Χρήση του GOP των 12 καρέ (βελτίωση συμβατότητας)"
+
+#~ msgid "<b>Special</b>"
+#~ msgstr "<b>Ειδικές</b>"
+
+#~ msgid "Main (-X -Y)"
+#~ msgstr "Κύριες (-X -Y)"
+
+#~ msgid "-VF (X,Y)"
+#~ msgstr "-VF (X,Y)"
+
+#~ msgid "-LAVCOPTS (X:Y)"
+#~ msgstr "-LAVCOPTS (X:Y)"
+
+#~ msgid "-LAMEOPTS (X:Y)"
+#~ msgstr "-LAMEOPTS (X:Y)"
+
 #, fuzzy
-msgid "Choose a folder"
-msgstr "Επιλογή αρχείου"
+#~ msgid "<b>Extra parameters for coder</b>"
+#~ msgstr "<b>Πρόσθετες παράμετροι για το Mencoder</b>"
 
-#: ../interface/wfolder_dialog.ui.h:3
-msgid "Shutdown computer when disc is done"
-msgstr ""
+#~ msgid "Misc"
+#~ msgstr "Πρόσθετες"
 
-#: ../interface/wloadconfig.ui.h:1
-msgid "Load a disc structure"
-msgstr "Φόρτωση δομής δίσκου"
+#~ msgid "Advanced options"
+#~ msgstr "Εξειδικευμένες ρυθμίσεις"
 
-#: ../interface/wloosecurrent.ui.h:1
-msgid "Warning: you already have a disc structure"
-msgstr "Προειδοποίηση: Έχετε ήδη τη δομή του δίσκου"
+#~ msgid "Preview"
+#~ msgstr "Προεπισκόπιση"
 
-#: ../interface/wloosecurrent.ui.h:2
-msgid ""
-"If you load a disc structure you will loose your current structure (unless "
-"you saved it). Continue?"
-msgstr ""
-"Αν φορτώσετε τη δομή του δίσκου, θα χαθεί η τρέχουσα δομή (εκτός αν "
-"αποθηκευτεί). Θα συνεχίσετε;"
+#~ msgid ""
+#~ "Choose the folder where DeVeDe will create the DVD image and a name for "
+#~ "it. Don't use a folder in a VFAT/FAT32 drive. Characters /, | and \\ are "
+#~ "not allowed and will be replaced by underscores."
+#~ msgstr ""
+#~ "Επιλέξτε το φάκελο όπου DeVeDe θα δημιουργήσει το εικονικό αρχείο DVD και "
+#~ "όνομα για το αρχείο αυτό. Μη χρησιμοποιήσετε φακέλους με σύστημα αρχείων "
+#~ "VFAT/FAT32.Αποφεύγετε ειδικούς χαρακτήρες /, | και \\ που θα "
+#~ "αντικαθίστανται με underscores."
 
-#: ../interface/wmain.ui.h:1
-msgid "185 MB CD"
-msgstr "185 MB CD"
-
-#: ../interface/wmain.ui.h:2
-msgid "650 MB CD"
-msgstr "650 MB CD"
-
-#: ../interface/wmain.ui.h:3
-msgid "700 MB CD"
-msgstr "700 MB CD"
-
-#: ../interface/wmain.ui.h:4
-msgid "1.4 GB DVD"
-msgstr "1.4 GB DVD"
-
-#: ../interface/wmain.ui.h:5
-msgid "4.7 GB DVD"
-msgstr "4.7 GB DVD"
-
-#: ../interface/wmain.ui.h:6
-msgid "8.5 GB DVD"
-msgstr "8.5 GB DVD"
-
-#: ../interface/wmain.ui.h:7
-msgid "DeVeDe"
-msgstr "DeVeDe"
-
-#: ../interface/wmain.ui.h:8
-msgid "_File"
-msgstr "_Αρχείο"
-
-#: ../interface/wmain.ui.h:9
-msgid "_Edit"
-msgstr ""
-
-#: ../interface/wmain.ui.h:10
-msgid "_Preferences"
-msgstr ""
-
-#: ../interface/wmain.ui.h:11
-msgid "_Help"
-msgstr "_Βοήθεια"
-
-#: ../interface/wmain.ui.h:12
-msgid "<b>Titles</b>"
-msgstr "<b>Τίτλοι</b>"
-
-#: ../interface/wmain.ui.h:14
-msgid "<b>Files</b>"
-msgstr "<b>Αρχεία</b>"
-
-#: ../interface/wmain.ui.h:17
-msgid "Length (seconds):"
-msgstr "Μέγεθος (δευτερόλεπτα):"
-
-#: ../interface/wmain.ui.h:18
-msgid "Video rate (Kbits/sec):"
-msgstr "Ρυθμός βίντεο (Kbits/sec):"
-
-#: ../interface/wmain.ui.h:19
-msgid "Audio rate (Kbits/sec):"
-msgstr "Ρυθμός ήχου (Kbits/sec):"
-
-#: ../interface/wmain.ui.h:21
-msgid "Estimated length (MBytes):"
-msgstr "Εκτιμώμενο μέγεθος (MBytes):"
-
-#: ../interface/wmain.ui.h:22
-msgid "Output aspect ratio:"
-msgstr "Λόγος πλάτους/ύψος εξόδου:"
-
-#: ../interface/wmain.ui.h:23
-msgid "Size of chapters:"
-msgstr "Μέγεθος κεφαλαίων:"
-
-#: ../interface/wmain.ui.h:25
-msgid "Adjust disc usage"
-msgstr "Προσαρμογή δίσκου"
-
-#: ../interface/wmain.ui.h:27
-#, no-c-format
-msgid "0.0%"
-msgstr "0.0%"
-
-#: ../interface/wmain.ui.h:28
-msgid "Media size:"
-msgstr "Μέγεθος μέσου:"
-
-#: ../interface/wmain.ui.h:29
-msgid "<b>Disc usage</b>"
-msgstr "<b>Χρήση δίσκου</b>"
-
-#: ../interface/wmain.ui.h:30
-msgid "PAL"
-msgstr "PAL"
-
-#: ../interface/wmain.ui.h:32
-msgid "<b>Default format</b>"
-msgstr "<b>Προεπιλεγμένη μορφή</b>"
-
-#: ../interface/wmain.ui.h:33
 #, fuzzy
-msgid "Create a menu with the titles"
-msgstr "Προσθήκη των μενού με τίτλους"
+#~ msgid "Choose a folder"
+#~ msgstr "Επιλογή αρχείου"
 
-#: ../interface/wmain.ui.h:34
-msgid "Menu options"
-msgstr "Επιλογές μενού"
+#~ msgid "Load a disc structure"
+#~ msgstr "Φόρτωση δομής δίσκου"
 
-#: ../interface/wmain.ui.h:35 ../interface/wmenu_properties.ui.h:31
-msgid "Preview menu"
-msgstr "Προεπισκόπιση μενού"
+#~ msgid "Warning: you already have a disc structure"
+#~ msgstr "Προειδοποίηση: Έχετε ήδη τη δομή του δίσκου"
 
-#: ../interface/wmain.ui.h:36
-msgid "<b>Menus</b>"
-msgstr "<b>Μενού</b>"
+#~ msgid ""
+#~ "If you load a disc structure you will loose your current structure "
+#~ "(unless you saved it). Continue?"
+#~ msgstr ""
+#~ "Αν φορτώσετε τη δομή του δίσκου, θα χαθεί η τρέχουσα δομή (εκτός αν "
+#~ "αποθηκευτεί). Θα συνεχίσετε;"
 
-#: ../interface/wmain.ui.h:37
-msgid "Only convert film files to compliant MPEG files"
-msgstr "Μετατροπή μόνο των αρχείων της ταινίας σε αρχεία MPEG"
+#~ msgid "185 MB CD"
+#~ msgstr "185 MB CD"
 
-#: ../interface/wmain.ui.h:38
-msgid "Create disc structure"
-msgstr "Δημιουργία δομής δίσκου"
+#~ msgid "650 MB CD"
+#~ msgstr "650 MB CD"
 
-#: ../interface/wmain.ui.h:39
-msgid "Create an ISO or BIN/CUE image, ready to burn to a disc"
-msgstr "Δημιουργία εικόνων ISO ή BIN/CUE, για εγγραφή σε δίσκο"
+#~ msgid "700 MB CD"
+#~ msgstr "700 MB CD"
 
-#: ../interface/wmain.ui.h:40
-msgid "<b>Action</b>"
-msgstr "<b>Ενέργεια</b>"
+#~ msgid "1.4 GB DVD"
+#~ msgstr "1.4 GB DVD"
 
-#: ../interface/wmenu_preview_ntsc.ui.h:1
-#: ../interface/wmenu_preview_pal.ui.h:1
-msgid "Menu preview"
-msgstr "Προεπισκόπιση μενού"
+#~ msgid "4.7 GB DVD"
+#~ msgstr "4.7 GB DVD"
 
-#: ../interface/wmenu_properties.ui.h:1
-msgid "Shadow color:"
-msgstr "Χρώμα σκιών:"
+#~ msgid "8.5 GB DVD"
+#~ msgstr "8.5 GB DVD"
 
-#: ../interface/wmenu_properties.ui.h:2
-msgid "Text color:"
-msgstr "Χρώμα κειμένου:"
+#~ msgid "DeVeDe"
+#~ msgstr "DeVeDe"
 
-#: ../interface/wmenu_properties.ui.h:3
-msgid "Text:"
-msgstr "Κείμενο:"
+#~ msgid "_File"
+#~ msgstr "_Αρχείο"
 
-#: ../interface/wmenu_properties.ui.h:4
-msgid "Font:"
-msgstr "Γραμματοσειρά:"
+#~ msgid "_Help"
+#~ msgstr "_Βοήθεια"
 
-#: ../interface/wmenu_properties.ui.h:5
-msgid "<b>Menu title</b>"
-msgstr "<b>Τίτλος μενού</b>"
+#~ msgid "<b>Titles</b>"
+#~ msgstr "<b>Τίτλοι</b>"
 
-#: ../interface/wmenu_properties.ui.h:6
-msgid "Select a picture to be used as background for disc's menu"
-msgstr "Επιλογή εικόνας γιά φόντο του μενού δίσκου"
+#~ msgid "<b>Files</b>"
+#~ msgstr "<b>Αρχεία</b>"
 
-#: ../interface/wmenu_properties.ui.h:7
-msgid "Set default background"
-msgstr "Εφαρμογή προεπιλεγμένου φόντου"
+#~ msgid "Length (seconds):"
+#~ msgstr "Μέγεθος (δευτερόλεπτα):"
 
-#: ../interface/wmenu_properties.ui.h:8
-msgid "<b>Menu background (only PNG)</b>"
-msgstr "<b>Εικόνα φόντου για το μενού (μόνο εικόνες PNG)</b>"
+#~ msgid "Video rate (Kbits/sec):"
+#~ msgstr "Ρυθμός βίντεο (Kbits/sec):"
 
-#: ../interface/wmenu_properties.ui.h:9
-msgid "Choose a music file"
-msgstr "Επιλογή αρχείου μουσικής"
+#~ msgid "Audio rate (Kbits/sec):"
+#~ msgstr "Ρυθμός ήχου (Kbits/sec):"
 
-#: ../interface/wmenu_properties.ui.h:10
-msgid "Set menus without sound"
-msgstr "Εφαρμογή βουβού μενού"
+#~ msgid "Estimated length (MBytes):"
+#~ msgstr "Εκτιμώμενο μέγεθος (MBytes):"
 
-#: ../interface/wmenu_properties.ui.h:11
-msgid "<b>Menu music</b>"
-msgstr "<b>Μουσική για το μενού</b>"
+#~ msgid "Output aspect ratio:"
+#~ msgstr "Λόγος πλάτους/ύψος εξόδου:"
 
-#: ../interface/wmenu_properties.ui.h:12
+#~ msgid "Size of chapters:"
+#~ msgstr "Μέγεθος κεφαλαίων:"
+
+#~ msgid "Adjust disc usage"
+#~ msgstr "Προσαρμογή δίσκου"
+
+#~ msgid "0.0%"
+#~ msgstr "0.0%"
+
+#~ msgid "Media size:"
+#~ msgstr "Μέγεθος μέσου:"
+
+#~ msgid "<b>Disc usage</b>"
+#~ msgstr "<b>Χρήση δίσκου</b>"
+
+#~ msgid "PAL"
+#~ msgstr "PAL"
+
+#~ msgid "<b>Default format</b>"
+#~ msgstr "<b>Προεπιλεγμένη μορφή</b>"
+
 #, fuzzy
-msgid "<b>Horizontal</b>"
-msgstr "<b>Οριζόντια στοίχιση</b>"
+#~ msgid "Create a menu with the titles"
+#~ msgstr "Προσθήκη των μενού με τίτλους"
 
-#: ../interface/wmenu_properties.ui.h:13
+#~ msgid "Menu options"
+#~ msgstr "Επιλογές μενού"
+
+#~ msgid "Preview menu"
+#~ msgstr "Προεπισκόπιση μενού"
+
+#~ msgid "<b>Menus</b>"
+#~ msgstr "<b>Μενού</b>"
+
+#~ msgid "Only convert film files to compliant MPEG files"
+#~ msgstr "Μετατροπή μόνο των αρχείων της ταινίας σε αρχεία MPEG"
+
+#~ msgid "Create disc structure"
+#~ msgstr "Δημιουργία δομής δίσκου"
+
+#~ msgid "Create an ISO or BIN/CUE image, ready to burn to a disc"
+#~ msgstr "Δημιουργία εικόνων ISO ή BIN/CUE, για εγγραφή σε δίσκο"
+
+#~ msgid "<b>Action</b>"
+#~ msgstr "<b>Ενέργεια</b>"
+
+#~ msgid "Menu preview"
+#~ msgstr "Προεπισκόπιση μενού"
+
+#~ msgid "Shadow color:"
+#~ msgstr "Χρώμα σκιών:"
+
+#~ msgid "Text color:"
+#~ msgstr "Χρώμα κειμένου:"
+
+#~ msgid "Text:"
+#~ msgstr "Κείμενο:"
+
+#~ msgid "Font:"
+#~ msgstr "Γραμματοσειρά:"
+
+#~ msgid "<b>Menu title</b>"
+#~ msgstr "<b>Τίτλος μενού</b>"
+
+#~ msgid "Select a picture to be used as background for disc's menu"
+#~ msgstr "Επιλογή εικόνας γιά φόντο του μενού δίσκου"
+
+#~ msgid "Set default background"
+#~ msgstr "Εφαρμογή προεπιλεγμένου φόντου"
+
+#~ msgid "<b>Menu background (only PNG)</b>"
+#~ msgstr "<b>Εικόνα φόντου για το μενού (μόνο εικόνες PNG)</b>"
+
+#~ msgid "Choose a music file"
+#~ msgstr "Επιλογή αρχείου μουσικής"
+
+#~ msgid "Set menus without sound"
+#~ msgstr "Εφαρμογή βουβού μενού"
+
+#~ msgid "<b>Menu music</b>"
+#~ msgstr "<b>Μουσική για το μενού</b>"
+
 #, fuzzy
-msgid "<b>Vertical</b>"
-msgstr "<b>Ειδικές</b>"
+#~ msgid "<b>Horizontal</b>"
+#~ msgstr "<b>Οριζόντια στοίχιση</b>"
 
-#: ../interface/wmenu_properties.ui.h:14
-msgid "Top"
-msgstr "Κορυφή"
+#, fuzzy
+#~ msgid "<b>Vertical</b>"
+#~ msgstr "<b>Ειδικές</b>"
 
-#: ../interface/wmenu_properties.ui.h:15
-msgid "Middle"
-msgstr "Μέση"
+#~ msgid "Top"
+#~ msgstr "Κορυφή"
 
-#: ../interface/wmenu_properties.ui.h:16
-msgid "Bottom"
-msgstr "Πυθμένα"
+#~ msgid "Middle"
+#~ msgstr "Μέση"
 
-#: ../interface/wmenu_properties.ui.h:17
-msgid "Left"
-msgstr "Αριστερά"
+#~ msgid "Bottom"
+#~ msgstr "Πυθμένα"
 
-#: ../interface/wmenu_properties.ui.h:18
-msgid "Center"
-msgstr "Κέντρο"
+#~ msgid "Left"
+#~ msgstr "Αριστερά"
 
-#: ../interface/wmenu_properties.ui.h:19
-msgid "Right"
-msgstr "Δεξιά"
+#~ msgid "Center"
+#~ msgstr "Κέντρο"
 
-#: ../interface/wmenu_properties.ui.h:21
-#, fuzzy, no-c-format
-msgid "<b>Margins (%)</b>"
-msgstr "<b>Μενού</b>"
+#~ msgid "Right"
+#~ msgstr "Δεξιά"
 
-#: ../interface/wmenu_properties.ui.h:22
-msgid "<b>Menu position</b>"
-msgstr "<b>Θέση μενού</b>"
+#, fuzzy
+#~ msgid "<b>Margins (%)</b>"
+#~ msgstr "<b>Μενού</b>"
 
-#: ../interface/wmenu_properties.ui.h:23
-msgid "Color for unselected titles:"
-msgstr "Χρώμα αποεπιλεγμένων τίτλων:"
+#~ msgid "<b>Menu position</b>"
+#~ msgstr "<b>Θέση μενού</b>"
 
-#: ../interface/wmenu_properties.ui.h:24
-msgid "Color for shadows:"
-msgstr "Χρώμα σκιών:"
+#~ msgid "Color for unselected titles:"
+#~ msgstr "Χρώμα αποεπιλεγμένων τίτλων:"
 
-#: ../interface/wmenu_properties.ui.h:25
-msgid "Color for selected title:"
-msgstr "Χρώμα επιλεγμένου τίτλου:"
+#~ msgid "Color for shadows:"
+#~ msgstr "Χρώμα σκιών:"
 
-#: ../interface/wmenu_properties.ui.h:26
-msgid "Background color for titles:"
-msgstr "Χρώμα φόντου τίτλων:"
+#~ msgid "Color for selected title:"
+#~ msgstr "Χρώμα επιλεγμένου τίτλου:"
 
-#: ../interface/wmenu_properties.ui.h:27
-msgid "<b>Menu font and colors</b>"
-msgstr "<b>Γραμματοσειρά και χρώματα μενού</b>"
+#~ msgid "Background color for titles:"
+#~ msgstr "Χρώμα φόντου τίτλων:"
 
-#: ../interface/wmenu_properties.ui.h:28
-msgid "Show menu at disc startup"
-msgstr "Προβολή μενού κατά την εκκίνηση δίσκου"
+#~ msgid "<b>Menu font and colors</b>"
+#~ msgstr "<b>Γραμματοσειρά και χρώματα μενού</b>"
 
-#: ../interface/wmenu_properties.ui.h:29
-msgid "Jump to the first title at startup"
-msgstr "Μετάβαση στον πρώτο τίτλο κατά την εκκίνηση"
+#~ msgid "Show menu at disc startup"
+#~ msgstr "Προβολή μενού κατά την εκκίνηση δίσκου"
 
-#: ../interface/wmenu_properties.ui.h:30
-msgid "<b>Disc startup options</b>"
-msgstr "<b>Επιλογές εκκίνησης δίσκου</b>"
+#~ msgid "Jump to the first title at startup"
+#~ msgstr "Μετάβαση στον πρώτο τίτλο κατά την εκκίνηση"
 
-#: ../interface/wnofonts.ui.h:1
-msgid "Can't find the font for subtitles. Aborting."
-msgstr "Αδυναμία εύρεσης γραμματοσειράς για τους υπότιτλους. Απόρριψη."
+#~ msgid "<b>Disc startup options</b>"
+#~ msgstr "<b>Επιλογές εκκίνησης δίσκου</b>"
 
-#: ../interface/wpreviewagain_dialog.ui.h:1
-msgid "Replay the preview again?"
-msgstr "Επανάληψη αναπαραγωγής προεπισκόπισης;"
+#~ msgid "Can't find the font for subtitles. Aborting."
+#~ msgstr "Αδυναμία εύρεσης γραμματοσειράς για τους υπότιτλους. Απόρριψη."
 
-#: ../interface/wpreview_dialog.ui.h:1
-msgid "<b>Preview video</b>"
-msgstr "<b>Προεπισκόπηση βίντεο</b>"
+#~ msgid "Replay the preview again?"
+#~ msgstr "Επανάληψη αναπαραγωγής προεπισκόπισης;"
 
-#: ../interface/wpreview_dialog.ui.h:2
-msgid ""
-"DeVeDe will create a preview with the selected parameters, so you will be "
-"able to check video quality, audio sync and so on."
-msgstr ""
-"Το  DeVeDe θα δημιουργήσει προβολή με τις επιλεγμένες παραμέτρους, έτσι θα "
-"είστε σε θέση να ελέγξετε και να ρυθμίσετε την τηλεοπτική ποιότητα, τον "
-"ήχου, τον συγχρονισμό και τα λοιπά στοιχεία του βίντεο."
+#~ msgid "<b>Preview video</b>"
+#~ msgstr "<b>Προεπισκόπηση βίντεο</b>"
 
-#: ../interface/wpreview_dialog.ui.h:3
-msgid "Preview length:"
-msgstr "Προεπισκόπιση μεγέθους:"
+#~ msgid ""
+#~ "DeVeDe will create a preview with the selected parameters, so you will be "
+#~ "able to check video quality, audio sync and so on."
+#~ msgstr ""
+#~ "Το  DeVeDe θα δημιουργήσει προβολή με τις επιλεγμένες παραμέτρους, έτσι "
+#~ "θα είστε σε θέση να ελέγξετε και να ρυθμίσετε την τηλεοπτική ποιότητα, "
+#~ "τον ήχου, τον συγχρονισμό και τα λοιπά στοιχεία του βίντεο."
 
-#: ../interface/wprograms.ui.h:2
-msgid "Can't find the following programs:"
-msgstr "Δεν μπορούν να βρεθούν τα εξής προγράμματα:"
+#~ msgid "Preview length:"
+#~ msgstr "Προεπισκόπιση μεγέθους:"
 
-#: ../interface/wprograms.ui.h:3
-msgid ""
-"DeVeDe needs them in order to work. If you want to use DeVeDe, you must "
-"install all of them."
-msgstr ""
-"Απαιτούνται για τη λειτουργία του DeVeDe. Αν θέλετε να χρησιμοποιείτε το "
-"DeVeDe, πρέπει να τα εγκαταστήσετε όλα."
+#~ msgid "Can't find the following programs:"
+#~ msgstr "Δεν μπορούν να βρεθούν τα εξής προγράμματα:"
 
-#: ../interface/wprogress.ui.h:1
-msgid "Creating..."
-msgstr "Δημιουργία..."
+#~ msgid ""
+#~ "DeVeDe needs them in order to work. If you want to use DeVeDe, you must "
+#~ "install all of them."
+#~ msgstr ""
+#~ "Απαιτούνται για τη λειτουργία του DeVeDe. Αν θέλετε να χρησιμοποιείτε το "
+#~ "DeVeDe, πρέπει να τα εγκαταστήσετε όλα."
 
-#: ../interface/wsaveconfig.ui.h:1
-msgid "Save current disc structure"
-msgstr "Αποθήκευση τρέχουσας δομής δίσκου"
+#~ msgid "Creating..."
+#~ msgstr "Δημιουργία..."
 
-#: ../interface/wtitle_properties_dialog.ui.h:1
-msgid "Title properties"
-msgstr "Ιδιότιτες τίτλου"
+#~ msgid "Save current disc structure"
+#~ msgstr "Αποθήκευση τρέχουσας δομής δίσκου"
 
-#: ../interface/wtitle_properties_dialog.ui.h:2
-msgid "<b>Title's name</b>"
-msgstr "<b>Όνομα τίτλου</b>"
+#~ msgid "Title properties"
+#~ msgstr "Ιδιότιτες τίτλου"
 
-#: ../interface/wtitle_properties_dialog.ui.h:3
-msgid "Stop reproduction/show disc menu"
-msgstr "Διακοπή αναπαραγωγής/προβολή μενού δίσκου"
+#~ msgid "<b>Title's name</b>"
+#~ msgstr "<b>Όνομα τίτλου</b>"
 
-#: ../interface/wtitle_properties_dialog.ui.h:4
-msgid "Play the first title"
-msgstr "Αναπαραγωγή του πρώτου τίτλου"
+#~ msgid "Stop reproduction/show disc menu"
+#~ msgstr "Διακοπή αναπαραγωγής/προβολή μενού δίσκου"
 
-#: ../interface/wtitle_properties_dialog.ui.h:5
-msgid "Play the previous title"
-msgstr "Αναπαραγωγή του προηγούμενου τίτλου"
+#~ msgid "Play the first title"
+#~ msgstr "Αναπαραγωγή του πρώτου τίτλου"
 
-#: ../interface/wtitle_properties_dialog.ui.h:6
-msgid "Play this title again (loop)"
-msgstr "Επανάληψη αναπαραγωγής τίτλου (βρόχος)"
+#~ msgid "Play the previous title"
+#~ msgstr "Αναπαραγωγή του προηγούμενου τίτλου"
 
-#: ../interface/wtitle_properties_dialog.ui.h:7
-msgid "Play the next title"
-msgstr "Αναπαραγωγή του επόμενου τίτλου"
+#~ msgid "Play this title again (loop)"
+#~ msgstr "Επανάληψη αναπαραγωγής τίτλου (βρόχος)"
 
-#: ../interface/wtitle_properties_dialog.ui.h:8
-msgid "Play the last title"
-msgstr "Αναπαραγωγή του τελευταίου τίτλου"
+#~ msgid "Play the next title"
+#~ msgstr "Αναπαραγωγή του επόμενου τίτλου"
 
-#: ../interface/wtitle_properties_dialog.ui.h:9
-msgid "<b>Action to perform when this title ends</b>"
-msgstr "<b>Επιλογή ενέργειας μετά την ολοκλήρωση του τίτλου</b>"
+#~ msgid "Play the last title"
+#~ msgstr "Αναπαραγωγή του τελευταίου τίτλου"
 
-#: ../interface/wwarning_dialog.ui.h:1
-msgid "Warning"
-msgstr "Προειδοποίηση"
+#~ msgid "<b>Action to perform when this title ends</b>"
+#~ msgstr "<b>Επιλογή ενέργειας μετά την ολοκλήρωση του τίτλου</b>"
+
+#~ msgid "Warning"
+#~ msgstr "Προειδοποίηση"
 
 #~ msgid "<b>Vertical alignment</b>"
 #~ msgstr "<b>Κάθετη στοίχιση</b>"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: DeVeDe 3.16\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2016-11-03 23:59+0100\n"
+"POT-Creation-Date: 2019-10-13 22:07+0200\n"
 "PO-Revision-Date: 2016-11-04 00:00+0100\n"
 "Last-Translator: Sergio Costas <rastersoft@gmail.com>\n"
 "Language-Team: Español; Castellano <rastersoft@gmail.com>\n"
@@ -25,61 +25,61 @@ msgstr ""
 msgid "Video files"
 msgstr "Ficheiros de vídeo"
 
-#: ../src/devedeng/add_files.py:49 ../src/devedeng/ask_subtitles.py:90
-#: ../src/devedeng/dvd_menu.py:150 ../src/devedeng/dvd_menu.py:162
-#: ../src/devedeng/opensave.py:49
+#: ../src/devedeng/add_files.py:49 ../src/devedeng/ask_subtitles.py:92
+#: ../src/devedeng/dvd_menu.py:146 ../src/devedeng/dvd_menu.py:158
+#: ../src/devedeng/opensave.py:48
 msgid "All files"
 msgstr "Todos os ficheiros"
 
-#: ../src/devedeng/ask_subtitles.py:79
+#: ../src/devedeng/ask_subtitles.py:81
 msgid "Subtitle files"
 msgstr "Ficheiros de subtitulos"
 
-#: ../src/devedeng/avconv.py:115 ../src/devedeng/ffmpeg.py:111
+#: ../src/devedeng/avconv.py:114 ../src/devedeng/ffmpeg.py:114
 #, python-format
 msgid "Converting %(X)s (pass 2)"
 msgstr "Convertendo %(X)s (paso 2)"
 
-#: ../src/devedeng/avconv.py:117 ../src/devedeng/ffmpeg.py:113
+#: ../src/devedeng/avconv.py:117 ../src/devedeng/ffmpeg.py:117
 #, python-format
 msgid "Converting %(X)s (pass 1)"
 msgstr "Convertendo %(X)s (paso 1)"
 
-#: ../src/devedeng/avconv.py:126 ../src/devedeng/ffmpeg.py:122
+#: ../src/devedeng/avconv.py:127
 #, python-format
 msgid "Converting %(X)s"
 msgstr "Convertendo %(X)s"
 
-#: ../src/devedeng/avconv.py:474 ../src/devedeng/ffmpeg.py:467
+#: ../src/devedeng/avconv.py:507
 #, python-format
 msgid "Creating menu %(X)d"
 msgstr "Creando o menú %(X)d"
 
-#: ../src/devedeng/choose_disc_type.py:154
-#: ../src/devedeng/choose_disc_type.py:162
-#: ../src/devedeng/choose_disc_type.py:175
+#: ../src/devedeng/choose_disc_type.py:156
+#: ../src/devedeng/choose_disc_type.py:167
 #: ../src/devedeng/choose_disc_type.py:183
-#: ../src/devedeng/choose_disc_type.py:191
-#: ../src/devedeng/choose_disc_type.py:198
-#: ../src/devedeng/choose_disc_type.py:202
-#: ../src/devedeng/choose_disc_type.py:206
+#: ../src/devedeng/choose_disc_type.py:194
+#: ../src/devedeng/choose_disc_type.py:205
+#: ../src/devedeng/choose_disc_type.py:215
+#: ../src/devedeng/choose_disc_type.py:221
+#: ../src/devedeng/choose_disc_type.py:227
 #, python-format
 msgid "\t%(program_name)s (not installed)\n"
 msgstr "\t%(program_name)s (non instalado)\n"
 
-#: ../src/devedeng/choose_disc_type.py:156
-#: ../src/devedeng/choose_disc_type.py:164
-#: ../src/devedeng/choose_disc_type.py:177
-#: ../src/devedeng/choose_disc_type.py:185
-#: ../src/devedeng/choose_disc_type.py:193
-#: ../src/devedeng/choose_disc_type.py:200
-#: ../src/devedeng/choose_disc_type.py:204
+#: ../src/devedeng/choose_disc_type.py:159
+#: ../src/devedeng/choose_disc_type.py:170
+#: ../src/devedeng/choose_disc_type.py:186
+#: ../src/devedeng/choose_disc_type.py:197
 #: ../src/devedeng/choose_disc_type.py:208
+#: ../src/devedeng/choose_disc_type.py:218
+#: ../src/devedeng/choose_disc_type.py:224
+#: ../src/devedeng/choose_disc_type.py:230
 #, python-format
 msgid "\t%(program_name)s (installed)\n"
 msgstr "\t%(program_name)s (instalado)\n"
 
-#: ../src/devedeng/choose_disc_type.py:157
+#: ../src/devedeng/choose_disc_type.py:161
 #, python-format
 msgid ""
 "Movie identifiers (install at least one of these):\n"
@@ -90,7 +90,7 @@ msgstr ""
 "\n"
 "%(program_list)s\n"
 
-#: ../src/devedeng/choose_disc_type.py:165
+#: ../src/devedeng/choose_disc_type.py:172
 #, python-format
 msgid ""
 "Movie players (install at least one of these):\n"
@@ -101,7 +101,7 @@ msgstr ""
 "\n"
 "%(program_list)s\n"
 
-#: ../src/devedeng/choose_disc_type.py:178
+#: ../src/devedeng/choose_disc_type.py:188
 #, python-format
 msgid ""
 "Movie Converters (install at least one of these):\n"
@@ -112,7 +112,7 @@ msgstr ""
 "\n"
 "%(program_list)s\n"
 
-#: ../src/devedeng/choose_disc_type.py:186
+#: ../src/devedeng/choose_disc_type.py:200
 #, python-format
 msgid ""
 "CD/DVD burners (install at least one of these):\n"
@@ -123,7 +123,7 @@ msgstr ""
 "\n"
 "%(program_list)s\n"
 
-#: ../src/devedeng/choose_disc_type.py:194
+#: ../src/devedeng/choose_disc_type.py:210
 #, python-format
 msgid ""
 "ISO creators (install at least one of these):\n"
@@ -134,7 +134,7 @@ msgstr ""
 "\n"
 "%(program_list)s\n"
 
-#: ../src/devedeng/choose_disc_type.py:210
+#: ../src/devedeng/choose_disc_type.py:233
 #, python-format
 msgid ""
 "Other programs:\n"
@@ -145,45 +145,53 @@ msgstr ""
 "\n"
 "%(program_list)s\n"
 
-#: ../src/devedeng/dvdauthor_converter.py:49
+#: ../src/devedeng/dvdauthor_converter.py:48
 msgid "Creating DVD structure"
 msgstr "Creando a estrutura do DVD"
 
-#: ../src/devedeng/dvd_menu.py:91
+#: ../src/devedeng/dvd_menu.py:51 ../src/devedeng/dvd_menu.py:418
+msgid "Play all"
+msgstr ""
+
+#: ../src/devedeng/dvd_menu.py:93
 msgid "The selected file is a video, not an audio file"
 msgstr "O ficheiro seleccionado é de vídeo, non é un ficheiro de son"
 
-#: ../src/devedeng/dvd_menu.py:91 ../src/devedeng/dvd_menu.py:94
+#: ../src/devedeng/dvd_menu.py:93 ../src/devedeng/dvd_menu.py:96
 msgid "Error"
 msgstr "Erro"
 
-#: ../src/devedeng/dvd_menu.py:94
+#: ../src/devedeng/dvd_menu.py:96
 msgid "The selected file is not an audio file"
 msgstr "O ficheiro seleccionado é un ficheiro de son"
 
-#: ../src/devedeng/dvd_menu.py:145
+#: ../src/devedeng/dvd_menu.py:141
 msgid "Picture files"
 msgstr "Ficheiros de imaxe"
 
-#: ../src/devedeng/dvd_menu.py:157
+#: ../src/devedeng/dvd_menu.py:153
 msgid "Sound files"
 msgstr "Ficheiros de son"
 
-#: ../src/devedeng/dvd_menu.py:396
-#, python-format
-msgid "Page %(X)d of %(Y)d"
-msgstr "Páxina %(X)d de %(Y)d"
+#: ../src/devedeng/dvd_menu.py:409
+#, python-brace-format
+msgid "Page {0} of {1}"
+msgstr ""
+
+#: ../src/devedeng/dvd_menu.py:416
+msgid "Play_all"
+msgstr ""
 
 #: ../src/devedeng/file_copy.py:31
 #, python-format
 msgid "Copying file %(X)s"
 msgstr "Copiando o ficheiro %(X)s"
 
-#: ../src/devedeng/genisoimage.py:67 ../src/devedeng/mkisofs.py:67
+#: ../src/devedeng/genisoimage.py:73 ../src/devedeng/mkisofs.py:73
 msgid "Creating ISO image"
 msgstr "Creando a imaxe ISO"
 
-#: ../src/devedeng/help.py:17
+#: ../src/devedeng/help.py:37
 msgid "Can't open the help files."
 msgstr "Non se pode abrir o ficheiro de axuda."
 
@@ -192,47 +200,51 @@ msgstr "Non se pode abrir o ficheiro de axuda."
 msgid "Mixing menu %(X)d"
 msgstr "Mesturando o menú %(X)d"
 
-#: ../src/devedeng/opensave.py:45
+#: ../src/devedeng/opensave.py:44
 msgid "DevedeNG projects"
 msgstr "Proxectos DevedeNG"
 
-#: ../src/devedeng/project.py:206
+#: ../src/devedeng/project.py:231
 msgid "Abort the current DVD and exit?"
 msgstr "Interromper o DVD e saír?"
 
-#: ../src/devedeng/project.py:206
+#: ../src/devedeng/project.py:231
 msgid "Exit DeVeDe"
 msgstr "Saír de DeVeDe"
 
-#: ../src/devedeng/project.py:270
+#: ../src/devedeng/project.py:285 ../src/devedeng/project.py:738
+msgid "In menu"
+msgstr "No menú"
+
+#: ../src/devedeng/project.py:287
 msgid "The following files could not be added:"
 msgstr "Non é posíbel engadir os seguintes ficheiros:"
 
-#: ../src/devedeng/project.py:270 ../src/devedeng/project.py:730
+#: ../src/devedeng/project.py:288 ../src/devedeng/project.py:746
 msgid "Error while adding files"
 msgstr "Produciuse un erro ao engadir ficheiros"
 
-#: ../src/devedeng/project.py:282
+#: ../src/devedeng/project.py:299
 #, python-format
 msgid "The file <b>%(X)s</b> <i>(%(Y)s)</i> will be removed."
 msgstr "O ficheiro <b>%(X)s</b> <i>(%(Y)s)</i> vai seren retirado."
 
-#: ../src/devedeng/project.py:282
+#: ../src/devedeng/project.py:299
 msgid "Delete file"
 msgstr "Eliminar o ficheiro"
 
-#: ../src/devedeng/project.py:485
+#: ../src/devedeng/project.py:499
 #, python-format
 msgid "The limit for this format is %(l)d files, but your project has %(h)d."
 msgstr ""
 "O limite para este formato é de %(l)d ficheiros, mais o seu proxecto ten "
 "%(h)d."
 
-#: ../src/devedeng/project.py:485
+#: ../src/devedeng/project.py:499
 msgid "Too many files in the project"
 msgstr "Hai ficheiros de máis no proxecto"
 
-#: ../src/devedeng/project.py:494
+#: ../src/devedeng/project.py:508
 #, python-format
 msgid ""
 "The selected folder already exists. To create the project, Devede must "
@@ -251,53 +263,57 @@ msgstr ""
 "\n"
 " e todo o seu contido <b>vai seren eliminado</b>. Quere continuar?"
 
-#: ../src/devedeng/project.py:494
+#: ../src/devedeng/project.py:508
 msgid "Delete folder"
 msgstr "Eliminar o cartafol"
 
-#: ../src/devedeng/project.py:629
+#: ../src/devedeng/project.py:643
 msgid "Close current project and start a fresh one?"
 msgstr "Pechar o proxecto actual e comezar un novo?"
 
-#: ../src/devedeng/project.py:629
+#: ../src/devedeng/project.py:643
 msgid "New project"
 msgstr "Novo proxecto"
 
-#: ../src/devedeng/project.py:670
+#: ../src/devedeng/project.py:678
 msgid "The file already exists. Overwrite it?"
 msgstr "Xa existe o ficheiro. Quere sobrescribilo?"
 
-#: ../src/devedeng/project.py:670
+#: ../src/devedeng/project.py:678
 msgid "The file already exists"
 msgstr "Xa existe o ficheiro"
 
-#: ../src/devedeng/project.py:730
+#: ../src/devedeng/project.py:744 ../src/devedeng/project.py:766
+msgid "Page jump"
+msgstr ""
+
+#: ../src/devedeng/project.py:746
 msgid "The following files in the project could not be added again:"
 msgstr "Non poderán volver engadirse ao proxecto os seguintes ficheiros:"
 
-#: ../src/devedeng/runner.py:91
+#: ../src/devedeng/runner.py:90 ../src/devedeng/runner.py:91
 msgid "Cancel the current job?"
 msgstr "Cancelar o traballo actual?"
 
-#: ../src/devedeng/settings.py:45 ../src/devedeng/settings.py:61
+#: ../src/devedeng/settings.py:45 ../src/devedeng/settings.py:63
 msgid "Use all cores"
 msgstr "Usar todos os núcleos"
 
-#: ../src/devedeng/settings.py:49
+#: ../src/devedeng/settings.py:50
 #, python-format
 msgid "Use %(X)d core"
 msgid_plural "Use %(X)d cores"
 msgstr[0] "Usar %(X)d núcleo"
 msgstr[1] "Usar %(X)d núcleos"
 
-#: ../src/devedeng/settings.py:55
+#: ../src/devedeng/settings.py:57
 #, python-format
 msgid "Use all except %(X)d core"
 msgid_plural "Use all except %(X)d cores"
 msgstr[0] "Usar todos agás %(X) núcleo"
 msgstr[1] "Usar todos agás %(X) núcleos"
 
-#: ../src/devedeng/settings.py:121
+#: ../src/devedeng/settings.py:128
 msgid "No discs supported"
 msgstr "Non hai discos admitidos"
 
@@ -311,804 +327,602 @@ msgstr "Engadindo %(L)s subtítulos a %(X)s"
 msgid "Title %(X)d"
 msgstr "Título %(X)d"
 
-#: ../src/devedeng/vcdimager_converter.py:46
+#: ../src/devedeng/vcdimager_converter.py:48
 msgid "Creating CD image"
 msgstr "Creando a imaxe de CD"
 
-#: ../data/interface/wabout.ui.h:1
-msgid "2014 Raster Software Vigo"
-msgstr "2014 Raster Software Vigo"
-
-#: ../data/interface/wadd_files.ui.h:1
-msgid "Add new file(s)"
-msgstr "Engadir novo(s) ficheiro(s)"
-
-#: ../data/interface/wask_subtitles.ui.h:1
-msgid "File:"
-msgstr "Ficheiro:"
-
-#: ../data/interface/wask_subtitles.ui.h:2
-msgid "Encoding:"
-msgstr "Codificación:"
-
-#: ../data/interface/wask_subtitles.ui.h:3
-msgid "Language:"
-msgstr "Idioma:"
-
-#: ../data/interface/wask_subtitles.ui.h:4
-msgid "Put subtitles upper"
-msgstr "Poñer os subtítulos máis arriba"
-
-#: ../data/interface/wcreate.ui.h:1
-msgid "devede"
-msgstr "devede"
-
-#: ../data/interface/wcreate.ui.h:2
-msgid ""
-"Choose the folder where Devede will create the files and a name for it. Do "
-"not use a folder in a VFAT/FAT32 drive. Characters /, | and \\ are not "
-"accepted and will be replaced by underscores."
-msgstr ""
-"Escolla o directorio no que DeVeDe creará os ficheiros, así como un nome "
-"para el. Non use un directorio que estea nunha unidade VFAT/FAT32. Non se "
-"admiten os caracteres /, | e \\, serán substituídos por guións baixos."
-
-#: ../data/interface/wcreate.ui.h:3
-msgid "Shutdown computer when disc is done"
-msgstr "Apagar a computadora cando o disco esté feito"
-
-#: ../data/interface/wdone.ui.h:1
-msgid "Burn"
-msgstr "Gravar"
-
-#: ../data/interface/wdone.ui.h:2
-msgid "Job done!"
-msgstr "Rematado!"
-
-#: ../data/interface/wdone.ui.h:3 ../data/interface/werror.ui.h:2
-msgid "Debugging data"
-msgstr "Datos de depuración"
-
-#: ../data/interface/werror.ui.h:1
-msgid "There was an error while creating the disc."
-msgstr "Produciuse un erro ao crear o disco."
-
-#: ../data/interface/wfile_properties.ui.h:1
-msgid "Show this title in the menu"
-msgstr "Amosar este título no menú"
-
-#: ../data/interface/wfile_properties.ui.h:2
-msgid "<b>Title</b>"
-msgstr "<b>Título</b>"
-
-#: ../data/interface/wfile_properties.ui.h:3
-msgid "Path:"
-msgstr "Ruta:"
-
-#: ../data/interface/wfile_properties.ui.h:4
-msgid "Original size (pixels):"
-msgstr "Tamaño orixinal (píxeles):"
-
-#: ../data/interface/wfile_properties.ui.h:5
-msgid "Original length (seconds):"
-msgstr "Lonxitude orixinal(segundos):"
-
-#: ../data/interface/wfile_properties.ui.h:6
-msgid "Original aspect ratio:"
-msgstr "Relación de aspecto orixinal:"
-
-#: ../data/interface/wfile_properties.ui.h:7
-msgid "Frames per second:"
-msgstr "Fotogramas por segundo:"
-
-#: ../data/interface/wfile_properties.ui.h:8
-msgid "Original audio rate (Kbits/sec):"
-msgstr "Taxa orixinal de son (Kbits/seg):"
-
-#: ../data/interface/wfile_properties.ui.h:9
-msgid "Original video rate (Kbits/sec):"
-msgstr "Taxa orixinal de vídeo (Kbits/seg):"
-
-#: ../data/interface/wfile_properties.ui.h:10
-msgid "<b>File info</b>"
-msgstr "<b>Información do ficheiro</b>"
-
-#: ../data/interface/wfile_properties.ui.h:11 ../data/interface/wmessage.ui.h:1
-msgid "column"
-msgstr "columna"
-
-#: ../data/interface/wfile_properties.ui.h:12
-msgid "Select all"
-msgstr "Seleccionar todo"
-
-#: ../data/interface/wfile_properties.ui.h:13
-msgid "Unselect all"
-msgstr "Desmarcar todo"
-
-#: ../data/interface/wfile_properties.ui.h:14
-msgid "<b>Set properties to these files</b>"
-msgstr "<b>Estabelecer as propiedades para estes ficheiros</b>"
-
-#: ../data/interface/wfile_properties.ui.h:15
-msgid "PAL/SECAM"
-msgstr "PAL/SECAM"
-
-#: ../data/interface/wfile_properties.ui.h:16 ../data/interface/wmain.ui.h:16
-msgid "NTSC"
-msgstr "NTSC"
-
-#: ../data/interface/wfile_properties.ui.h:17
-msgid "<b>Video format</b>"
-msgstr "<b>Formato do vídeo</b>"
-
-#: ../data/interface/wfile_properties.ui.h:18
-msgid "300"
-msgstr "300"
-
-#: ../data/interface/wfile_properties.ui.h:19
-msgid "Reset"
-msgstr "Restablecer"
-
-#: ../data/interface/wfile_properties.ui.h:21
-#, no-c-format
-msgid "<b>Volume (%)</b>"
-msgstr "<b>Volume (%)</b>"
-
-#: ../data/interface/wfile_properties.ui.h:22
-msgid "Automatic"
-msgstr "Automático"
-
-#: ../data/interface/wfile_properties.ui.h:23
-msgid "5000"
-msgstr "5000"
-
-#: ../data/interface/wfile_properties.ui.h:24
-msgid "<b>Video rate (KBits/sec)</b>"
-msgstr "<b>Taxa de vídeo (KBits/seg</b>"
-
-#: ../data/interface/wfile_properties.ui.h:25
-msgid "224"
-msgstr "224"
-
-#: ../data/interface/wfile_properties.ui.h:26
-msgid "<b>Audio rate (KBits/sec)</b>"
-msgstr "<b>Taxa de son(KBits/seg)</b>"
-
-#: ../data/interface/wfile_properties.ui.h:27
-msgid "5"
-msgstr "5"
-
-#: ../data/interface/wfile_properties.ui.h:28
-msgid "Size (in minutes) for each chapter:"
-msgstr "Tamaño (en minutos) para cada capítulo:"
-
-#: ../data/interface/wfile_properties.ui.h:29
-msgid "Split the file in chapters (for easy seeking)"
-msgstr "Dividir o ficheiro en capítulos (para facilitar a súa busca)"
-
-#: ../data/interface/wfile_properties.ui.h:30
-msgid "Manual chapter list (split by comma in mm:ss format):"
-msgstr ""
-
-#: ../data/interface/wfile_properties.ui.h:31
-msgid "<b>Division in chapters</b>"
-msgstr "<b>División en capítulos</b>"
-
-#: ../data/interface/wfile_properties.ui.h:32
-msgid "General"
-msgstr "Xeral"
-
-#: ../data/interface/wfile_properties.ui.h:33
-msgid "Language"
-msgstr "Idioma"
-
-#: ../data/interface/wfile_properties.ui.h:34
-msgid "Subtitle"
-msgstr "Subtítulo"
-
-#: ../data/interface/wfile_properties.ui.h:35
-msgid "Font size:"
-msgstr "Tamaño do tipo de letra:"
-
-#: ../data/interface/wfile_properties.ui.h:36
-msgid "Force subtitles"
-msgstr "Forzar subtítulos"
-
-#: ../data/interface/wfile_properties.ui.h:37
-msgid "Fill color:"
-msgstr "Cor de recheo:"
-
-#: ../data/interface/wfile_properties.ui.h:38
-msgid "Outline color:"
-msgstr "Cor do bordo:"
-
-#: ../data/interface/wfile_properties.ui.h:39
-msgid "Outline thickness:"
-msgstr "Grosor do bordo:"
-
-#: ../data/interface/wfile_properties.ui.h:40
-msgid "Subtitles"
-msgstr "Subtítulos"
-
-#: ../data/interface/wfile_properties.ui.h:41
-msgid "1920x1080"
-msgstr "1920x1080"
-
-#: ../data/interface/wfile_properties.ui.h:42
-msgid "1280x720"
-msgstr "1280x720"
-
-#: ../data/interface/wfile_properties.ui.h:43
-msgid "720x480"
-msgstr "720x480"
-
-#: ../data/interface/wfile_properties.ui.h:44
-msgid "704x480"
-msgstr "704x480"
-
-#: ../data/interface/wfile_properties.ui.h:45
-msgid "480x480"
-msgstr "480x480"
-
-#: ../data/interface/wfile_properties.ui.h:46
-msgid "352x480"
-msgstr "352x480"
-
-#: ../data/interface/wfile_properties.ui.h:47
-msgid "352x240"
-msgstr "352x240"
-
-#: ../data/interface/wfile_properties.ui.h:48
-msgid "720x576"
-msgstr "720x576"
-
-#: ../data/interface/wfile_properties.ui.h:49
-msgid "704x576"
-msgstr "704x576"
-
-#: ../data/interface/wfile_properties.ui.h:50
-msgid "480x576"
-msgstr "480x576"
-
-#: ../data/interface/wfile_properties.ui.h:51
-msgid "352x576"
-msgstr "352x576"
-
-#: ../data/interface/wfile_properties.ui.h:52
-msgid "352x288"
-msgstr "352x288"
-
-#: ../data/interface/wfile_properties.ui.h:53
-msgid "<b>Final size</b>"
-msgstr "<b>Tamaño final</b>"
-
-#: ../data/interface/wfile_properties.ui.h:54
-msgid "4:3"
-msgstr "4:3"
-
-#: ../data/interface/wfile_properties.ui.h:55
-msgid "16:9"
-msgstr "16:9"
-
-#: ../data/interface/wfile_properties.ui.h:56
-msgid "<b>Aspect ratio</b>"
-msgstr "<b>Relación de aspecto</b>"
-
-#: ../data/interface/wfile_properties.ui.h:57
-msgid "Horizontal mirror"
-msgstr "Espello horizontal"
-
-#: ../data/interface/wfile_properties.ui.h:58
-msgid "Vertical mirror"
-msgstr "Espello vertical"
-
-#: ../data/interface/wfile_properties.ui.h:59
-msgid "<b>Mirror</b>"
-msgstr "<b>Espello</b>"
-
-#: ../data/interface/wfile_properties.ui.h:60
-msgid "No rotation"
-msgstr "Non rotar"
-
-#: ../data/interface/wfile_properties.ui.h:61
-msgid "90 degrees (clockwise)"
-msgstr "90 graos (sentido horario)"
-
-#: ../data/interface/wfile_properties.ui.h:62
-msgid "180 degrees"
-msgstr "180 graos"
-
-#: ../data/interface/wfile_properties.ui.h:63
-msgid "90 degrees (counter-clockwise)"
-msgstr "90 graos (sentido antihorario)"
-
-#: ../data/interface/wfile_properties.ui.h:64
-msgid "<b>Rotation</b>"
-msgstr "<b>Rotación</b>"
-
-#: ../data/interface/wfile_properties.ui.h:65
-msgid "Add black bars"
-msgstr "Engadir bandas negras"
-
-#: ../data/interface/wfile_properties.ui.h:66
-msgid "Scale picture"
-msgstr "Escalar a imaxe"
-
-#: ../data/interface/wfile_properties.ui.h:67
-msgid "Cut picture"
-msgstr "Cortar a imaxe"
-
-#: ../data/interface/wfile_properties.ui.h:68
-msgid "<b>Scaling mode</b>"
-msgstr "<b>Tipo de escalado</b>"
-
-#: ../data/interface/wfile_properties.ui.h:69
-msgid "Video options"
-msgstr "Opcións de vídeo"
-
-#: ../data/interface/wfile_properties.ui.h:70
-msgid "Use dual pass encoding (better quality, much slower conversion)"
-msgstr ""
-"Usar a codificación en dúas pasadas (máis calidade pero conversión máis "
-"lenta)"
-
-#: ../data/interface/wfile_properties.ui.h:71
-msgid "<b>Two pass encoding</b>"
-msgstr "<b>Codificación en dúas pasadas</b>"
-
-#: ../data/interface/wfile_properties.ui.h:72
-msgid "Don't deinterlace"
-msgstr "Non desentrelazar"
-
-#: ../data/interface/wfile_properties.ui.h:73
-msgid "FFMpeg deinterlacing filter"
-msgstr "Filtro de desentrelazado de FFMpeg"
-
-#: ../data/interface/wfile_properties.ui.h:74
-msgid "YADIF deinterlacing filter"
-msgstr "Filtro de desentrelazado YADIF"
-
-#: ../data/interface/wfile_properties.ui.h:75
-msgid "<b>Deinterlacing</b>"
-msgstr "<b>Desentrelazado</b>"
-
-#: ../data/interface/wfile_properties.ui.h:76
-msgid "Quality"
-msgstr "Calidade"
-
-#: ../data/interface/wfile_properties.ui.h:77
-msgid "Audio delay (in seconds):"
-msgstr "Retardo do son (en segundos):"
-
-#: ../data/interface/wfile_properties.ui.h:78
-msgid "Create DVD with 5.1 channel sound"
-msgstr "Facer o DVD con son 5.1"
-
-#: ../data/interface/wfile_properties.ui.h:79
-msgid ""
-"This file already has AC3 sound (copy audio data instead of recompress it)"
-msgstr ""
-"Este ficheiro xa ten son en formato AC3 (copiar o audio no canto de "
-"recomprimilo)"
-
-#: ../data/interface/wfile_properties.ui.h:80
-msgid "<b>Audio</b>"
-msgstr "<b>Son</b>"
-
-#: ../data/interface/wfile_properties.ui.h:81
-msgid "Audio"
-msgstr "Son"
-
-#: ../data/interface/wfile_properties.ui.h:82
-#: ../data/interface/wtitle_properties.ui.h:3
-msgid "Stop reproduction/show disc menu"
-msgstr "Parar a reprodución/amosar o menú"
-
-#: ../data/interface/wfile_properties.ui.h:83
-#: ../data/interface/wtitle_properties.ui.h:4
-msgid "Play the first title"
-msgstr "Reproducir o primeiro título"
-
-#: ../data/interface/wfile_properties.ui.h:84
-#: ../data/interface/wtitle_properties.ui.h:5
-msgid "Play the previous title"
-msgstr "Reproducir o título anterior"
-
-#: ../data/interface/wfile_properties.ui.h:85
-#: ../data/interface/wtitle_properties.ui.h:6
-msgid "Play this title again (loop)"
-msgstr "Reproducir este título de novo (bucle)"
-
-#: ../data/interface/wfile_properties.ui.h:86
-#: ../data/interface/wtitle_properties.ui.h:7
-msgid "Play the next title"
-msgstr "Reproducir o título seguinte"
-
-#: ../data/interface/wfile_properties.ui.h:87
-#: ../data/interface/wtitle_properties.ui.h:8
-msgid "Play the last title"
-msgstr "Reproducir o último título"
-
-#: ../data/interface/wfile_properties.ui.h:88
-#: ../data/interface/wtitle_properties.ui.h:9
-msgid "<b>Action to perform when this title ends</b>"
-msgstr "<b>Acción que facer cando este título remate</b>"
-
-#: ../data/interface/wfile_properties.ui.h:89
-msgid "Actions"
-msgstr "Accións"
-
-#: ../data/interface/wfile_properties.ui.h:90
-msgid "This file is already a DVD/xCD-suitable MPEG-PS file"
-msgstr "Este ficheiro xa está nun formato MPEG-PS válido para un disco DVD/xCD"
-
-#: ../data/interface/wfile_properties.ui.h:91
-msgid "Repack audio and video without reencoding (useful for VOB files)"
-msgstr "Empaquetar son e vídeo sen recodificar (útil para ficheiros VOB)"
-
-#: ../data/interface/wfile_properties.ui.h:92
-msgid "Use a GOP of 12 frames (improves compatibility)"
-msgstr "Usar un GOP de 12 fotogramas (mellora a compatibilidade)"
-
-#: ../data/interface/wfile_properties.ui.h:93
-msgid "<b>Special</b>"
-msgstr "<b>Especial</b>"
-
-#: ../data/interface/wfile_properties.ui.h:94
-msgid "Misc"
-msgstr "Misc"
-
-#: ../data/interface/wfile_properties.ui.h:95
-msgid "<b>Options</b>"
-msgstr "<b>Opcións</b>"
-
-#: ../data/interface/wfile_properties.ui.h:96 ../data/interface/wmain.ui.h:10
-msgid "Preview"
-msgstr "Previsualizar"
-
-#: ../data/interface/wmain.ui.h:1
-msgid "Devede"
-msgstr "Devede"
-
-#: ../data/interface/wmain.ui.h:2
-msgid "_File"
-msgstr "_Ficheiro"
-
-#: ../data/interface/wmain.ui.h:3
-msgid "_Edit"
-msgstr "_Editar"
-
-#: ../data/interface/wmain.ui.h:4
-msgid "Set multiproperties"
-msgstr "Estabelecer múltiplas propiedades"
-
-#: ../data/interface/wmain.ui.h:5
-msgid "_Help"
-msgstr "_Axuda"
-
-#: ../data/interface/wmain.ui.h:6
-msgid "Show documentation"
-msgstr ""
-
-#: ../data/interface/wmain.ui.h:7
-msgid "Title"
-msgstr "Título"
-
-#: ../data/interface/wmain.ui.h:8
-msgid "Duration"
-msgstr "Duración"
-
-#: ../data/interface/wmain.ui.h:9
-msgid "In menu"
-msgstr "No menú"
-
-#: ../data/interface/wmain.ui.h:11
-msgid "<b>Files</b>"
-msgstr "<b>Ficheiros</b>"
-
-#: ../data/interface/wmain.ui.h:12
-msgid "Media size:"
-msgstr "Tamaño do disco:"
-
-#: ../data/interface/wmain.ui.h:13
-msgid "Adjust disc usage"
-msgstr "Axustar o uso de disco"
-
-#: ../data/interface/wmain.ui.h:14
-msgid "<b>Disc usage</b>"
-msgstr "<b>Ocupación do disco</b>"
-
-#: ../data/interface/wmain.ui.h:15
-msgid "PAL"
-msgstr "PAL"
-
-#: ../data/interface/wmain.ui.h:17
-msgid "<b>Default format</b>"
-msgstr "<b>Formato predeterminado</b>"
-
-#: ../data/interface/wmain.ui.h:18
-msgid "Create a menu with the titles"
-msgstr "Crear un menú cos títulos"
-
-#: ../data/interface/wmain.ui.h:19
-msgid "Menu options"
-msgstr "Opcións do menú"
-
-#: ../data/interface/wmain.ui.h:20
-msgid "<b>Menus</b>"
-msgstr "<b>Menús</b>"
-
-#: ../data/interface/wmenu.ui.h:1
-msgid "Text:"
-msgstr "Texto:"
-
-#: ../data/interface/wmenu.ui.h:2
-msgid "Font:"
-msgstr "Tipo de letra:"
-
-#: ../data/interface/wmenu.ui.h:3
-msgid "Text color:"
-msgstr "Cor do texto:"
-
-#: ../data/interface/wmenu.ui.h:4
-msgid "Shadow color:"
-msgstr "Cor da sombra:"
-
-#: ../data/interface/wmenu.ui.h:5
-msgid "Vertical position (percent):"
-msgstr "Posición vertical (porcentaxe)"
-
-#: ../data/interface/wmenu.ui.h:6
-msgid "Horizontal position (percent):"
-msgstr "Posición horizontal (porcentaxe)"
-
-#: ../data/interface/wmenu.ui.h:7
-msgid "<b>Menu title</b>"
-msgstr "<b>Título do menú</b>"
-
-#: ../data/interface/wmenu.ui.h:8
-msgid "Default background"
-msgstr "Fondo predeterminado"
-
-#: ../data/interface/wmenu.ui.h:9
-msgid "<b>Menu background</b>"
-msgstr "<b>Fondo do menú</b>"
-
-#: ../data/interface/wmenu.ui.h:10
-msgid "Menu without sound"
-msgstr "Menú sen son"
-
-#: ../data/interface/wmenu.ui.h:11
-msgid "Audio format:"
-msgstr "Formato do son:"
-
-#: ../data/interface/wmenu.ui.h:12
-msgid "MP2"
-msgstr "MP2"
-
-#: ../data/interface/wmenu.ui.h:13
-msgid "AC3"
-msgstr "AC3"
-
-#: ../data/interface/wmenu.ui.h:14
-msgid "<b>Menu music</b>"
-msgstr "<b>Música do menú</b>"
-
-#: ../data/interface/wmenu.ui.h:15
-msgid "<b>Horizontal</b>"
-msgstr "<b>Horizontal</b>"
-
-#: ../data/interface/wmenu.ui.h:16
-msgid "<b>Margins (percent)</b>"
-msgstr "<b>Marxes (porcentaxe)</b>"
-
-#: ../data/interface/wmenu.ui.h:17
-msgid "Left"
-msgstr "Esquerda"
-
-#: ../data/interface/wmenu.ui.h:18
-msgid "Center"
-msgstr "Centro"
-
-#: ../data/interface/wmenu.ui.h:19
-msgid "Right"
-msgstr "Dereita"
-
-#: ../data/interface/wmenu.ui.h:20
-msgid "<b>Menu position</b>"
-msgstr "<b>Posición do menú</b>"
-
-#: ../data/interface/wmenu.ui.h:21
-msgid "Unselected titles:"
-msgstr "Títulos non seleccionados:"
-
-#: ../data/interface/wmenu.ui.h:22
-msgid "Shadows:"
-msgstr "Sombras:"
-
-#: ../data/interface/wmenu.ui.h:23
-msgid "Selected title:"
-msgstr "Título seleccionado"
-
-#: ../data/interface/wmenu.ui.h:24
-msgid "Background color:"
-msgstr "Cor do fondo:"
-
-#: ../data/interface/wmenu.ui.h:25
-msgid "<b>Menu font and colors</b>"
-msgstr "<b>Cores e tipo de letra do menú</b>"
-
-#: ../data/interface/wmenu.ui.h:26
-msgid "Show menu at disk startup"
-msgstr "Amosar o menú ao iniciar o disco"
-
-#: ../data/interface/wmenu.ui.h:27
-msgid "Jump to the first title at startup"
-msgstr "Reproducir o primeiro título ao iniciar o disco"
-
-#: ../data/interface/wmenu.ui.h:28
-msgid "Provide \"Play All\" option"
-msgstr ""
-
-#: ../data/interface/wmenu.ui.h:29
-msgid "<b>Disc startup options</b>"
-msgstr "<b>Opcións de inicio do disco</b>"
-
-#: ../data/interface/wmenu.ui.h:30
-msgid "Show titles as selected"
-msgstr "Amosar os títulos como seleccionados"
-
-#: ../data/interface/wmenu.ui.h:31
-msgid "<b>Preview</b>"
-msgstr "<b>Vista previa do vídeo</b>"
-
-#: ../data/interface/wmenu.ui.h:32
-msgid "<b>Menu preview</b>"
-msgstr "<b>Vista previa do menú</b>"
-
-#: ../data/interface/wneeded.ui.h:1
-msgid "Programs needed by Devede NG"
-msgstr "Programas necesarios para Devede NG"
-
-#: ../data/interface/wpreview.ui.h:1
-msgid ""
-"<b>Preview video</b>\n"
-"\n"
-"Devede will create a preview with the selected parameters, so you will be "
-"able to check the video quality, audio sync and so on."
-msgstr ""
-"<b>Vista previa do vídeo</b>\n"
-"\n"
-"DeVeDe creara unha vista previa cos parámetros seleccionados, para que poida "
-"comprobar a calidade do vídeo, a sincronización do son, etc."
-
-#: ../data/interface/wpreview.ui.h:4
-msgid "Preview length:"
-msgstr "Duración da vista previa:"
-
-#: ../data/interface/wprogress.ui.h:1
-msgid "Creating..."
-msgstr "Creando..."
-
-#: ../data/interface/wprogress.ui.h:2
-msgid "Creating disc"
-msgstr "Creando o disco"
-
-#: ../data/interface/wprogress.ui.h:3
-msgid "Project progress"
-msgstr "Progreso do proxecto"
-
-#: ../data/interface/wselect_disk.ui.h:1
-msgid "Devede NG"
-msgstr "Devede NG"
-
-#: ../data/interface/wselect_disk.ui.h:2
-msgid "<b>Choose the disc type you want to create with Devede</b>"
-msgstr "<b>Escolla o tipo de disco que quere crear con DeVeDe</b>"
-
-#: ../data/interface/wselect_disk.ui.h:3
-msgid ""
-"<b>Video DVD</b>\n"
-"Creates a video DVD suitable for all DVD home players"
-msgstr ""
-"<b>Vídeo DVD</b>\n"
-"Crea un DVD de vídeo válido para calquera reprodutor doméstico de DVD"
-
-#: ../data/interface/wselect_disk.ui.h:5
-msgid ""
-"<b>VideoCD</b>\n"
-"Creates a VideoCD, with a picture quality equivalent to VHS"
-msgstr ""
-"<b>VideoCD</b>\n"
-"Crea un VideoCD, cunha calidade de imaxe equivalente a VHS"
-
-#: ../data/interface/wselect_disk.ui.h:7
-msgid ""
-"<b>Super VideoCD</b>\n"
-"Creates a VideoCD with better picture quality"
-msgstr ""
-"<b>Super VideoCD</b>\n"
-"Crea un VideoCD con mellor calidade de imaxe"
-
-#: ../data/interface/wselect_disk.ui.h:9
-msgid ""
-"<b>China VideoDisc</b>\n"
-"Another kind of Super VideoCD"
-msgstr ""
-"<b>China VideoDisc</b>\n"
-"Outro tipo de Super VideoCD"
-
-#: ../data/interface/wselect_disk.ui.h:11
-msgid ""
-"<b>DivX / MPEG-4</b>\n"
-"Creates files compliant with DivX home players"
-msgstr ""
-"<b>DivX / MPEG-4</b>\n"
-"Crea ficheiros compatíbeis con reprodutores DivX domésticos"
-
-#: ../data/interface/wselect_disk.ui.h:13
-msgid ""
-"<b>Matroska / H.264</b>\n"
-"Creates H.264 files in a MKV container"
-msgstr ""
-"<b>Matroska / H.264</b>\n"
-"Crea ficheiros H.264 nun contedor MKV"
-
-#: ../data/interface/wselect_disk.ui.h:15
-msgid "Programs needed by Devede"
-msgstr "Programas necesarios para Devede"
-
-#: ../data/interface/wsettings.ui.h:1
-msgid "<b>Multicore CPUs</b>"
-msgstr "<b>CPU multinúcleo</b>"
-
-#: ../data/interface/wsettings.ui.h:2
-msgid "Temporary files folder:"
-msgstr "Directorio para os ficheiros temporais:"
-
-#: ../data/interface/wsettings.ui.h:3
-msgid "<b>Folders</b>"
-msgstr "<b>Cartafoles</b>"
-
-#: ../data/interface/wsettings.ui.h:4
-msgid "Play preview:"
-msgstr "Reproducir a vista previa"
-
-#: ../data/interface/wsettings.ui.h:5
-msgid "Get video info:"
-msgstr "Obter información do vídeo:"
-
-#: ../data/interface/wsettings.ui.h:6
-msgid "Convert menus:"
-msgstr "Converter menús:"
-
-#: ../data/interface/wsettings.ui.h:7
-msgid "Convert videos:"
-msgstr "Converter vídeos:"
-
-#: ../data/interface/wsettings.ui.h:8
-msgid "Burn ISOs:"
-msgstr "Gravar ISO:"
-
-#: ../data/interface/wsettings.ui.h:9
-msgid "Disc types supported:"
-msgstr "Tipos de disco admitidos:"
-
-#: ../data/interface/wsettings.ui.h:10
-msgid "Create ISOs:"
-msgstr "Crear as ISO:"
-
-#: ../data/interface/wsettings.ui.h:11
-msgid "<b>Backends</b>"
-msgstr "<b>Infraestruturas</b>"
-
-#: ../data/interface/wtitle_properties.ui.h:1
-msgid "Title properties"
-msgstr "Propiedades do título"
-
-#: ../data/interface/wtitle_properties.ui.h:2
-msgid "<b>Title's name</b>"
-msgstr "<b>Nome do título</b>"
+#~ msgid "Page %(X)d of %(Y)d"
+#~ msgstr "Páxina %(X)d de %(Y)d"
+
+#~ msgid "2014 Raster Software Vigo"
+#~ msgstr "2014 Raster Software Vigo"
+
+#~ msgid "Add new file(s)"
+#~ msgstr "Engadir novo(s) ficheiro(s)"
+
+#~ msgid "File:"
+#~ msgstr "Ficheiro:"
+
+#~ msgid "Encoding:"
+#~ msgstr "Codificación:"
+
+#~ msgid "Language:"
+#~ msgstr "Idioma:"
+
+#~ msgid "Put subtitles upper"
+#~ msgstr "Poñer os subtítulos máis arriba"
+
+#~ msgid "devede"
+#~ msgstr "devede"
+
+#~ msgid ""
+#~ "Choose the folder where Devede will create the files and a name for it. "
+#~ "Do not use a folder in a VFAT/FAT32 drive. Characters /, | and \\ are not "
+#~ "accepted and will be replaced by underscores."
+#~ msgstr ""
+#~ "Escolla o directorio no que DeVeDe creará os ficheiros, así como un nome "
+#~ "para el. Non use un directorio que estea nunha unidade VFAT/FAT32. Non se "
+#~ "admiten os caracteres /, | e \\, serán substituídos por guións baixos."
+
+#~ msgid "Shutdown computer when disc is done"
+#~ msgstr "Apagar a computadora cando o disco esté feito"
+
+#~ msgid "Burn"
+#~ msgstr "Gravar"
+
+#~ msgid "Job done!"
+#~ msgstr "Rematado!"
+
+#~ msgid "Debugging data"
+#~ msgstr "Datos de depuración"
+
+#~ msgid "There was an error while creating the disc."
+#~ msgstr "Produciuse un erro ao crear o disco."
+
+#~ msgid "Show this title in the menu"
+#~ msgstr "Amosar este título no menú"
+
+#~ msgid "<b>Title</b>"
+#~ msgstr "<b>Título</b>"
+
+#~ msgid "Path:"
+#~ msgstr "Ruta:"
+
+#~ msgid "Original size (pixels):"
+#~ msgstr "Tamaño orixinal (píxeles):"
+
+#~ msgid "Original length (seconds):"
+#~ msgstr "Lonxitude orixinal(segundos):"
+
+#~ msgid "Original aspect ratio:"
+#~ msgstr "Relación de aspecto orixinal:"
+
+#~ msgid "Frames per second:"
+#~ msgstr "Fotogramas por segundo:"
+
+#~ msgid "Original audio rate (Kbits/sec):"
+#~ msgstr "Taxa orixinal de son (Kbits/seg):"
+
+#~ msgid "Original video rate (Kbits/sec):"
+#~ msgstr "Taxa orixinal de vídeo (Kbits/seg):"
+
+#~ msgid "<b>File info</b>"
+#~ msgstr "<b>Información do ficheiro</b>"
+
+#~ msgid "column"
+#~ msgstr "columna"
+
+#~ msgid "Select all"
+#~ msgstr "Seleccionar todo"
+
+#~ msgid "Unselect all"
+#~ msgstr "Desmarcar todo"
+
+#~ msgid "<b>Set properties to these files</b>"
+#~ msgstr "<b>Estabelecer as propiedades para estes ficheiros</b>"
+
+#~ msgid "PAL/SECAM"
+#~ msgstr "PAL/SECAM"
+
+#~ msgid "NTSC"
+#~ msgstr "NTSC"
+
+#~ msgid "<b>Video format</b>"
+#~ msgstr "<b>Formato do vídeo</b>"
+
+#~ msgid "300"
+#~ msgstr "300"
+
+#~ msgid "Reset"
+#~ msgstr "Restablecer"
+
+#~ msgid "<b>Volume (%)</b>"
+#~ msgstr "<b>Volume (%)</b>"
+
+#~ msgid "Automatic"
+#~ msgstr "Automático"
+
+#~ msgid "5000"
+#~ msgstr "5000"
+
+#~ msgid "<b>Video rate (KBits/sec)</b>"
+#~ msgstr "<b>Taxa de vídeo (KBits/seg</b>"
+
+#~ msgid "224"
+#~ msgstr "224"
+
+#~ msgid "<b>Audio rate (KBits/sec)</b>"
+#~ msgstr "<b>Taxa de son(KBits/seg)</b>"
+
+#~ msgid "5"
+#~ msgstr "5"
+
+#~ msgid "Size (in minutes) for each chapter:"
+#~ msgstr "Tamaño (en minutos) para cada capítulo:"
+
+#~ msgid "Split the file in chapters (for easy seeking)"
+#~ msgstr "Dividir o ficheiro en capítulos (para facilitar a súa busca)"
+
+#~ msgid "<b>Division in chapters</b>"
+#~ msgstr "<b>División en capítulos</b>"
+
+#~ msgid "General"
+#~ msgstr "Xeral"
+
+#~ msgid "Language"
+#~ msgstr "Idioma"
+
+#~ msgid "Subtitle"
+#~ msgstr "Subtítulo"
+
+#~ msgid "Font size:"
+#~ msgstr "Tamaño do tipo de letra:"
+
+#~ msgid "Force subtitles"
+#~ msgstr "Forzar subtítulos"
+
+#~ msgid "Fill color:"
+#~ msgstr "Cor de recheo:"
+
+#~ msgid "Outline color:"
+#~ msgstr "Cor do bordo:"
+
+#~ msgid "Outline thickness:"
+#~ msgstr "Grosor do bordo:"
+
+#~ msgid "Subtitles"
+#~ msgstr "Subtítulos"
+
+#~ msgid "1920x1080"
+#~ msgstr "1920x1080"
+
+#~ msgid "1280x720"
+#~ msgstr "1280x720"
+
+#~ msgid "720x480"
+#~ msgstr "720x480"
+
+#~ msgid "704x480"
+#~ msgstr "704x480"
+
+#~ msgid "480x480"
+#~ msgstr "480x480"
+
+#~ msgid "352x480"
+#~ msgstr "352x480"
+
+#~ msgid "352x240"
+#~ msgstr "352x240"
+
+#~ msgid "720x576"
+#~ msgstr "720x576"
+
+#~ msgid "704x576"
+#~ msgstr "704x576"
+
+#~ msgid "480x576"
+#~ msgstr "480x576"
+
+#~ msgid "352x576"
+#~ msgstr "352x576"
+
+#~ msgid "352x288"
+#~ msgstr "352x288"
+
+#~ msgid "<b>Final size</b>"
+#~ msgstr "<b>Tamaño final</b>"
+
+#~ msgid "4:3"
+#~ msgstr "4:3"
+
+#~ msgid "16:9"
+#~ msgstr "16:9"
+
+#~ msgid "<b>Aspect ratio</b>"
+#~ msgstr "<b>Relación de aspecto</b>"
+
+#~ msgid "Horizontal mirror"
+#~ msgstr "Espello horizontal"
+
+#~ msgid "Vertical mirror"
+#~ msgstr "Espello vertical"
+
+#~ msgid "<b>Mirror</b>"
+#~ msgstr "<b>Espello</b>"
+
+#~ msgid "No rotation"
+#~ msgstr "Non rotar"
+
+#~ msgid "90 degrees (clockwise)"
+#~ msgstr "90 graos (sentido horario)"
+
+#~ msgid "180 degrees"
+#~ msgstr "180 graos"
+
+#~ msgid "90 degrees (counter-clockwise)"
+#~ msgstr "90 graos (sentido antihorario)"
+
+#~ msgid "<b>Rotation</b>"
+#~ msgstr "<b>Rotación</b>"
+
+#~ msgid "Add black bars"
+#~ msgstr "Engadir bandas negras"
+
+#~ msgid "Scale picture"
+#~ msgstr "Escalar a imaxe"
+
+#~ msgid "Cut picture"
+#~ msgstr "Cortar a imaxe"
+
+#~ msgid "<b>Scaling mode</b>"
+#~ msgstr "<b>Tipo de escalado</b>"
+
+#~ msgid "Video options"
+#~ msgstr "Opcións de vídeo"
+
+#~ msgid "Use dual pass encoding (better quality, much slower conversion)"
+#~ msgstr ""
+#~ "Usar a codificación en dúas pasadas (máis calidade pero conversión máis "
+#~ "lenta)"
+
+#~ msgid "<b>Two pass encoding</b>"
+#~ msgstr "<b>Codificación en dúas pasadas</b>"
+
+#~ msgid "Don't deinterlace"
+#~ msgstr "Non desentrelazar"
+
+#~ msgid "FFMpeg deinterlacing filter"
+#~ msgstr "Filtro de desentrelazado de FFMpeg"
+
+#~ msgid "YADIF deinterlacing filter"
+#~ msgstr "Filtro de desentrelazado YADIF"
+
+#~ msgid "<b>Deinterlacing</b>"
+#~ msgstr "<b>Desentrelazado</b>"
+
+#~ msgid "Quality"
+#~ msgstr "Calidade"
+
+#~ msgid "Audio delay (in seconds):"
+#~ msgstr "Retardo do son (en segundos):"
+
+#~ msgid "Create DVD with 5.1 channel sound"
+#~ msgstr "Facer o DVD con son 5.1"
+
+#~ msgid ""
+#~ "This file already has AC3 sound (copy audio data instead of recompress it)"
+#~ msgstr ""
+#~ "Este ficheiro xa ten son en formato AC3 (copiar o audio no canto de "
+#~ "recomprimilo)"
+
+#~ msgid "<b>Audio</b>"
+#~ msgstr "<b>Son</b>"
+
+#~ msgid "Audio"
+#~ msgstr "Son"
+
+#~ msgid "Stop reproduction/show disc menu"
+#~ msgstr "Parar a reprodución/amosar o menú"
+
+#~ msgid "Play the first title"
+#~ msgstr "Reproducir o primeiro título"
+
+#~ msgid "Play the previous title"
+#~ msgstr "Reproducir o título anterior"
+
+#~ msgid "Play this title again (loop)"
+#~ msgstr "Reproducir este título de novo (bucle)"
+
+#~ msgid "Play the next title"
+#~ msgstr "Reproducir o título seguinte"
+
+#~ msgid "Play the last title"
+#~ msgstr "Reproducir o último título"
+
+#~ msgid "<b>Action to perform when this title ends</b>"
+#~ msgstr "<b>Acción que facer cando este título remate</b>"
+
+#~ msgid "Actions"
+#~ msgstr "Accións"
+
+#~ msgid "This file is already a DVD/xCD-suitable MPEG-PS file"
+#~ msgstr ""
+#~ "Este ficheiro xa está nun formato MPEG-PS válido para un disco DVD/xCD"
+
+#~ msgid "Repack audio and video without reencoding (useful for VOB files)"
+#~ msgstr "Empaquetar son e vídeo sen recodificar (útil para ficheiros VOB)"
+
+#~ msgid "Use a GOP of 12 frames (improves compatibility)"
+#~ msgstr "Usar un GOP de 12 fotogramas (mellora a compatibilidade)"
+
+#~ msgid "<b>Special</b>"
+#~ msgstr "<b>Especial</b>"
+
+#~ msgid "Misc"
+#~ msgstr "Misc"
+
+#~ msgid "<b>Options</b>"
+#~ msgstr "<b>Opcións</b>"
+
+#~ msgid "Preview"
+#~ msgstr "Previsualizar"
+
+#~ msgid "Devede"
+#~ msgstr "Devede"
+
+#~ msgid "_File"
+#~ msgstr "_Ficheiro"
+
+#~ msgid "_Edit"
+#~ msgstr "_Editar"
+
+#~ msgid "Set multiproperties"
+#~ msgstr "Estabelecer múltiplas propiedades"
+
+#~ msgid "_Help"
+#~ msgstr "_Axuda"
+
+#~ msgid "Title"
+#~ msgstr "Título"
+
+#~ msgid "Duration"
+#~ msgstr "Duración"
+
+#~ msgid "<b>Files</b>"
+#~ msgstr "<b>Ficheiros</b>"
+
+#~ msgid "Media size:"
+#~ msgstr "Tamaño do disco:"
+
+#~ msgid "Adjust disc usage"
+#~ msgstr "Axustar o uso de disco"
+
+#~ msgid "<b>Disc usage</b>"
+#~ msgstr "<b>Ocupación do disco</b>"
+
+#~ msgid "PAL"
+#~ msgstr "PAL"
+
+#~ msgid "<b>Default format</b>"
+#~ msgstr "<b>Formato predeterminado</b>"
+
+#~ msgid "Create a menu with the titles"
+#~ msgstr "Crear un menú cos títulos"
+
+#~ msgid "Menu options"
+#~ msgstr "Opcións do menú"
+
+#~ msgid "<b>Menus</b>"
+#~ msgstr "<b>Menús</b>"
+
+#~ msgid "Text:"
+#~ msgstr "Texto:"
+
+#~ msgid "Font:"
+#~ msgstr "Tipo de letra:"
+
+#~ msgid "Text color:"
+#~ msgstr "Cor do texto:"
+
+#~ msgid "Shadow color:"
+#~ msgstr "Cor da sombra:"
+
+#~ msgid "Vertical position (percent):"
+#~ msgstr "Posición vertical (porcentaxe)"
+
+#~ msgid "Horizontal position (percent):"
+#~ msgstr "Posición horizontal (porcentaxe)"
+
+#~ msgid "<b>Menu title</b>"
+#~ msgstr "<b>Título do menú</b>"
+
+#~ msgid "Default background"
+#~ msgstr "Fondo predeterminado"
+
+#~ msgid "<b>Menu background</b>"
+#~ msgstr "<b>Fondo do menú</b>"
+
+#~ msgid "Menu without sound"
+#~ msgstr "Menú sen son"
+
+#~ msgid "Audio format:"
+#~ msgstr "Formato do son:"
+
+#~ msgid "MP2"
+#~ msgstr "MP2"
+
+#~ msgid "AC3"
+#~ msgstr "AC3"
+
+#~ msgid "<b>Menu music</b>"
+#~ msgstr "<b>Música do menú</b>"
+
+#~ msgid "<b>Horizontal</b>"
+#~ msgstr "<b>Horizontal</b>"
+
+#~ msgid "<b>Margins (percent)</b>"
+#~ msgstr "<b>Marxes (porcentaxe)</b>"
+
+#~ msgid "Left"
+#~ msgstr "Esquerda"
+
+#~ msgid "Center"
+#~ msgstr "Centro"
+
+#~ msgid "Right"
+#~ msgstr "Dereita"
+
+#~ msgid "<b>Menu position</b>"
+#~ msgstr "<b>Posición do menú</b>"
+
+#~ msgid "Unselected titles:"
+#~ msgstr "Títulos non seleccionados:"
+
+#~ msgid "Shadows:"
+#~ msgstr "Sombras:"
+
+#~ msgid "Selected title:"
+#~ msgstr "Título seleccionado"
+
+#~ msgid "Background color:"
+#~ msgstr "Cor do fondo:"
+
+#~ msgid "<b>Menu font and colors</b>"
+#~ msgstr "<b>Cores e tipo de letra do menú</b>"
+
+#~ msgid "Show menu at disk startup"
+#~ msgstr "Amosar o menú ao iniciar o disco"
+
+#~ msgid "Jump to the first title at startup"
+#~ msgstr "Reproducir o primeiro título ao iniciar o disco"
+
+#~ msgid "<b>Disc startup options</b>"
+#~ msgstr "<b>Opcións de inicio do disco</b>"
+
+#~ msgid "Show titles as selected"
+#~ msgstr "Amosar os títulos como seleccionados"
+
+#~ msgid "<b>Preview</b>"
+#~ msgstr "<b>Vista previa do vídeo</b>"
+
+#~ msgid "<b>Menu preview</b>"
+#~ msgstr "<b>Vista previa do menú</b>"
+
+#~ msgid "Programs needed by Devede NG"
+#~ msgstr "Programas necesarios para Devede NG"
+
+#~ msgid ""
+#~ "<b>Preview video</b>\n"
+#~ "\n"
+#~ "Devede will create a preview with the selected parameters, so you will be "
+#~ "able to check the video quality, audio sync and so on."
+#~ msgstr ""
+#~ "<b>Vista previa do vídeo</b>\n"
+#~ "\n"
+#~ "DeVeDe creara unha vista previa cos parámetros seleccionados, para que "
+#~ "poida comprobar a calidade do vídeo, a sincronización do son, etc."
+
+#~ msgid "Preview length:"
+#~ msgstr "Duración da vista previa:"
+
+#~ msgid "Creating..."
+#~ msgstr "Creando..."
+
+#~ msgid "Creating disc"
+#~ msgstr "Creando o disco"
+
+#~ msgid "Project progress"
+#~ msgstr "Progreso do proxecto"
+
+#~ msgid "Devede NG"
+#~ msgstr "Devede NG"
+
+#~ msgid "<b>Choose the disc type you want to create with Devede</b>"
+#~ msgstr "<b>Escolla o tipo de disco que quere crear con DeVeDe</b>"
+
+#~ msgid ""
+#~ "<b>Video DVD</b>\n"
+#~ "Creates a video DVD suitable for all DVD home players"
+#~ msgstr ""
+#~ "<b>Vídeo DVD</b>\n"
+#~ "Crea un DVD de vídeo válido para calquera reprodutor doméstico de DVD"
+
+#~ msgid ""
+#~ "<b>VideoCD</b>\n"
+#~ "Creates a VideoCD, with a picture quality equivalent to VHS"
+#~ msgstr ""
+#~ "<b>VideoCD</b>\n"
+#~ "Crea un VideoCD, cunha calidade de imaxe equivalente a VHS"
+
+#~ msgid ""
+#~ "<b>Super VideoCD</b>\n"
+#~ "Creates a VideoCD with better picture quality"
+#~ msgstr ""
+#~ "<b>Super VideoCD</b>\n"
+#~ "Crea un VideoCD con mellor calidade de imaxe"
+
+#~ msgid ""
+#~ "<b>China VideoDisc</b>\n"
+#~ "Another kind of Super VideoCD"
+#~ msgstr ""
+#~ "<b>China VideoDisc</b>\n"
+#~ "Outro tipo de Super VideoCD"
+
+#~ msgid ""
+#~ "<b>DivX / MPEG-4</b>\n"
+#~ "Creates files compliant with DivX home players"
+#~ msgstr ""
+#~ "<b>DivX / MPEG-4</b>\n"
+#~ "Crea ficheiros compatíbeis con reprodutores DivX domésticos"
+
+#~ msgid ""
+#~ "<b>Matroska / H.264</b>\n"
+#~ "Creates H.264 files in a MKV container"
+#~ msgstr ""
+#~ "<b>Matroska / H.264</b>\n"
+#~ "Crea ficheiros H.264 nun contedor MKV"
+
+#~ msgid "Programs needed by Devede"
+#~ msgstr "Programas necesarios para Devede"
+
+#~ msgid "<b>Multicore CPUs</b>"
+#~ msgstr "<b>CPU multinúcleo</b>"
+
+#~ msgid "Temporary files folder:"
+#~ msgstr "Directorio para os ficheiros temporais:"
+
+#~ msgid "<b>Folders</b>"
+#~ msgstr "<b>Cartafoles</b>"
+
+#~ msgid "Play preview:"
+#~ msgstr "Reproducir a vista previa"
+
+#~ msgid "Get video info:"
+#~ msgstr "Obter información do vídeo:"
+
+#~ msgid "Convert menus:"
+#~ msgstr "Converter menús:"
+
+#~ msgid "Convert videos:"
+#~ msgstr "Converter vídeos:"
+
+#~ msgid "Burn ISOs:"
+#~ msgstr "Gravar ISO:"
+
+#~ msgid "Disc types supported:"
+#~ msgstr "Tipos de disco admitidos:"
+
+#~ msgid "Create ISOs:"
+#~ msgstr "Crear as ISO:"
+
+#~ msgid "<b>Backends</b>"
+#~ msgstr "<b>Infraestruturas</b>"
+
+#~ msgid "Title properties"
+#~ msgstr "Propiedades do título"
+
+#~ msgid "<b>Title's name</b>"
+#~ msgstr "<b>Nome do título</b>"
 
 #~ msgid "Creating BIN/CUE files"
 #~ msgstr "Xerando a imaxe BIN/CUE"
