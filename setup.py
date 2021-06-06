@@ -14,6 +14,7 @@ except:
 def get_data_files():
     data_files = [
         (os.path.join('share', 'applications'), ['data/devede_ng.py.desktop']),
+        (os.path.join('share', 'metainfo'), ['data/devedeng.appdata.xml']),
         (os.path.join('share', 'pixmaps'), ['data/devedeng.svg']),
         (os.path.join('share', 'icons', 'hicolor',
                       'scalable', 'apps'), ['data/devedeng_icon.svg']),
