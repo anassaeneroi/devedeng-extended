@@ -27,6 +27,12 @@ import devedeng.project
 import devedeng.configuration_data
 import devedeng.choose_disc_type
 
+import pkg_resources
+
+print(pkg_resources.resource_dir)
+print(pkg_resources.resource_filename("devedeng", 'data/devede_ng.py.desktop'))
+
+
 config_data = devedeng.configuration_data.configuration.get_config()
 
 if config_data is None:
