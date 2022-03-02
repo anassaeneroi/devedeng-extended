@@ -93,6 +93,7 @@ class file_movie(devedeng.interface_manager.interface_manager):
         self.add_group("actions", ["action_stop", "action_play_first", "action_play_previous",
                                    "action_play_again", "action_play_next", "action_play_last"], "action_stop")
 
+        self.prerotation = 0
         self.add_integer_adjustment("volume", 100)
         if (self.disc_type == "dvd"):
             self.add_integer_adjustment("video_rate", 5000)
@@ -174,6 +175,7 @@ class file_movie(devedeng.interface_manager.interface_manager):
                 self.original_aspect_ratio = film_analizer.original_aspect_ratio
                 self.original_videorate = film_analizer.original_videorate
                 self.original_audiorate = film_analizer.original_audiorate
+                self.prerotation = film_analizer.prerotation
 
                 self.original_audiorate_uncompressed = film_analizer.original_audiorate_uncompressed
                 self.original_fps = film_analizer.original_fps
@@ -399,33 +401,34 @@ class file_movie(devedeng.interface_manager.interface_manager):
 
         if (self.rotation == "rotation_90") or (self.rotation == "rotation_270"):
             midle_aspect_ratio = 1.0 / self.original_aspect_ratio
+            original_width = self.original_height
+            original_height = self.original_width
         else:
+            original_width = self.original_width
+            original_height = self.original_height
             midle_aspect_ratio = self.original_aspect_ratio
 
         if midle_aspect_ratio == 0:
             midle_aspect_ratio = 1
 
         if self.scaling == "scale_picture":
-            self.width_midle = int(self.original_width)
-            self.height_midle = int(self.original_height)
+            self.width_midle = int(original_width)
+            self.height_midle = int(original_height)
         elif self.scaling == "add_black_bars":
+            print(f"Original width {original_width}x{original_height}; ratio original: {midle_aspect_ratio}; ratio nuevo: {self.aspect_ratio_final}")
             if midle_aspect_ratio > self.aspect_ratio_final:  # add horizontal black bars, at top and bottom
-                self.width_midle = int(self.original_width)
-                self.height_midle = int(
-                    self.original_height * midle_aspect_ratio / self.aspect_ratio_final)
+                self.width_midle = int(original_width)
+                self.height_midle = int(original_height * midle_aspect_ratio / self.aspect_ratio_final)
             else:  # add vertical black bars, at left and right
-                self.width_midle = int(
-                    self.original_width * self.aspect_ratio_final / midle_aspect_ratio)
-                self.height_midle = int(self.original_height)
+                self.width_midle = int(original_width * self.aspect_ratio_final / midle_aspect_ratio)
+                self.height_midle = int(original_height)
         else:  # cut picture
             if midle_aspect_ratio > self.aspect_ratio_final:
-                self.width_midle = int(
-                    self.original_width * self.aspect_ratio_final / midle_aspect_ratio)
-                self.height_midle = int(self.original_height)
+                self.width_midle = int(original_width * self.aspect_ratio_final / midle_aspect_ratio)
+                self.height_midle = int(original_height)
             else:
-                self.width_midle = int(self.original_width)
-                self.height_midle = int(
-                    self.original_height * midle_aspect_ratio / self.aspect_ratio_final)
+                self.width_midle = int(original_width)
+                self.height_midle = int(original_height * midle_aspect_ratio / self.aspect_ratio_final)
 
     def set_type(self, obj=None, disc_type=None):
         if (disc_type is not None):
