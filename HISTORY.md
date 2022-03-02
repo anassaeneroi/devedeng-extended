@@ -1,5 +1,8 @@
 # History of versions #
 
+* version 4.17.0 (2021-12-28)
+  * Added support for videos with "rotate" tag
+
 * version 4.16.0 (2019-10-13)
   * Added support for creating HEVC video in Matroska files
   * Changed distribution permissions to GPLv3 only

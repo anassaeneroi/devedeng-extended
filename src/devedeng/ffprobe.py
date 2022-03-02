@@ -87,7 +87,8 @@ class ffprobe(devedeng.executor.executor):
         self.original_audiorate = 0
         self.original_audiorate_uncompressed = 0
         self.original_fps = 0
-        self.original_aspect_ratio = 0
+        self.original_aspect_ratio = None
+        self.prerotation = 0
 
         self.config.append_static_log(
             "Getting data for {:s} with ffprobe".format(file_name))
@@ -108,6 +109,10 @@ class ffprobe(devedeng.executor.executor):
                     self.original_length = -1
 
             if (element["codec_type"] == "video"):
+                if "tags" in element:
+                    tags = element["tags"]
+                    if "rotate" in tags:
+                        self.prerotation = int(tags["rotate"])
                 self.video_streams += 1
                 self.video_list.append(element["index"])
                 if (self.video_streams == 1):
@@ -119,35 +124,32 @@ class ffprobe(devedeng.executor.executor):
                     self.original_fps = self.get_division(
                         element["avg_frame_rate"])
                     if ("display_aspect_ratio" in element):
-                        self.original_aspect_ratio = self.get_division(
-                            element["display_aspect_ratio"])
+                        self.original_aspect_ratio = self.get_division(element["display_aspect_ratio"])
 
             elif (element["codec_type"] == "audio"):
                 self.audio_streams += 1
                 self.audio_list.append(element["index"])
                 if (self.audio_streams == 1):
                     if ("bit_rate" in element):
-                        self.original_audiorate = int(
-                            float(element["bit_rate"])) / 1000
+                        self.original_audiorate = int(float(element["bit_rate"])) / 1000
                     self.original_audiorate_uncompressed = int(
                         float(element["sample_rate"]))
 
-        self.original_size = str(self.original_width) + \
-            "x" + str(self.original_height)
-        if (self.original_aspect_ratio is None) or (self.original_aspect_ratio <= 1.0):
+        self.original_size = str(self.original_width) + "x" + str(self.original_height)
+        if (self.original_aspect_ratio is None):
             if (self.original_height != 0):
-                self.original_aspect_ratio = (
-                    float(self.original_width)) / (float(self.original_height))
+                self.original_aspect_ratio = (float(self.original_width)) / (float(self.original_height))
+            else:
+                self.original_aspect_ratio = 1
 
-        if (self.original_aspect_ratio is not None):
-            self.original_aspect_ratio = (
-                float(int(self.original_aspect_ratio * 1000.0))) / 1000.0
+        self.original_aspect_ratio = (float(int(self.original_aspect_ratio * 1000.0))) / 1000.0
 
         if (len(self.video_list) == 0):
             return True  # the file is not a video file; maybe an audio-only file or another thing
 
         if self.original_length == -1:  # if it was unable to detect the duration, try to use the human readable format
             command_line = ["ffprobe", file_name]
+            print(f"Launching {command_line}")
             (stdout, stderr) = self.launch_process(command_line, False)
             try:
                 stdout2 = stdout.decode("utf-8") + \
@@ -155,14 +157,12 @@ class ffprobe(devedeng.executor.executor):
             except:
                 stdout2 = stdout.decode("latin1") + \
                     "\n" + stderr.decode("latin1")
-            self.config.append_static_log(
-                "Using ffprobe human readable format: " + str(stdout2))
+            self.config.append_static_log("Using ffprobe human readable format: " + str(stdout2))
             for line in stdout2.split("\n"):
                 line = line.strip()
                 if line.startswith("Duration: "):
                     self.original_length = self.get_time(line[10:])
                     break
 
-        self.config.append_static_log("Estimated length: {:d}; Resolution: {:s}".format(
-            self.original_length, self.original_size))
+        self.config.append_static_log("Estimated length: {:d}; Resolution: {:s}".format(self.original_length, self.original_size))
         return False  # no error
