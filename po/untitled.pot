@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2019-10-13 22:08+0200\n"
+"POT-Creation-Date: 2022-07-03 17:43+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -32,51 +32,51 @@ msgstr ""
 msgid "Subtitle files"
 msgstr ""
 
-#: ../src/devedeng/avconv.py:114 ../src/devedeng/ffmpeg.py:114
+#: ../src/devedeng/avconv.py:120 ../src/devedeng/ffmpeg.py:120
 #, python-format
 msgid "Converting %(X)s (pass 2)"
 msgstr ""
 
-#: ../src/devedeng/avconv.py:117 ../src/devedeng/ffmpeg.py:117
+#: ../src/devedeng/avconv.py:123 ../src/devedeng/ffmpeg.py:123
 #, python-format
 msgid "Converting %(X)s (pass 1)"
 msgstr ""
 
-#: ../src/devedeng/avconv.py:127
+#: ../src/devedeng/avconv.py:133 ../src/devedeng/ffmpeg.py:133
 #, python-format
 msgid "Converting %(X)s"
 msgstr ""
 
-#: ../src/devedeng/avconv.py:507
+#: ../src/devedeng/avconv.py:527
 #, python-format
 msgid "Creating menu %(X)d"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:156
-#: ../src/devedeng/choose_disc_type.py:167
-#: ../src/devedeng/choose_disc_type.py:183
-#: ../src/devedeng/choose_disc_type.py:194
-#: ../src/devedeng/choose_disc_type.py:205
-#: ../src/devedeng/choose_disc_type.py:215
-#: ../src/devedeng/choose_disc_type.py:221
-#: ../src/devedeng/choose_disc_type.py:227
+#: ../src/devedeng/choose_disc_type.py:165
+#: ../src/devedeng/choose_disc_type.py:176
+#: ../src/devedeng/choose_disc_type.py:192
+#: ../src/devedeng/choose_disc_type.py:203
+#: ../src/devedeng/choose_disc_type.py:214
+#: ../src/devedeng/choose_disc_type.py:224
+#: ../src/devedeng/choose_disc_type.py:230
+#: ../src/devedeng/choose_disc_type.py:236
 #, python-format
 msgid "\t%(program_name)s (not installed)\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:159
-#: ../src/devedeng/choose_disc_type.py:170
-#: ../src/devedeng/choose_disc_type.py:186
-#: ../src/devedeng/choose_disc_type.py:197
-#: ../src/devedeng/choose_disc_type.py:208
-#: ../src/devedeng/choose_disc_type.py:218
-#: ../src/devedeng/choose_disc_type.py:224
-#: ../src/devedeng/choose_disc_type.py:230
+#: ../src/devedeng/choose_disc_type.py:168
+#: ../src/devedeng/choose_disc_type.py:179
+#: ../src/devedeng/choose_disc_type.py:195
+#: ../src/devedeng/choose_disc_type.py:206
+#: ../src/devedeng/choose_disc_type.py:217
+#: ../src/devedeng/choose_disc_type.py:227
+#: ../src/devedeng/choose_disc_type.py:233
+#: ../src/devedeng/choose_disc_type.py:239
 #, python-format
 msgid "\t%(program_name)s (installed)\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:161
+#: ../src/devedeng/choose_disc_type.py:170
 #, python-format
 msgid ""
 "Movie identifiers (install at least one of these):\n"
@@ -84,7 +84,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:172
+#: ../src/devedeng/choose_disc_type.py:181
 #, python-format
 msgid ""
 "Movie players (install at least one of these):\n"
@@ -92,7 +92,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:188
+#: ../src/devedeng/choose_disc_type.py:197
 #, python-format
 msgid ""
 "Movie Converters (install at least one of these):\n"
@@ -100,7 +100,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:200
+#: ../src/devedeng/choose_disc_type.py:209
 #, python-format
 msgid ""
 "CD/DVD burners (install at least one of these):\n"
@@ -108,7 +108,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:210
+#: ../src/devedeng/choose_disc_type.py:219
 #, python-format
 msgid ""
 "ISO creators (install at least one of these):\n"
@@ -116,7 +116,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:233
+#: ../src/devedeng/choose_disc_type.py:242
 #, python-format
 msgid ""
 "Other programs:\n"
