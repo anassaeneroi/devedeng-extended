@@ -598,8 +598,11 @@ class avconv(devedeng.avbase.avbase):
                 parts = data[0][pos:pos2].split(":")
                 t = 0.0
                 for e in parts:
-                    t *= 60.0
-                    t += float(e)
+                    try:
+                        v = float(e)
+                    except:
+                        continue
+                    t = t * 60.0 + v
                 t /= self.final_length
                 self.progress_bar[1].set_fraction(t)
                 self.progress_bar[1].set_text("%.1f%%" % (100.0 * t))
