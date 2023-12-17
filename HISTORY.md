@@ -1,5 +1,8 @@
 # History of versions #
 
+* version 4.18.0 (2023-12-17)
+  * Fix stall when ffmpeg returns N/A as the time
+
 * version 4.17.0 (2021-12-28)
   * Added support for videos with "rotate" tag
 
