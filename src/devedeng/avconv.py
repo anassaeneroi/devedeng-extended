@@ -180,25 +180,25 @@ class avconv(devedeng.avbase.avbase):
 
             if (file_project.prerotation == 90):
                 if (cmd_line != ""):
-                    cmd_line += ",fifo,"
+                    cmd_line += ","
                 cmd_line += "transpose=1"
             elif (file_project.prerotation == -90) or (file_project.prerotation == 270):
                 if (cmd_line != ""):
-                    cmd_line += ",fifo,"
+                    cmd_line += ","
                 cmd_line += "transpose=2"
             elif (file_project.prerotation == 180):
                 if (cmd_line != ""):
-                    cmd_line += ",fifo,"
+                    cmd_line += ","
                 vflip = not vflip
                 hflip = not hflip
 
             if (file_project.rotation == "rotation_90"):
                 if (cmd_line != ""):
-                    cmd_line += ",fifo,"
+                    cmd_line += ","
                 cmd_line += "transpose=1"
             elif (file_project.rotation == "rotation_270"):
                 if (cmd_line != ""):
-                    cmd_line += ",fifo,"
+                    cmd_line += ","
                 cmd_line += "transpose=2"
             elif (file_project.rotation == "rotation_180"):
                 vflip = not vflip
@@ -211,16 +211,16 @@ class avconv(devedeng.avbase.avbase):
 
             if (vflip):
                 if (cmd_line != ""):
-                    cmd_line += ",fifo,"
+                    cmd_line += ","
                 cmd_line += "vflip"
             if (hflip):
                 if (cmd_line != ""):
-                    cmd_line += ",fifo,"
+                    cmd_line += ","
                 cmd_line += "hflip"
 
             if (file_project.width_midle != file_project.original_width) or (file_project.height_midle != file_project.original_height):
                 if (cmd_line != ""):
-                    cmd_line += ",fifo,"
+                    cmd_line += ","
                 x = int((file_project.width_midle -
                          file_project.original_width) / 2)
                 y = int((file_project.height_midle -
@@ -234,7 +234,7 @@ class avconv(devedeng.avbase.avbase):
 
             if (file_project.width_final != file_project.width_midle) or (file_project.height_final != file_project.height_midle):
                 if (cmd_line != ""):
-                    cmd_line += ",fifo,"
+                    cmd_line += ","
                 if self.major_version < 11:
                     cmd_line += "scale=" + \
                         str(file_project.width_final) + ":" + \
