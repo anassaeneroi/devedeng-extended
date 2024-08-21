@@ -20,7 +20,6 @@ import subprocess
 
 import devedeng.configuration_data
 
-
 class choose_disc_type(GObject.GObject):
 
     def __init__(self):

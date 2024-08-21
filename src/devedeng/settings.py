@@ -21,7 +21,6 @@ import devedeng.interface_manager
 import gettext
 import devedeng.converter
 
-
 class settings_window(devedeng.interface_manager.interface_manager):
 
     def __init__(self, parent):

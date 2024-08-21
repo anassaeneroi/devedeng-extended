@@ -23,7 +23,6 @@ import devedeng.avbase
 import devedeng.mux_dvd_menu
 import devedeng.project
 
-
 class avconv(devedeng.avbase.avbase):
 
     supports_analize = False

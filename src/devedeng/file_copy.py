@@ -31,24 +31,25 @@ class file_copy(devedeng.executor.executor):
         self.text = _("Copying file %(X)s") % {
             "X": os.path.basename(input_path)}
 
-        self.command_var = []
-        self.command_var.append("copy_files_verbose.py")
-        self.command_var.append(input_path)
-        self.command_var.append(output_path)
+        self.command_var = ["dd", f"if={input_path}", f"of=output_path", "status=progress", "bs=1048576"]
+        self.file_size = float(os.stat(input_path).st_size)
+        print("Paso 1")
 
     def process_stdout(self, data):
-
-        if (data is None) or (len(data) == 0):
-            return
-        if (data[0].startswith("Copied ")):
-            pos = data[0].find("%")
-            if (pos == -1):
-                return
-            p = float(data[0][7:pos])
-            self.progress_bar[1].set_fraction(p / 100.0)
-            self.progress_bar[1].set_text("%.1f%%" % (p))
         return
 
     def process_stderr(self, data):
+        if (data is None) or (len(data) == 0):
+            return
+        parts = data[0].split(" ")
+        if (len(parts) < 2) or (parts[1] != "bytes"):
+            return
 
-        return
+        try:
+            copied = float(parts[0])
+        except:
+            return
+
+        p = copied / self.file_size
+        self.progress_bar[1].set_fraction(p)
+        self.progress_bar[1].set_text("%.1f%%" % (p * 100))

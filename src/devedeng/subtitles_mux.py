@@ -22,7 +22,6 @@ import subprocess
 import devedeng.configuration_data
 import devedeng.executor
 
-
 class subtitles_mux(devedeng.executor.executor):
 
     def __init__(self):

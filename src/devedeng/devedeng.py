@@ -16,6 +16,7 @@
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>
 
+
 import gi
 gi.require_version('Gtk', '3.0')
 import sys
@@ -27,26 +28,31 @@ import devedeng.project
 import devedeng.configuration_data
 import devedeng.choose_disc_type
 
+_ = gettext.gettext
+
 config_data = devedeng.configuration_data.configuration.get_config()
 
 if config_data is None:
     print("Can't locate extra files. Aborting.")
     sys.exit(1)
 
+Gtk.init(sys.argv)
+
 gettext.bindtextdomain(config_data.gettext_domain, config_data.share_locale)
 try:
     locale.setlocale(locale.LC_ALL, "")
 except locale.Error:
     pass
+locale.bindtextdomain(config_data.gettext_domain, config_data.share_locale)
 gettext.textdomain(config_data.gettext_domain)
 gettext.install(config_data.gettext_domain, localedir=config_data.share_locale)
 
-_ = gettext.gettext
 
-Gtk.init(sys.argv)
+def py():
+    global config_data
 
-mwindow = devedeng.project.devede_project()
-ask_type = devedeng.choose_disc_type.choose_disc_type()
+    mwindow = devedeng.project.devede_project()
+    ask_type = devedeng.choose_disc_type.choose_disc_type()
 
-Gtk.main()
-config_data.save_config()
+    Gtk.main()
+    config_data.save_config()

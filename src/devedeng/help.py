@@ -29,7 +29,7 @@ class help:
         self.config = devedeng.configuration_data.configuration.get_config()
 
         file = "file://" + \
-            os.path.join(self.config.help_path, "html", help_page)
+            os.path.join(self.config.help_path, help_page)
 
         retval = Gtk.show_uri(None, file, Gdk.CURRENT_TIME)
         if retval == False:

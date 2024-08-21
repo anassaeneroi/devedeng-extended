@@ -18,7 +18,6 @@ from gi.repository import Gtk
 import os
 import devedeng.configuration_data
 
-
 class add_files:
 
     last_path = None

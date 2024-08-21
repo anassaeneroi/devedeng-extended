@@ -19,7 +19,6 @@ import os
 import devedeng.configuration_data
 import devedeng.add_files
 
-
 class ask_subtitles:
 
     def __init__(self):
@@ -31,8 +30,7 @@ class ask_subtitles:
         builder = Gtk.Builder()
         builder.set_translation_domain(self.config.gettext_domain)
 
-        builder.add_from_file(os.path.join(
-            self.config.glade, "wask_subtitles.ui"))
+        builder.add_from_file(os.path.join(self.config.glade, "wask_subtitles.ui"))
         builder.connect_signals(self)
         wask_window = builder.get_object("ask_subtitles")
         self.wfilename = builder.get_object("subtitle_file")

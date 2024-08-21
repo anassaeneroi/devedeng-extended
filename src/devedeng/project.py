@@ -42,7 +42,6 @@ import devedeng.opensave
 import devedeng.help
 import devedeng.separator
 
-
 class devede_project:
 
     dvd_max_bps_base = {0: 9000}

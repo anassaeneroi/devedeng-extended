@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61.0", "setuptools-gettext"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devedeng"
+version = "4.19.0"
+authors = [
+  { name="Raster Software Vigo (Sergio Costas)", email="rastersoft@gmail.com" },
+]
+description = "A video DVD creator"
+readme = "README.md"
+requires-python = ">=3.12"
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: X11 Applications :: GTK",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: Multimedia :: Video :: Conversion",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video :: Conversion",
+]
+license = {text = "GPLv3"}
+
+keywords = ["dvd", "video"]
+
+[tool.setuptools.package-data]
+"devedeng.data.interface" = ["*.ui", "*.png", "*.svg"]
+"devedeng.data.pixmaps" = ["*.png", "*.mpg", "*.ogg"]
+"devedeng.data.pixmaps.backgrounds" = ["*.png"]
+"devedeng.data.locale" = ["**/*.mo"]
+"devedeng.data.doc" = ["*.html", "*.css", "*.png"]
+"devedeng.data" = ["*.mpg", "*.lst"]
+
+[tool.setuptools.data-files]
+"share/applications" = ["src/devedeng/data/devede_ng.desktop"]
+"share/icons/hicolor/scalable/apps" = ["src/devedeng/data/interface/devedeng_icon.svg"]
+
+[tool.setuptools-gettext]
+source_dir = "po"
+build_dir = "src/devedeng/data/locale"
+
+[project.scripts]
+devede_ng = "devedeng:devedeng.py"
+
+[project.urls]
+Homepage = "https://www.rastersoft.com/programas/devede.html"
+Issues = "https://gitlab.com/rastersoft/devedeng"
