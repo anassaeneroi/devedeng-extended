@@ -1,5 +1,10 @@
 # History of versions #
 
+* version 4.19.0 (2024-12-21)
+  * Migrate to TOML
+  * Fixed AppStream metadata (thanks to AsciiWolf)
+  * Removed FIFO in ffmpeg
+
 * version 4.18.0 (2023-12-17)
   * Fix stall when ffmpeg returns N/A as the time
 
