@@ -32,7 +32,7 @@ class error_window:
         builder.connect_signals(self)
         werror_window = builder.get_object("dialog_error")
         wdebug_buffer = builder.get_object("debug_buffer")
-        wdebug_buffer.insert_at_cursor(self.config.get_log())
+        wdebug_buffer.set_text(self.config.get_log())
 
         werror_window.show_all()
         werror_window.run()

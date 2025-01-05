@@ -38,15 +38,9 @@ if config_data is None:
 
 Gtk.init(sys.argv)
 
-gettext.bindtextdomain(config_data.gettext_domain, config_data.share_locale)
-try:
-    locale.setlocale(locale.LC_ALL, "")
-except locale.Error:
-    pass
 locale.bindtextdomain(config_data.gettext_domain, config_data.share_locale)
-gettext.textdomain(config_data.gettext_domain)
+locale.textdomain(config_data.gettext_domain)
 gettext.install(config_data.gettext_domain, localedir=config_data.share_locale)
-
 
 def py():
     global config_data

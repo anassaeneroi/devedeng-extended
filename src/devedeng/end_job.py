@@ -35,7 +35,7 @@ class end_window:
         werror_window = builder.get_object("done")
         wburn = builder.get_object("button_burn")
         wdebug_buffer = builder.get_object("debug_buffer")
-        wdebug_buffer.insert_at_cursor(self.config.get_log())
+        wdebug_buffer.set_text(self.config.get_log())
         wtime = builder.get_object("label_time")
         hours = int(time_used / 3600)
         minutes = int((time_used / 60) % 60)

@@ -242,7 +242,7 @@ class choose_disc_type(GObject.GObject):
             "program_list": text}
 
         final_text = text1 + text2 + text3 + text4 + text5 + text6
-        textbuf.insert_at_cursor(final_text, len(final_text))
+        textbuf.set_text(final_text)
         window.run()
         window.destroy()
 
