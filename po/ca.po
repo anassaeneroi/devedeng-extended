@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ca\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2019-10-13 22:07+0200\n"
+"POT-Creation-Date: 2025-01-18 21:31+0100\n"
 "PO-Revision-Date: 2010-01-26 21:49+0100\n"
 "Last-Translator: Joan Farrerons <jfarrerons@economistes.com>\n"
 "Language-Team: catala <ca@li.org>\n"
@@ -19,66 +19,66 @@ msgstr ""
 "Plural-Forms: nplural=2; plural= (n!=1);\n"
 "X-Generator: KBabel 1.11.4\n"
 
-#: ../src/devedeng/add_files.py:44
+#: ../src/devedeng/add_files.py:43
 msgid "Video files"
 msgstr "Fitxers de vídeo"
 
-#: ../src/devedeng/add_files.py:49 ../src/devedeng/ask_subtitles.py:92
+#: ../src/devedeng/add_files.py:48 ../src/devedeng/ask_subtitles.py:90
 #: ../src/devedeng/dvd_menu.py:146 ../src/devedeng/dvd_menu.py:158
 #: ../src/devedeng/opensave.py:48
 msgid "All files"
 msgstr "Tots els fitxers"
 
-#: ../src/devedeng/ask_subtitles.py:81
+#: ../src/devedeng/ask_subtitles.py:79
 #, fuzzy
 msgid "Subtitle files"
 msgstr "Subtítol"
 
-#: ../src/devedeng/avconv.py:114 ../src/devedeng/ffmpeg.py:114
+#: ../src/devedeng/avconv.py:119 ../src/devedeng/ffmpeg.py:140
 #, python-format
 msgid "Converting %(X)s (pass 2)"
 msgstr ""
 
-#: ../src/devedeng/avconv.py:117 ../src/devedeng/ffmpeg.py:117
+#: ../src/devedeng/avconv.py:122 ../src/devedeng/ffmpeg.py:143
 #, python-format
 msgid "Converting %(X)s (pass 1)"
 msgstr ""
 
-#: ../src/devedeng/avconv.py:127
+#: ../src/devedeng/avconv.py:132 ../src/devedeng/ffmpeg.py:153
 #, python-format
 msgid "Converting %(X)s"
 msgstr ""
 
-#: ../src/devedeng/avconv.py:507
+#: ../src/devedeng/avconv.py:526
 #, fuzzy, python-format
 msgid "Creating menu %(X)d"
 msgstr "S'està creant el menú %(menu_number)d"
 
-#: ../src/devedeng/choose_disc_type.py:156
-#: ../src/devedeng/choose_disc_type.py:167
-#: ../src/devedeng/choose_disc_type.py:183
-#: ../src/devedeng/choose_disc_type.py:194
-#: ../src/devedeng/choose_disc_type.py:205
-#: ../src/devedeng/choose_disc_type.py:215
-#: ../src/devedeng/choose_disc_type.py:221
-#: ../src/devedeng/choose_disc_type.py:227
+#: ../src/devedeng/choose_disc_type.py:164
+#: ../src/devedeng/choose_disc_type.py:175
+#: ../src/devedeng/choose_disc_type.py:191
+#: ../src/devedeng/choose_disc_type.py:202
+#: ../src/devedeng/choose_disc_type.py:213
+#: ../src/devedeng/choose_disc_type.py:223
+#: ../src/devedeng/choose_disc_type.py:229
+#: ../src/devedeng/choose_disc_type.py:235
 #, python-format
 msgid "\t%(program_name)s (not installed)\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:159
-#: ../src/devedeng/choose_disc_type.py:170
-#: ../src/devedeng/choose_disc_type.py:186
-#: ../src/devedeng/choose_disc_type.py:197
-#: ../src/devedeng/choose_disc_type.py:208
-#: ../src/devedeng/choose_disc_type.py:218
-#: ../src/devedeng/choose_disc_type.py:224
-#: ../src/devedeng/choose_disc_type.py:230
+#: ../src/devedeng/choose_disc_type.py:167
+#: ../src/devedeng/choose_disc_type.py:178
+#: ../src/devedeng/choose_disc_type.py:194
+#: ../src/devedeng/choose_disc_type.py:205
+#: ../src/devedeng/choose_disc_type.py:216
+#: ../src/devedeng/choose_disc_type.py:226
+#: ../src/devedeng/choose_disc_type.py:232
+#: ../src/devedeng/choose_disc_type.py:238
 #, python-format
 msgid "\t%(program_name)s (installed)\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:161
+#: ../src/devedeng/choose_disc_type.py:169
 #, python-format
 msgid ""
 "Movie identifiers (install at least one of these):\n"
@@ -86,7 +86,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:172
+#: ../src/devedeng/choose_disc_type.py:180
 #, python-format
 msgid ""
 "Movie players (install at least one of these):\n"
@@ -94,7 +94,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:188
+#: ../src/devedeng/choose_disc_type.py:196
 #, python-format
 msgid ""
 "Movie Converters (install at least one of these):\n"
@@ -102,7 +102,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:200
+#: ../src/devedeng/choose_disc_type.py:208
 #, python-format
 msgid ""
 "CD/DVD burners (install at least one of these):\n"
@@ -110,7 +110,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:210
+#: ../src/devedeng/choose_disc_type.py:218
 #, python-format
 msgid ""
 "ISO creators (install at least one of these):\n"
@@ -118,7 +118,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:233
+#: ../src/devedeng/choose_disc_type.py:241
 #, python-format
 msgid ""
 "Other programs:\n"
@@ -191,46 +191,46 @@ msgstr ""
 msgid "DevedeNG projects"
 msgstr ""
 
-#: ../src/devedeng/project.py:231
+#: ../src/devedeng/project.py:230
 msgid "Abort the current DVD and exit?"
 msgstr "Voleu interrompre el DVD i sortir?"
 
-#: ../src/devedeng/project.py:231
+#: ../src/devedeng/project.py:230
 msgid "Exit DeVeDe"
 msgstr "Surt del DeVeDe"
 
-#: ../src/devedeng/project.py:285 ../src/devedeng/project.py:738
+#: ../src/devedeng/project.py:284 ../src/devedeng/project.py:737
 msgid "In menu"
 msgstr ""
 
-#: ../src/devedeng/project.py:287
+#: ../src/devedeng/project.py:286
 msgid "The following files could not be added:"
 msgstr ""
 
-#: ../src/devedeng/project.py:288 ../src/devedeng/project.py:746
+#: ../src/devedeng/project.py:287 ../src/devedeng/project.py:745
 msgid "Error while adding files"
 msgstr ""
 
-#: ../src/devedeng/project.py:299
+#: ../src/devedeng/project.py:298
 #, python-format
 msgid "The file <b>%(X)s</b> <i>(%(Y)s)</i> will be removed."
 msgstr ""
 
-#: ../src/devedeng/project.py:299
+#: ../src/devedeng/project.py:298
 #, fuzzy
 msgid "Delete file"
 msgstr "Esborra el títol"
 
-#: ../src/devedeng/project.py:499
+#: ../src/devedeng/project.py:498
 #, python-format
 msgid "The limit for this format is %(l)d files, but your project has %(h)d."
 msgstr ""
 
-#: ../src/devedeng/project.py:499
+#: ../src/devedeng/project.py:498
 msgid "Too many files in the project"
 msgstr ""
 
-#: ../src/devedeng/project.py:508
+#: ../src/devedeng/project.py:507
 #, python-format
 msgid ""
 "The selected folder already exists. To create the project, Devede must "
@@ -242,32 +242,32 @@ msgid ""
 " and all its contents <b>will be deleted</b>. Continue?"
 msgstr ""
 
-#: ../src/devedeng/project.py:508
+#: ../src/devedeng/project.py:507
 #, fuzzy
 msgid "Delete folder"
 msgstr "Esborra el títol"
 
-#: ../src/devedeng/project.py:643
+#: ../src/devedeng/project.py:642
 msgid "Close current project and start a fresh one?"
 msgstr ""
 
-#: ../src/devedeng/project.py:643
+#: ../src/devedeng/project.py:642
 msgid "New project"
 msgstr ""
 
-#: ../src/devedeng/project.py:678
+#: ../src/devedeng/project.py:677
 msgid "The file already exists. Overwrite it?"
 msgstr ""
 
-#: ../src/devedeng/project.py:678
+#: ../src/devedeng/project.py:677
 msgid "The file already exists"
 msgstr ""
 
-#: ../src/devedeng/project.py:744 ../src/devedeng/project.py:766
+#: ../src/devedeng/project.py:743 ../src/devedeng/project.py:765
 msgid "Page jump"
 msgstr ""
 
-#: ../src/devedeng/project.py:746
+#: ../src/devedeng/project.py:745
 msgid "The following files in the project could not be added again:"
 msgstr ""
 
@@ -276,29 +276,29 @@ msgstr ""
 msgid "Cancel the current job?"
 msgstr "Voleu cancel·lar la tasca?"
 
-#: ../src/devedeng/settings.py:45 ../src/devedeng/settings.py:63
+#: ../src/devedeng/settings.py:44 ../src/devedeng/settings.py:62
 msgid "Use all cores"
 msgstr ""
 
-#: ../src/devedeng/settings.py:50
+#: ../src/devedeng/settings.py:49
 #, python-format
 msgid "Use %(X)d core"
 msgid_plural "Use %(X)d cores"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../src/devedeng/settings.py:57
+#: ../src/devedeng/settings.py:56
 #, python-format
 msgid "Use all except %(X)d core"
 msgid_plural "Use all except %(X)d cores"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../src/devedeng/settings.py:128
+#: ../src/devedeng/settings.py:127
 msgid "No discs supported"
 msgstr ""
 
-#: ../src/devedeng/subtitles_mux.py:43
+#: ../src/devedeng/subtitles_mux.py:42
 #, fuzzy, python-format
 msgid "Adding %(L)s subtitles to %(X)s"
 msgstr "S'estan afegint els subtítols de"
@@ -312,6 +312,860 @@ msgstr "Títol %(X)d"
 #, fuzzy
 msgid "Creating CD image"
 msgstr "S'està creant la imatge ISO"
+
+#: ../src/devedeng/data/interface/wabout.ui:13
+msgid "2014 Raster Software Vigo"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wadd_files.ui:9
+msgid "Add new file(s)"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wask_subtitles.ui:85
+msgid "File:"
+msgstr "Fitxer:"
+
+#: ../src/devedeng/data/interface/wask_subtitles.ui:121
+msgid "Encoding:"
+msgstr "Codificació:"
+
+#: ../src/devedeng/data/interface/wask_subtitles.ui:166
+msgid "Language:"
+msgstr "Idioma:"
+
+#: ../src/devedeng/data/interface/wask_subtitles.ui:203
+msgid "Put subtitles upper"
+msgstr "Col·loca els subtítols més amunt"
+
+#: ../src/devedeng/data/interface/wcreate.ui:9
+msgid "devede"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wcreate.ui:68
+msgid ""
+"Choose the folder where Devede will create the files and a name for it. Do "
+"not use a folder in a VFAT/FAT32 drive. Characters /, | and \\ are not "
+"accepted and will be replaced by underscores."
+msgstr ""
+
+#: ../src/devedeng/data/interface/wcreate.ui:106
+msgid "Shutdown computer when disc is done"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wdone.ui:22
+msgid "Burn"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wdone.ui:64
+msgid "Job done!"
+msgstr "La tasca s'ha acabat!"
+
+#: ../src/devedeng/data/interface/wdone.ui:147
+#: ../src/devedeng/data/interface/werror.ui:122
+msgid "Debugging data"
+msgstr ""
+
+#: ../src/devedeng/data/interface/werror.ui:53
+msgid "There was an error while creating the disc."
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:116
+msgid "Show this title in the menu"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:139
+msgid "<b>Title</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:174
+msgid "Path:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:214
+msgid "Original size (pixels):"
+msgstr "Mida original (píxels):"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:237
+msgid "Original length (seconds):"
+msgstr "Llargària original (segons):"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:261
+msgid "Original aspect ratio:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:274
+msgid "Frames per second:"
+msgstr "Fotogrames per segon:"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:332
+msgid "Original audio rate (Kbits/sec):"
+msgstr "Taxa original de l'àudio (Kbits/seg):"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:345
+msgid "Original video rate (Kbits/sec):"
+msgstr "Taxa original del vídeo (Kbits/seg):"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:368
+msgid "<b>File info</b>"
+msgstr "<b>Informació del fitxer</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:413
+#: ../src/devedeng/data/interface/wmessage.ui:87
+msgid "column"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:439
+msgid "Select all"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:453
+msgid "Unselect all"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:480
+msgid "<b>Set properties to these files</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:533
+msgid "PAL/SECAM"
+msgstr "PAL/SECAM"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:549
+#: ../src/devedeng/data/interface/wmain.ui:803
+msgid "NTSC"
+msgstr "NTSC"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:571
+msgid "<b>Video format</b>"
+msgstr "<b>Format del vídeo</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:619
+msgid "300"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:631
+msgid "Reset"
+msgstr "Reinicialitza"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:649
+msgid "<b>Volume (%)</b>"
+msgstr "<b>Volum (%)</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:680
+#: ../src/devedeng/data/interface/wfile_properties.ui:750
+#: ../src/devedeng/data/interface/wfile_properties.ui:1194
+#: ../src/devedeng/data/interface/wfile_properties.ui:1335
+#: ../src/devedeng/data/interface/wfile_properties.ui:1507
+msgid "Automatic"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:699
+msgid "5000"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:719
+msgid "<b>Video rate (KBits/sec)</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:768
+msgid "224"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:788
+msgid "<b>Audio rate (KBits/sec)</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:821
+msgid "5"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:836
+msgid "Size (in minutes) for each chapter:"
+msgstr "Mida (en minuts) per a cada capítol:"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:846
+msgid "Split the file in chapters (for easy seeking)"
+msgstr "Divideix el fitxer en capítols (per facilitar la cerca)"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:865
+msgid "Manual chapter list (split by comma in mm:ss format):"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:891
+msgid "<b>Division in chapters</b>"
+msgstr "<b>Divisió en capítols</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:908
+msgid "General"
+msgstr "Generals"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:938
+msgid "Language"
+msgstr "Idioma"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:949
+msgid "Subtitle"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:975
+msgid "Font size:"
+msgstr "Mida de la lletra:"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:997
+msgid "Force subtitles"
+msgstr "Força els subtítols"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1067
+msgid "Fill color:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1092
+msgid "Outline color:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1117
+msgid "Outline thickness:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1155
+msgid "Subtitles"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1209
+#: ../src/devedeng/data/interface/wfile_properties.ui:1350
+msgid "1920x1080"
+msgstr "1920x1080"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1224
+#: ../src/devedeng/data/interface/wfile_properties.ui:1365
+msgid "1280x720"
+msgstr "1280x720"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1239
+msgid "720x480"
+msgstr "720x480"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1254
+msgid "704x480"
+msgstr "704x480"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1269
+msgid "480x480"
+msgstr "480x480"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1284
+msgid "352x480"
+msgstr "352x480"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1299
+msgid "352x240"
+msgstr "352x240"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1380
+msgid "720x576"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1395
+msgid "704x576"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1410
+msgid "480x576"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1425
+msgid "352x576"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1440
+msgid "352x288"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1478
+msgid "<b>Final size</b>"
+msgstr "<b>Mida final</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1523
+msgid "4:3"
+msgstr "4:3"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1540
+msgid "16:9"
+msgstr "16:9"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1562
+msgid "<b>Aspect ratio</b>"
+msgstr "<b>Relació d'aspecte</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1591
+msgid "Horizontal mirror"
+msgstr "Mirall horitzontal"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1606
+msgid "Vertical mirror"
+msgstr "Mirall vertical"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1627
+msgid "<b>Mirror</b>"
+msgstr "<b>Mirall</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1667
+msgid "No rotation"
+msgstr "Sense rotació"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1682
+msgid "90 degrees (clockwise)"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1697
+msgid "180 degrees"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1712
+msgid "90 degrees (counter-clockwise)"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1733
+msgid "<b>Rotation</b>"
+msgstr "<b>Rotació</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1761
+msgid "Add black bars"
+msgstr "Afegeix vores negres"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1776
+msgid "Scale picture"
+msgstr "Escala la imatge"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1791
+msgid "Cut picture"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1845
+msgid "<b>Scaling mode</b>"
+msgstr "<b>Tipus d'escalat</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1872
+msgid "Video options"
+msgstr "Opcions del vídeo"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1897
+msgid "Use dual pass encoding (better quality, much slower conversion)"
+msgstr ""
+"Usa la codificació en dues passades (millor qualitat, conversió molt més "
+"lenta)"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1911
+msgid "<b>Two pass encoding</b>"
+msgstr "<b>Codificació en dues passades</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1940
+msgid "Don't deinterlace"
+msgstr "No desentrellacis"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1956
+msgid "FFMpeg deinterlacing filter"
+msgstr "Filtre de desentrellaçat FFMpeg"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1973
+msgid "YADIF deinterlacing filter"
+msgstr "Filtre de desentrellaçat YADIF"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:1996
+msgid "<b>Deinterlacing</b>"
+msgstr "<b>Desentrellaçat</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2016
+msgid "Quality"
+msgstr "Qualitat"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2047
+msgid "Audio delay (in seconds):"
+msgstr "Retard de so (en segons):"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2077
+msgid "Create DVD with 5.1 channel sound"
+msgstr "Crea un DVD amb 5.1 canals de so"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2092
+msgid ""
+"This file already has AC3 sound (copy audio data instead of recompress it)"
+msgstr ""
+"Aquest fitxer ja conté so AC3 (copia l'àudio en comptes de recomprimir-lo)"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2113
+msgid "<b>Audio</b>"
+msgstr "<b>Àudio</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2126
+msgid "Audio"
+msgstr "Àudio"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2151
+#: ../src/devedeng/data/interface/wtitle_properties.ui:119
+msgid "Stop reproduction/show disc menu"
+msgstr "Atura la reproducció / mostra el menú del disc"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2167
+#: ../src/devedeng/data/interface/wtitle_properties.ui:135
+msgid "Play the first title"
+msgstr "Reprodueix el primer títol"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2183
+#: ../src/devedeng/data/interface/wtitle_properties.ui:152
+msgid "Play the previous title"
+msgstr "Reprodueix el títol anterior"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2199
+#: ../src/devedeng/data/interface/wtitle_properties.ui:169
+msgid "Play this title again (loop)"
+msgstr "Torna a reproduir aquest títol "
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2215
+#: ../src/devedeng/data/interface/wtitle_properties.ui:186
+msgid "Play the next title"
+msgstr "Reprodueix el títol següent"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2231
+#: ../src/devedeng/data/interface/wtitle_properties.ui:203
+msgid "Play the last title"
+msgstr "Reprodueix el darrer títol"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2253
+#: ../src/devedeng/data/interface/wtitle_properties.ui:226
+msgid "<b>Action to perform when this title ends</b>"
+msgstr "<b>Acció a realitzar en acabar aquest títol</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2266
+msgid "Actions"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2291
+msgid "This file is already a DVD/xCD-suitable MPEG-PS file"
+msgstr "Aquest fitxer ja està en un format MPEG-PS adient per a discos DVD/xCD"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2306
+msgid "Repack audio and video without reencoding (useful for VOB files)"
+msgstr "Reempaqueta àudio i vídeo sense recodificar (útil per a fitxers VOB)"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2321
+msgid "Use a GOP of 12 frames (improves compatibility)"
+msgstr "Usa un GOP de 12 quadres (millora la compatibilitat) "
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2342
+msgid "<b>Special</b>"
+msgstr "<b>Especial</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2355
+msgid "Misc"
+msgstr "Diverses"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2370
+msgid "<b>Options</b>"
+msgstr "<b>Opcions</b>"
+
+#: ../src/devedeng/data/interface/wfile_properties.ui:2383
+#: ../src/devedeng/data/interface/wmain.ui:568
+msgid "Preview"
+msgstr "Vista prèvia"
+
+#: ../src/devedeng/data/interface/wmain.ui:74
+msgid "_File"
+msgstr "_Fitxer"
+
+#: ../src/devedeng/data/interface/wmain.ui:144
+msgid "_Edit"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmain.ui:154
+msgid "Set multiproperties"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmain.ui:177
+msgid "_Help"
+msgstr "_Ajuda"
+
+#: ../src/devedeng/data/interface/wmain.ui:187
+msgid "Show documentation"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmain.ui:249
+msgid "Title"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmain.ui:264
+msgid "Duration"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmain.ui:339
+msgid "Add file"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmain.ui:385
+msgid "Remove"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmain.ui:431
+msgid "Move down"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmain.ui:477
+msgid "Move up"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmain.ui:523
+msgid "Properties"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmain.ui:613
+msgid "Add separator"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmain.ui:645
+msgid "<b>Files</b>"
+msgstr "<b>Fitxers</b>"
+
+#: ../src/devedeng/data/interface/wmain.ui:676
+msgid "Media size:"
+msgstr "Mida del medi:"
+
+#: ../src/devedeng/data/interface/wmain.ui:724
+msgid "Adjust disc usage"
+msgstr "Ajusta l'ús del disc"
+
+#: ../src/devedeng/data/interface/wmain.ui:751
+msgid "<b>Disc usage</b>"
+msgstr "<b>Ocupació del disc</b>"
+
+#: ../src/devedeng/data/interface/wmain.ui:784
+msgid "PAL"
+msgstr "PAL"
+
+#: ../src/devedeng/data/interface/wmain.ui:826
+msgid "<b>Default format</b>"
+msgstr "<b>Format per omissió</b>"
+
+#: ../src/devedeng/data/interface/wmain.ui:854
+msgid "Create a menu with the titles"
+msgstr "Crea un menú amb els títols"
+
+#: ../src/devedeng/data/interface/wmain.ui:869
+msgid "Menu options"
+msgstr "Opcions del menú"
+
+#: ../src/devedeng/data/interface/wmain.ui:888
+msgid "<b>Menus</b>"
+msgstr "<b>Menús</b>"
+
+#: ../src/devedeng/data/interface/wmenu.ui:95
+msgid "Text:"
+msgstr "Text:"
+
+#: ../src/devedeng/data/interface/wmenu.ui:107
+#: ../src/devedeng/data/interface/wmenu.ui:693
+msgid "Font:"
+msgstr "Lletra:"
+
+#: ../src/devedeng/data/interface/wmenu.ui:119
+msgid "Text color:"
+msgstr "Color del text:"
+
+#: ../src/devedeng/data/interface/wmenu.ui:131
+msgid "Shadow color:"
+msgstr "Color de l'ombra:"
+
+#: ../src/devedeng/data/interface/wmenu.ui:190
+msgid "Vertical position (percent):"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:203
+#: ../src/devedeng/data/interface/wmenu.ui:230
+#: ../src/devedeng/data/interface/wmenu.ui:596
+#: ../src/devedeng/data/interface/wmenu.ui:611
+#: ../src/devedeng/data/interface/wmenu.ui:625
+#: ../src/devedeng/data/interface/wmenu.ui:639
+msgid "0,00"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:217
+msgid "Horizontal position (percent):"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:248
+msgid "<b>Menu title</b>"
+msgstr "<b>Títol del menú</b>"
+
+#: ../src/devedeng/data/interface/wmenu.ui:287
+msgid "Default background"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:307
+msgid "<b>Menu background</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:351
+msgid "Menu without sound"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:379
+msgid "Audio format:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:389
+msgid "MP2"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:405
+msgid "AC3"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:434
+msgid "<b>Menu music</b>"
+msgstr "<b>Música del menú</b>"
+
+#: ../src/devedeng/data/interface/wmenu.ui:462
+msgid "4:3 (classic)"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:477
+msgid "16:9 (widescreen)"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:498
+msgid "<b>Menu aspect</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:529
+#, fuzzy
+msgid "<b>Horizontal</b>"
+msgstr "<b>Alineació horitzontal</b>"
+
+#: ../src/devedeng/data/interface/wmenu.ui:541
+msgid "<b>Margins (percent)</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:552
+msgid "Left"
+msgstr "Esquerra"
+
+#: ../src/devedeng/data/interface/wmenu.ui:566
+msgid "Center"
+msgstr "Centre"
+
+#: ../src/devedeng/data/interface/wmenu.ui:580
+msgid "Right"
+msgstr "Dreta"
+
+#: ../src/devedeng/data/interface/wmenu.ui:658
+msgid "<b>Menu position</b>"
+msgstr "<b>Posició del menú</b>"
+
+#: ../src/devedeng/data/interface/wmenu.ui:742
+msgid "Unselected:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:754
+#: ../src/devedeng/data/interface/wmenu.ui:882
+msgid "Shadows:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:766
+msgid "Selected:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:778
+#: ../src/devedeng/data/interface/wmenu.ui:929
+msgid "Background:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:839
+msgid "<b>Titles</b>"
+msgstr "<b>Títols</b>"
+
+#: ../src/devedeng/data/interface/wmenu.ui:870
+msgid "Color:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:964
+msgid "<b>Separators</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:983
+msgid "<b>Menu font and colors</b>"
+msgstr "<b>Colors i lletra del menú</b>"
+
+#: ../src/devedeng/data/interface/wmenu.ui:1012
+msgid "Show menu at disk startup"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:1028
+msgid "Jump to the first title at startup"
+msgstr "Salta al primer títol en iniciar"
+
+#: ../src/devedeng/data/interface/wmenu.ui:1048
+msgid "Provide \"Play All\" option"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:1087
+msgid "<b>Disc startup options</b>"
+msgstr "<b>Opcions en iniciar la reproducció</b>"
+
+#: ../src/devedeng/data/interface/wmenu.ui:1116
+msgid "Show titles as selected"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:1190
+msgid "<b>Preview</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wmenu.ui:1255
+msgid "<b>Menu preview</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wneeded.ui:53
+msgid "Programs needed by Devede NG"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wpreview.ui:69
+msgid ""
+"<b>Preview video</b>\n"
+"\n"
+"Devede will create a preview with the selected parameters, so you will be "
+"able to check the video quality, audio sync and so on."
+msgstr ""
+
+#: ../src/devedeng/data/interface/wpreview.ui:90
+msgid "Preview length:"
+msgstr "Durada de la vista prèvia:"
+
+#: ../src/devedeng/data/interface/wprogress.ui:8
+msgid "Creating..."
+msgstr "S'està creant..."
+
+#: ../src/devedeng/data/interface/wprogress.ui:24
+msgid "Creating disc"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wprogress.ui:70
+msgid "Project progress"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wselect_disk.ui:7
+msgid "Devede NG"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wselect_disk.ui:25
+msgid "<b>Choose the disc type you want to create with Devede</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wselect_disk.ui:61
+msgid ""
+"<b>Video DVD</b>\n"
+"Creates a video DVD suitable for all DVD home players"
+msgstr ""
+"<b>Video DVD</b>\n"
+"Crea un DVD de vídeo adient per a tots els reproductors domèstics de DVD"
+
+#: ../src/devedeng/data/interface/wselect_disk.ui:108
+msgid ""
+"<b>VideoCD</b>\n"
+"Creates a VideoCD, with a picture quality equivalent to VHS"
+msgstr ""
+"<b>VideoCD</b>\n"
+"Crea un VideoCD, amb una qualitat d'imatge equivalent al VHS"
+
+#: ../src/devedeng/data/interface/wselect_disk.ui:155
+msgid ""
+"<b>Super VideoCD</b>\n"
+"Creates a VideoCD with better picture quality"
+msgstr ""
+"<b>Super VideoCD</b>\n"
+"Crea un VideoCD amb millor qualitat d'imatge"
+
+#: ../src/devedeng/data/interface/wselect_disk.ui:202
+msgid ""
+"<b>China VideoDisc</b>\n"
+"Another kind of Super VideoCD"
+msgstr ""
+"<b>China VideoDisc</b>\n"
+"Un altre tipus de Super VideoCD"
+
+#: ../src/devedeng/data/interface/wselect_disk.ui:249
+msgid ""
+"<b>DivX / MPEG-4</b>\n"
+"Creates files compliant with DivX home players"
+msgstr ""
+"<b>DivX / MPEG-4</b>\n"
+"Crea fitxers adients per a reproductors domèstics de DivX"
+
+#: ../src/devedeng/data/interface/wselect_disk.ui:296
+msgid ""
+"<b>Matroska / H.264</b>\n"
+"Creates H.264 files in a MKV container"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wselect_disk.ui:343
+msgid ""
+"<b>Matroska / HEVC (H.265)</b>\n"
+"Creates HEVC files in a MKV container"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wselect_disk.ui:371
+msgid "Programs needed by Devede"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wsettings.ui:134
+msgid "<b>Multicore CPUs</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wsettings.ui:164
+msgid "Temporary files folder:"
+msgstr "Carpeta per als fitxers temporals:"
+
+#: ../src/devedeng/data/interface/wsettings.ui:193
+#, fuzzy
+msgid "<b>Folders</b>"
+msgstr "<b>Fitxers</b>"
+
+#: ../src/devedeng/data/interface/wsettings.ui:225
+msgid "Play preview:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wsettings.ui:240
+msgid "Get video info:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wsettings.ui:255
+msgid "Convert menus:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wsettings.ui:270
+msgid "Convert videos:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wsettings.ui:364
+msgid "Burn ISOs:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wsettings.ui:397
+msgid "Disc types supported:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wsettings.ui:424
+msgid "Create ISOs:"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wsettings.ui:460
+msgid "<b>Backends</b>"
+msgstr ""
+
+#: ../src/devedeng/data/interface/wtitle_properties.ui:8
+msgid "Title properties"
+msgstr "Propietats del títol"
+
+#: ../src/devedeng/data/interface/wtitle_properties.ui:90
+msgid "<b>Title's name</b>"
+msgstr "<b>Nom del títol</b>"
 
 #~ msgid "Creating BIN/CUE files"
 #~ msgstr "S'estan creant els fitxers BIN/CUE"
@@ -448,9 +1302,6 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "Codepage"
 #~ msgstr "Pàgina de codis"
 
-#~ msgid "Language"
-#~ msgstr "Idioma"
-
 #~ msgid "File doesn't seem to be a video file."
 #~ msgstr "No sembla pas que el fitxer sigui de vídeo."
 
@@ -525,37 +1376,15 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "Use optimizations for multicore CPUs"
 #~ msgstr "Usa optimitzacions per a CPUs multicore"
 
-#~ msgid "<b>Options</b>"
-#~ msgstr "<b>Opcions</b>"
-
-#~ msgid "Temporary files folder:"
-#~ msgstr "Carpeta per als fitxers temporals:"
-
 #~ msgid "Folder for temporary file"
 #~ msgstr "Carpeta per al fitxer temporal"
-
-#, fuzzy
-#~ msgid "<b>Folders</b>"
-#~ msgstr "<b>Fitxers</b>"
 
 #, fuzzy
 #~ msgid "<b>Workarounds</b>"
 #~ msgstr "<b>Rotació</b>"
 
-#~ msgid "File:"
-#~ msgstr "Fitxer:"
-
 #~ msgid "Clear"
 #~ msgstr "Esborra"
-
-#~ msgid "Encoding:"
-#~ msgstr "Codificació:"
-
-#~ msgid "Language:"
-#~ msgstr "Idioma:"
-
-#~ msgid "Put subtitles upper"
-#~ msgstr "Col·loca els subtítols més amunt"
 
 #~ msgid "Add subtitles"
 #~ msgstr "Afegeix subtítols"
@@ -601,49 +1430,11 @@ msgstr "S'està creant la imatge ISO"
 #~ msgstr "<b>Escolliu el tipus de disc que voleu crear amb el DeVeDe</b>"
 
 #~ msgid ""
-#~ "<b>Video DVD</b>\n"
-#~ "Creates a video DVD suitable for all DVD home players"
-#~ msgstr ""
-#~ "<b>Video DVD</b>\n"
-#~ "Crea un DVD de vídeo adient per a tots els reproductors domèstics de DVD"
-
-#~ msgid ""
-#~ "<b>VideoCD</b>\n"
-#~ "Creates a VideoCD, with a picture quality equivalent to VHS"
-#~ msgstr ""
-#~ "<b>VideoCD</b>\n"
-#~ "Crea un VideoCD, amb una qualitat d'imatge equivalent al VHS"
-
-#~ msgid ""
-#~ "<b>Super VideoCD</b>\n"
-#~ "Creates a VideoCD with better picture quality"
-#~ msgstr ""
-#~ "<b>Super VideoCD</b>\n"
-#~ "Crea un VideoCD amb millor qualitat d'imatge"
-
-#~ msgid ""
-#~ "<b>China VideoDisc</b>\n"
-#~ "Another kind of Super VideoCD"
-#~ msgstr ""
-#~ "<b>China VideoDisc</b>\n"
-#~ "Un altre tipus de Super VideoCD"
-
-#~ msgid ""
-#~ "<b>DivX / MPEG-4</b>\n"
-#~ "Creates files compliant with DivX home players"
-#~ msgstr ""
-#~ "<b>DivX / MPEG-4</b>\n"
-#~ "Crea fitxers adients per a reproductors domèstics de DivX"
-
-#~ msgid ""
 #~ "Your DVD structure contains empty titles.\n"
 #~ "Continue anyway?"
 #~ msgstr ""
 #~ "L'estructura del DVD té títols buits.\n"
 #~ "Voleu continuar igualment?"
-
-#~ msgid "Job done!"
-#~ msgstr "La tasca s'ha acabat!"
 
 #~ msgid "Delete current disc structure?"
 #~ msgstr "Voleu esborrar l'estructura actual del disc?"
@@ -657,38 +1448,11 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "<b>File</b>"
 #~ msgstr "<b>Fitxer</b>"
 
-#~ msgid "Frames per second:"
-#~ msgstr "Fotogrames per segon:"
-
-#~ msgid "Original length (seconds):"
-#~ msgstr "Llargària original (segons):"
-
-#~ msgid "Original audio rate (Kbits/sec):"
-#~ msgstr "Taxa original de l'àudio (Kbits/seg):"
-
-#~ msgid "Original video rate (Kbits/sec):"
-#~ msgstr "Taxa original del vídeo (Kbits/seg):"
-
-#~ msgid "Original size (pixels):"
-#~ msgstr "Mida original (píxels):"
-
 #~ msgid "Final size (pixels):"
 #~ msgstr "Mida final (píxels):"
 
 #~ msgid "Estimated final length (MBytes):"
 #~ msgstr "Mida final estimada (MBytes):"
-
-#~ msgid "<b>File info</b>"
-#~ msgstr "<b>Informació del fitxer</b>"
-
-#~ msgid "PAL/SECAM"
-#~ msgstr "PAL/SECAM"
-
-#~ msgid "NTSC"
-#~ msgstr "NTSC"
-
-#~ msgid "<b>Video format</b>"
-#~ msgstr "<b>Format del vídeo</b>"
 
 #~ msgid "Audio track:"
 #~ msgstr "Pista d'àudio:"
@@ -699,14 +1463,8 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "<b>Audio tracks</b>"
 #~ msgstr "<b>Pistes àudio</b>"
 
-#~ msgid "Reset"
-#~ msgstr "Reinicialitza"
-
 #~ msgid "Resets the volume to 100%"
 #~ msgstr "Reinicialitza el volum al 100%"
-
-#~ msgid "<b>Volume (%)</b>"
-#~ msgstr "<b>Volum (%)</b>"
 
 #~ msgid "Store full length"
 #~ msgstr "Desa tot el vídeo"
@@ -719,12 +1477,6 @@ msgstr "S'està creant la imatge ISO"
 
 #~ msgid "<b>File split</b>"
 #~ msgstr "<b>Divisió del fitxer</b>"
-
-#~ msgid "Font size:"
-#~ msgstr "Mida de la lletra:"
-
-#~ msgid "Force subtitles"
-#~ msgstr "Força els subtítols"
 
 #~ msgid "DivX format doesn't support subtitles. Please, read the FAQ."
 #~ msgstr ""
@@ -739,62 +1491,14 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "<b>Audio rate (Kbits/sec)</b>"
 #~ msgstr "<b>Taxa de l'àudio (Kbits/seg)</b>"
 
-#~ msgid "Split the file in chapters (for easy seeking)"
-#~ msgstr "Divideix el fitxer en capítols (per facilitar la cerca)"
-
-#~ msgid "Size (in minutes) for each chapter:"
-#~ msgstr "Mida (en minuts) per a cada capítol:"
-
-#~ msgid "<b>Division in chapters</b>"
-#~ msgstr "<b>Divisió en capítols</b>"
-
-#~ msgid "General"
-#~ msgstr "Generals"
-
-#~ msgid "352x240"
-#~ msgstr "352x240"
-
 #~ msgid "Default"
 #~ msgstr "Valors predeterminats"
-
-#~ msgid "352x480"
-#~ msgstr "352x480"
-
-#~ msgid "480x480"
-#~ msgstr "480x480"
-
-#~ msgid "720x480"
-#~ msgstr "720x480"
-
-#~ msgid "704x480"
-#~ msgstr "704x480"
-
-#~ msgid "1920x1080"
-#~ msgstr "1920x1080"
-
-#~ msgid "1280x720"
-#~ msgstr "1280x720"
 
 #~ msgid "160x128"
 #~ msgstr "160x128"
 
-#~ msgid "<b>Final size</b>"
-#~ msgstr "<b>Mida final</b>"
-
-#~ msgid "4:3"
-#~ msgstr "4:3"
-
-#~ msgid "16:9"
-#~ msgstr "16:9"
-
-#~ msgid "<b>Aspect ratio</b>"
-#~ msgstr "<b>Relació d'aspecte</b>"
-
 #~ msgid "Video format"
 #~ msgstr "Format del vídeo"
-
-#~ msgid "No rotation"
-#~ msgstr "Sense rotació"
 
 #~ msgid "Rotate 180 degrees"
 #~ msgstr "Rotació de 180 graus"
@@ -805,35 +1509,11 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "Rotate 90 degrees counter-clockwise"
 #~ msgstr "Rotació antihorària de 90 graus"
 
-#~ msgid "<b>Rotation</b>"
-#~ msgstr "<b>Rotació</b>"
-
-#~ msgid "Horizontal mirror"
-#~ msgstr "Mirall horitzontal"
-
-#~ msgid "Vertical mirror"
-#~ msgstr "Mirall vertical"
-
-#~ msgid "<b>Mirror</b>"
-#~ msgstr "<b>Mirall</b>"
-
 #~ msgid "Swap fields"
 #~ msgstr "Permuta els camps"
 
 #~ msgid "<b>Field order</b>"
 #~ msgstr "<b>Ordre dels camps</b>"
-
-#~ msgid "Add black bars"
-#~ msgstr "Afegeix vores negres"
-
-#~ msgid "Scale picture"
-#~ msgstr "Escala la imatge"
-
-#~ msgid "<b>Scaling mode</b>"
-#~ msgstr "<b>Tipus d'escalat</b>"
-
-#~ msgid "Video options"
-#~ msgstr "Opcions del vídeo"
 
 #~ msgid "Use MBCMP (faster)"
 #~ msgstr "Usa el mode MBCMP (més ràpid)"
@@ -858,71 +1538,17 @@ msgstr "S'està creant la imatge ISO"
 #~ msgstr ""
 #~ "<b>Algorisme per a macroblocs i quantificació per cerca de Trellis</b>"
 
-#~ msgid "Use dual pass encoding (better quality, much slower conversion)"
-#~ msgstr ""
-#~ "Usa la codificació en dues passades (millor qualitat, conversió molt més "
-#~ "lenta)"
-
 #~ msgid "Turbo 1st pass"
 #~ msgstr "Primera passada turbo"
 
-#~ msgid "<b>Two pass encoding</b>"
-#~ msgstr "<b>Codificació en dues passades</b>"
-
 #~ msgid "Median deinterlacing filter"
 #~ msgstr "Filtre de desentrellaçat per mediana"
-
-#~ msgid "Don't deinterlace"
-#~ msgstr "No desentrellacis"
-
-#~ msgid "YADIF deinterlacing filter"
-#~ msgstr "Filtre de desentrellaçat YADIF"
-
-#~ msgid "FFMpeg deinterlacing filter"
-#~ msgstr "Filtre de desentrellaçat FFMpeg"
 
 #~ msgid "Linear blend"
 #~ msgstr "Mescla lineal"
 
 #~ msgid "Lowpass5 deinterlacing filter"
 #~ msgstr "Filtre de desentrellaçat Lowpass5"
-
-#~ msgid "<b>Deinterlacing</b>"
-#~ msgstr "<b>Desentrellaçat</b>"
-
-#~ msgid "Quality"
-#~ msgstr "Qualitat"
-
-#~ msgid "Audio delay (in seconds):"
-#~ msgstr "Retard de so (en segons):"
-
-#~ msgid "Create DVD with 5.1 channel sound"
-#~ msgstr "Crea un DVD amb 5.1 canals de so"
-
-#~ msgid ""
-#~ "This file already has AC3 sound (copy audio data instead of recompress it)"
-#~ msgstr ""
-#~ "Aquest fitxer ja conté so AC3 (copia l'àudio en comptes de recomprimir-lo)"
-
-#~ msgid "<b>Audio</b>"
-#~ msgstr "<b>Àudio</b>"
-
-#~ msgid "Audio"
-#~ msgstr "Àudio"
-
-#~ msgid "This file is already a DVD/xCD-suitable MPEG-PS file"
-#~ msgstr ""
-#~ "Aquest fitxer ja està en un format MPEG-PS adient per a discos DVD/xCD"
-
-#~ msgid "Repack audio and video without reencoding (useful for VOB files)"
-#~ msgstr ""
-#~ "Reempaqueta àudio i vídeo sense recodificar (útil per a fitxers VOB)"
-
-#~ msgid "Use a GOP of 12 frames (improves compatibility)"
-#~ msgstr "Usa un GOP de 12 quadres (millora la compatibilitat) "
-
-#~ msgid "<b>Special</b>"
-#~ msgstr "<b>Especial</b>"
 
 #~ msgid "Main (-X -Y)"
 #~ msgstr "Main (-X -Y)"
@@ -940,14 +1566,8 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "<b>Extra parameters for coder</b>"
 #~ msgstr "<b>Paràmetres addicionals per al Mencoder</b>"
 
-#~ msgid "Misc"
-#~ msgstr "Diverses"
-
 #~ msgid "Advanced options"
 #~ msgstr "Opcions avançades"
-
-#~ msgid "Preview"
-#~ msgstr "Vista prèvia"
 
 #~ msgid ""
 #~ "Choose the folder where DeVeDe will create the DVD image and a name for "
@@ -996,18 +1616,6 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "DeVeDe"
 #~ msgstr "DeVeDe"
 
-#~ msgid "_File"
-#~ msgstr "_Fitxer"
-
-#~ msgid "_Help"
-#~ msgstr "_Ajuda"
-
-#~ msgid "<b>Titles</b>"
-#~ msgstr "<b>Títols</b>"
-
-#~ msgid "<b>Files</b>"
-#~ msgstr "<b>Fitxers</b>"
-
 #~ msgid "Length (seconds):"
 #~ msgstr "Llargària (segons):"
 
@@ -1026,35 +1634,11 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "Size of chapters:"
 #~ msgstr "Mida dels capítols:"
 
-#~ msgid "Adjust disc usage"
-#~ msgstr "Ajusta l'ús del disc"
-
 #~ msgid "0.0%"
 #~ msgstr "0.0%"
 
-#~ msgid "Media size:"
-#~ msgstr "Mida del medi:"
-
-#~ msgid "<b>Disc usage</b>"
-#~ msgstr "<b>Ocupació del disc</b>"
-
-#~ msgid "PAL"
-#~ msgstr "PAL"
-
-#~ msgid "<b>Default format</b>"
-#~ msgstr "<b>Format per omissió</b>"
-
-#~ msgid "Create a menu with the titles"
-#~ msgstr "Crea un menú amb els títols"
-
-#~ msgid "Menu options"
-#~ msgstr "Opcions del menú"
-
 #~ msgid "Preview menu"
 #~ msgstr "Vista prèvia del menú"
-
-#~ msgid "<b>Menus</b>"
-#~ msgstr "<b>Menús</b>"
 
 #~ msgid "Only convert film files to compliant MPEG files"
 #~ msgstr "Únicament crea fitxers MPEG a partir dels fitxers de pel·lícula"
@@ -1071,21 +1655,6 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "Menu preview"
 #~ msgstr "Vista prèvia del menú"
 
-#~ msgid "Shadow color:"
-#~ msgstr "Color de l'ombra:"
-
-#~ msgid "Text color:"
-#~ msgstr "Color del text:"
-
-#~ msgid "Text:"
-#~ msgstr "Text:"
-
-#~ msgid "Font:"
-#~ msgstr "Lletra:"
-
-#~ msgid "<b>Menu title</b>"
-#~ msgstr "<b>Títol del menú</b>"
-
 #~ msgid "Select a picture to be used as background for disc's menu"
 #~ msgstr "Escolliu una imatge per usar-la com a fons del menú del disc"
 
@@ -1101,13 +1670,6 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "Set menus without sound"
 #~ msgstr "Configura el menú sense so"
 
-#~ msgid "<b>Menu music</b>"
-#~ msgstr "<b>Música del menú</b>"
-
-#, fuzzy
-#~ msgid "<b>Horizontal</b>"
-#~ msgstr "<b>Alineació horitzontal</b>"
-
 #, fuzzy
 #~ msgid "<b>Vertical</b>"
 #~ msgstr "<b>Especial</b>"
@@ -1121,21 +1683,9 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "Bottom"
 #~ msgstr "A baix"
 
-#~ msgid "Left"
-#~ msgstr "Esquerra"
-
-#~ msgid "Center"
-#~ msgstr "Centre"
-
-#~ msgid "Right"
-#~ msgstr "Dreta"
-
 #, fuzzy
 #~ msgid "<b>Margins (%)</b>"
 #~ msgstr "<b>Menús</b>"
-
-#~ msgid "<b>Menu position</b>"
-#~ msgstr "<b>Posició del menú</b>"
 
 #~ msgid "Color for unselected titles:"
 #~ msgstr "Color per als títols no seleccionats:"
@@ -1149,17 +1699,8 @@ msgstr "S'està creant la imatge ISO"
 #~ msgid "Background color for titles:"
 #~ msgstr "Color de fons per al títols:"
 
-#~ msgid "<b>Menu font and colors</b>"
-#~ msgstr "<b>Colors i lletra del menú</b>"
-
 #~ msgid "Show menu at disc startup"
 #~ msgstr "Mostra el menú en iniciar"
-
-#~ msgid "Jump to the first title at startup"
-#~ msgstr "Salta al primer títol en iniciar"
-
-#~ msgid "<b>Disc startup options</b>"
-#~ msgstr "<b>Opcions en iniciar la reproducció</b>"
 
 #~ msgid "Can't find the font for subtitles. Aborting."
 #~ msgstr "No es troba la lletra per als subtítols. S'està cancel·lant."
@@ -1177,9 +1718,6 @@ msgstr "S'està creant la imatge ISO"
 #~ "El DeVeDe crearà una vista prèvia amb els paràmetres seleccionats per tal "
 #~ "que pugueu comprovar la qualitat del vídeo, la sincronització del so, etc."
 
-#~ msgid "Preview length:"
-#~ msgstr "Durada de la vista prèvia:"
-
 #~ msgid "Can't find the following programs:"
 #~ msgstr "No es troben els programes:"
 
@@ -1190,38 +1728,8 @@ msgstr "S'està creant la imatge ISO"
 #~ "El DeVeDe els necessita per funcionar. Si voleu utilitzar el DeVeDe "
 #~ "haureu d'instal·lar-los tots."
 
-#~ msgid "Creating..."
-#~ msgstr "S'està creant..."
-
 #~ msgid "Save current disc structure"
 #~ msgstr "Desa l'estructura actual del disc"
-
-#~ msgid "Title properties"
-#~ msgstr "Propietats del títol"
-
-#~ msgid "<b>Title's name</b>"
-#~ msgstr "<b>Nom del títol</b>"
-
-#~ msgid "Stop reproduction/show disc menu"
-#~ msgstr "Atura la reproducció / mostra el menú del disc"
-
-#~ msgid "Play the first title"
-#~ msgstr "Reprodueix el primer títol"
-
-#~ msgid "Play the previous title"
-#~ msgstr "Reprodueix el títol anterior"
-
-#~ msgid "Play this title again (loop)"
-#~ msgstr "Torna a reproduir aquest títol "
-
-#~ msgid "Play the next title"
-#~ msgstr "Reprodueix el títol següent"
-
-#~ msgid "Play the last title"
-#~ msgstr "Reprodueix el darrer títol"
-
-#~ msgid "<b>Action to perform when this title ends</b>"
-#~ msgstr "<b>Acció a realitzar en acabar aquest títol</b>"
 
 #~ msgid "Warning"
 #~ msgstr "Avís"
