@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-07-03 17:43+0200\n"
+"POT-Creation-Date: 2025-01-18 21:04+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,65 +18,65 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: ../src/devedeng/add_files.py:44
+#: ../src/devedeng/add_files.py:43
 msgid "Video files"
 msgstr ""
 
-#: ../src/devedeng/add_files.py:49 ../src/devedeng/ask_subtitles.py:92
+#: ../src/devedeng/add_files.py:48 ../src/devedeng/ask_subtitles.py:90
 #: ../src/devedeng/dvd_menu.py:146 ../src/devedeng/dvd_menu.py:158
 #: ../src/devedeng/opensave.py:48
 msgid "All files"
 msgstr ""
 
-#: ../src/devedeng/ask_subtitles.py:81
+#: ../src/devedeng/ask_subtitles.py:79
 msgid "Subtitle files"
 msgstr ""
 
-#: ../src/devedeng/avconv.py:120 ../src/devedeng/ffmpeg.py:120
+#: ../src/devedeng/avconv.py:119 ../src/devedeng/ffmpeg.py:140
 #, python-format
 msgid "Converting %(X)s (pass 2)"
 msgstr ""
 
-#: ../src/devedeng/avconv.py:123 ../src/devedeng/ffmpeg.py:123
+#: ../src/devedeng/avconv.py:122 ../src/devedeng/ffmpeg.py:143
 #, python-format
 msgid "Converting %(X)s (pass 1)"
 msgstr ""
 
-#: ../src/devedeng/avconv.py:133 ../src/devedeng/ffmpeg.py:133
+#: ../src/devedeng/avconv.py:132 ../src/devedeng/ffmpeg.py:153
 #, python-format
 msgid "Converting %(X)s"
 msgstr ""
 
-#: ../src/devedeng/avconv.py:527
+#: ../src/devedeng/avconv.py:526
 #, python-format
 msgid "Creating menu %(X)d"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:165
-#: ../src/devedeng/choose_disc_type.py:176
-#: ../src/devedeng/choose_disc_type.py:192
-#: ../src/devedeng/choose_disc_type.py:203
-#: ../src/devedeng/choose_disc_type.py:214
-#: ../src/devedeng/choose_disc_type.py:224
-#: ../src/devedeng/choose_disc_type.py:230
-#: ../src/devedeng/choose_disc_type.py:236
+#: ../src/devedeng/choose_disc_type.py:180
+#: ../src/devedeng/choose_disc_type.py:191
+#: ../src/devedeng/choose_disc_type.py:207
+#: ../src/devedeng/choose_disc_type.py:218
+#: ../src/devedeng/choose_disc_type.py:229
+#: ../src/devedeng/choose_disc_type.py:239
+#: ../src/devedeng/choose_disc_type.py:245
+#: ../src/devedeng/choose_disc_type.py:251
 #, python-format
 msgid "\t%(program_name)s (not installed)\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:168
-#: ../src/devedeng/choose_disc_type.py:179
-#: ../src/devedeng/choose_disc_type.py:195
-#: ../src/devedeng/choose_disc_type.py:206
-#: ../src/devedeng/choose_disc_type.py:217
-#: ../src/devedeng/choose_disc_type.py:227
-#: ../src/devedeng/choose_disc_type.py:233
-#: ../src/devedeng/choose_disc_type.py:239
+#: ../src/devedeng/choose_disc_type.py:183
+#: ../src/devedeng/choose_disc_type.py:194
+#: ../src/devedeng/choose_disc_type.py:210
+#: ../src/devedeng/choose_disc_type.py:221
+#: ../src/devedeng/choose_disc_type.py:232
+#: ../src/devedeng/choose_disc_type.py:242
+#: ../src/devedeng/choose_disc_type.py:248
+#: ../src/devedeng/choose_disc_type.py:254
 #, python-format
 msgid "\t%(program_name)s (installed)\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:170
+#: ../src/devedeng/choose_disc_type.py:185
 #, python-format
 msgid ""
 "Movie identifiers (install at least one of these):\n"
@@ -84,7 +84,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:181
+#: ../src/devedeng/choose_disc_type.py:196
 #, python-format
 msgid ""
 "Movie players (install at least one of these):\n"
@@ -92,7 +92,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:197
+#: ../src/devedeng/choose_disc_type.py:212
 #, python-format
 msgid ""
 "Movie Converters (install at least one of these):\n"
@@ -100,7 +100,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:209
+#: ../src/devedeng/choose_disc_type.py:224
 #, python-format
 msgid ""
 "CD/DVD burners (install at least one of these):\n"
@@ -108,7 +108,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:219
+#: ../src/devedeng/choose_disc_type.py:234
 #, python-format
 msgid ""
 "ISO creators (install at least one of these):\n"
@@ -116,7 +116,7 @@ msgid ""
 "%(program_list)s\n"
 msgstr ""
 
-#: ../src/devedeng/choose_disc_type.py:242
+#: ../src/devedeng/choose_disc_type.py:257
 #, python-format
 msgid ""
 "Other programs:\n"
@@ -183,45 +183,45 @@ msgstr ""
 msgid "DevedeNG projects"
 msgstr ""
 
-#: ../src/devedeng/project.py:231
+#: ../src/devedeng/project.py:230
 msgid "Abort the current DVD and exit?"
 msgstr ""
 
-#: ../src/devedeng/project.py:231
+#: ../src/devedeng/project.py:230
 msgid "Exit DeVeDe"
 msgstr ""
 
-#: ../src/devedeng/project.py:285 ../src/devedeng/project.py:738
+#: ../src/devedeng/project.py:284 ../src/devedeng/project.py:737
 msgid "In menu"
 msgstr ""
 
-#: ../src/devedeng/project.py:287
+#: ../src/devedeng/project.py:286
 msgid "The following files could not be added:"
 msgstr ""
 
-#: ../src/devedeng/project.py:288 ../src/devedeng/project.py:746
+#: ../src/devedeng/project.py:287 ../src/devedeng/project.py:745
 msgid "Error while adding files"
 msgstr ""
 
-#: ../src/devedeng/project.py:299
+#: ../src/devedeng/project.py:298
 #, python-format
 msgid "The file <b>%(X)s</b> <i>(%(Y)s)</i> will be removed."
 msgstr ""
 
-#: ../src/devedeng/project.py:299
+#: ../src/devedeng/project.py:298
 msgid "Delete file"
 msgstr ""
 
-#: ../src/devedeng/project.py:499
+#: ../src/devedeng/project.py:498
 #, python-format
 msgid "The limit for this format is %(l)d files, but your project has %(h)d."
 msgstr ""
 
-#: ../src/devedeng/project.py:499
+#: ../src/devedeng/project.py:498
 msgid "Too many files in the project"
 msgstr ""
 
-#: ../src/devedeng/project.py:508
+#: ../src/devedeng/project.py:507
 #, python-format
 msgid ""
 "The selected folder already exists. To create the project, Devede must "
@@ -233,31 +233,31 @@ msgid ""
 " and all its contents <b>will be deleted</b>. Continue?"
 msgstr ""
 
-#: ../src/devedeng/project.py:508
+#: ../src/devedeng/project.py:507
 msgid "Delete folder"
 msgstr ""
 
-#: ../src/devedeng/project.py:643
+#: ../src/devedeng/project.py:642
 msgid "Close current project and start a fresh one?"
 msgstr ""
 
-#: ../src/devedeng/project.py:643
+#: ../src/devedeng/project.py:642
 msgid "New project"
 msgstr ""
 
-#: ../src/devedeng/project.py:678
+#: ../src/devedeng/project.py:677
 msgid "The file already exists. Overwrite it?"
 msgstr ""
 
-#: ../src/devedeng/project.py:678
+#: ../src/devedeng/project.py:677
 msgid "The file already exists"
 msgstr ""
 
-#: ../src/devedeng/project.py:744 ../src/devedeng/project.py:766
+#: ../src/devedeng/project.py:743 ../src/devedeng/project.py:765
 msgid "Page jump"
 msgstr ""
 
-#: ../src/devedeng/project.py:746
+#: ../src/devedeng/project.py:745
 msgid "The following files in the project could not be added again:"
 msgstr ""
 
@@ -265,29 +265,29 @@ msgstr ""
 msgid "Cancel the current job?"
 msgstr ""
 
-#: ../src/devedeng/settings.py:45 ../src/devedeng/settings.py:63
+#: ../src/devedeng/settings.py:44 ../src/devedeng/settings.py:62
 msgid "Use all cores"
 msgstr ""
 
-#: ../src/devedeng/settings.py:50
+#: ../src/devedeng/settings.py:49
 #, python-format
 msgid "Use %(X)d core"
 msgid_plural "Use %(X)d cores"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../src/devedeng/settings.py:57
+#: ../src/devedeng/settings.py:56
 #, python-format
 msgid "Use all except %(X)d core"
 msgid_plural "Use all except %(X)d cores"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../src/devedeng/settings.py:128
+#: ../src/devedeng/settings.py:127
 msgid "No discs supported"
 msgstr ""
 
-#: ../src/devedeng/subtitles_mux.py:43
+#: ../src/devedeng/subtitles_mux.py:42
 #, python-format
 msgid "Adding %(L)s subtitles to %(X)s"
 msgstr ""
