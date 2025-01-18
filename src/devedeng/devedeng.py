@@ -38,9 +38,11 @@ if config_data is None:
 
 Gtk.init(sys.argv)
 
-locale.bindtextdomain(config_data.gettext_domain, config_data.share_locale)
-locale.textdomain(config_data.gettext_domain)
 gettext.install(config_data.gettext_domain, localedir=config_data.share_locale)
+locale.setlocale(locale.LC_ALL, "")
+locale.bindtextdomain(config_data.gettext_domain, config_data.share_locale)
+locale.bind_textdomain_codeset(config_data.gettext_domain, "UTF-8")
+locale.textdomain(config_data.gettext_domain)
 
 def py():
     global config_data
