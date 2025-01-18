@@ -1,5 +1,9 @@
 # History of versions #
 
+* version 4.20.0 (2025-01-18)
+  * Fixed FFMPEG version detection
+  * Fixed UI translations
+
 * version 4.19.0 (2024-12-21)
   * Migrate to TOML
   * Fixed AppStream metadata (thanks to AsciiWolf)
