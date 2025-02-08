@@ -1,5 +1,8 @@
 # History of versions #
 
+* Version 4.21.0 (2025-02-08)
+  * Fixed crash when opening an old project
+
 * version 4.20.0 (2025-01-18)
   * Fixed FFMPEG version detection
   * Fixed UI translations

@@ -7,7 +7,7 @@ Vcs-Git: https://gitlab.com/rastersoft/devedeng.git
 
 Package: python3-devedeng
 Architecture: all
-Version: 4.20.0-1
+Version: 4.21.0-1
 Depends: python3:any, dh-python, python3, python3-urllib3, python3-gi, python3-cairo, python3-gi-cairo, libgtk-3-0t64|libgtk-3-0, ffmpeg (>= 7:1.2.6) | libav-tools (>= 6:9.16), mplayer | mpv | vlc, dvdauthor, genisoimage, vcdimager, libvorbis0a, libvorbisfile3, python3-pkg-resources
 Section: python
 Priority: optional
