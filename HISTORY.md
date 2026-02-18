@@ -1,5 +1,8 @@
 # History of versions #
 
+* Version 4.21.2 (2026-02-18)
+  * Fixed dependencies
+
 * Version 4.21.1 (2026-02-17)
   * Fully removed setuptools
 
