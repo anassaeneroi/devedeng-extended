@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "devedeng"
-version = "4.21.2"
+version = "4.21.3"
 authors = [
   { name="Raster Software Vigo (Sergio Costas)", email="rastersoft@gmail.com" },
 ]
