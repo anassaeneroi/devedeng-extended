@@ -1,5 +1,8 @@
 # History of versions #
 
+* Version 4.21.3 (2026-02-19)
+  * Fixed fedora
+
 * Version 4.21.2 (2026-02-18)
   * Fixed dependencies
 

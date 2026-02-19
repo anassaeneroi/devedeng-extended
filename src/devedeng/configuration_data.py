@@ -18,7 +18,7 @@
 
 from gi.repository import GObject
 import os
-import importlib_metadata
+import importlib.metadata
 import platform
 
 
@@ -37,7 +37,7 @@ class configuration(GObject.GObject):
 
     def __init__(self):
         GObject.GObject.__init__(self)
-        self.version = str(importlib_metadata.version("devedeng"))
+        self.version = str(importlib.metadata.version("devedeng"))
         print("Version: " + self.version)
 
     def _get_config_folder(self):
