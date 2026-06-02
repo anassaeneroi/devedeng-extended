@@ -28,7 +28,7 @@ class dvdauthor_converter(devedeng.executor.executor):
         devedeng.executor.executor.__init__(self)
         self.config = devedeng.configuration_data.configuration.get_config()
 
-    def create_dvd_project(self, path, name, file_movies, menu_entries, start_with_menu, play_all_opt, menuWide):
+    def create_dvd_project(self, path, name, file_movies, menu_entries, start_with_menu, play_all_opt, menuWide, segment_lengths=None):
 
         movie_path = os.path.join(path, "dvd_tree")
         try:
@@ -36,7 +36,7 @@ class dvdauthor_converter(devedeng.executor.executor):
         except:
             pass
 
-        xml_file = self.create_dvdauthor_xml(path, file_movies, menu_entries, start_with_menu, play_all_opt, menuWide)
+        xml_file = self.create_dvdauthor_xml(path, file_movies, menu_entries, start_with_menu, play_all_opt, menuWide, segment_lengths)
 
         self.command_var = []
         self.command_var.append("dvdauthor")
@@ -55,13 +55,18 @@ class dvdauthor_converter(devedeng.executor.executor):
             self.progress_bar[1].set_text(data[0])
         return
 
-    def create_dvdauthor_xml(self, movie_folder, file_movies_in, menu_entries, start_with_menu, play_all_opt, menuWide):
+    def create_dvdauthor_xml(self, movie_folder, file_movies_in, menu_entries, start_with_menu, play_all_opt, menuWide, segment_lengths=None):
 
         file_movies = []
         for element in file_movies_in:
             if element.element_type != "file_movie":
                 continue
             file_movies.append(element)
+
+        # segment_lengths[i] (if provided and not None) is the effective length
+        # in seconds of title i, used when a movie was split across discs so
+        # chapter markers stay within the segment instead of the whole movie.
+        self._segment_lengths = segment_lengths
 
         xmlpath = os.path.join(movie_folder, "xml_data")
         xml_file_path = os.path.join(xmlpath, "dvdauthor.xml")
@@ -450,15 +455,26 @@ class dvdauthor_converter(devedeng.executor.executor):
             xml_file.write('\t\t\t\t<vob file="' +
                            self.expand_xml(element.converted_filename) + '" ')
             xml_file.write('chapters="0')
-            if (element.original_length > 5):
-                if (element.divide_in_chapters):  # add chapters
+            # effective length for this title: a split segment uses its own
+            # duration (chapters stay inside the segment), otherwise the whole
+            # movie length
+            effective_length = element.original_length
+            is_segment = False
+            if self._segment_lengths is not None and titles < len(self._segment_lengths):
+                seg_len = self._segment_lengths[titles]
+                if seg_len:
+                    effective_length = seg_len
+                    is_segment = True
+            if (effective_length > 5):
+                # don't auto-subdivide split segments; just mark the end
+                if (element.divide_in_chapters) and (not is_segment):
                     manual_chapter_list = []
                     if (element.chapter_list_entry):
                         manual_chapter_list = element.chapter_list_entry.split(
                             ",")
                     toadd = element.chapter_size
                     seconds = toadd * 60
-                    while seconds < (element.original_length - 4):
+                    while seconds < (effective_length - 4):
                         # Check manual_chapter_list for manual entries before
                         # set next chapter
                         for idx, m_chapter in enumerate(manual_chapter_list):
@@ -473,7 +489,7 @@ class dvdauthor_converter(devedeng.executor.executor):
                         xml_file.write("," + thetime)
                         seconds += (toadd * 60)
                 xml_file.write(
-                    ',' + self.return_time((element.original_length - 2), False))
+                    ',' + self.return_time((effective_length - 2), False))
             xml_file.write('" />\n')
 
             if not onlyone:
