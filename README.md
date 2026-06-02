@@ -1,5 +1,10 @@
 # DEVEDE NG #
 
+> **Fork note:** This tree is a fork of DeVeDe-NG that adds embedded-subtitle
+> **hardsubbing** (burn-in), selectable DVD **encode profiles**, and automatic
+> **splitting of long projects across multiple ISOs/DVD-Rs**. See
+> [FORK_NOTES.md](FORK_NOTES.md) for details.
+
 ## WHAT IS IT? ##
 
 Devede NG is a rewrite of the Devede DVD disc authoring program. This new
