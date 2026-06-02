@@ -66,6 +66,11 @@ class file_movie(devedeng.interface_manager.interface_manager):
         self.add_toggle("audio_rate_automatic", True)
         self.add_toggle("divide_in_chapters", True)
         self.add_toggle("force_subtitles", False)
+        # Hardsub (burn-in) of an embedded subtitle track. -1 means "none".
+        # hardsub_index is the ffmpeg stream index of the chosen track, and
+        # hardsub_kind is "text" or "image" (decides the burn-in filter).
+        self.hardsub_index = -1
+        self.hardsub_kind = "text"
         self.add_toggle("mirror_horizontal", False)
         self.add_toggle("mirror_vertical", False)
         self.add_toggle("two_pass_encoding", False)
@@ -181,6 +186,11 @@ class file_movie(devedeng.interface_manager.interface_manager):
                 self.original_fps = film_analizer.original_fps
                 self.original_file_size = film_analizer.original_file_size
 
+                # embedded subtitle tracks detected in the source file; the
+                # user can pick one of these to burn into the picture (hardsub)
+                self.embedded_subtitles = getattr(
+                    film_analizer, "subtitle_tracks", [])
+
                 if self.original_audiorate <= 0:
                     # just a guess, but usually correct
                     self.original_audiorate = 224
@@ -230,6 +240,16 @@ class file_movie(devedeng.interface_manager.interface_manager):
 
         return estimated_size
 
+    def get_kbytes_per_second(self):
+        """ Estimated output size rate in kBytes per second of video, used to
+            plan how much of a movie fits on one disc when splitting. """
+        self.set_final_rates()
+        sub_rate = 8 * len(self.subtitles_list)
+        total_kbps = (self.video_rate_final
+                      + (self.audio_rate_final * self.audio_streams)
+                      + sub_rate)
+        return total_kbps / 8.0
+
     def get_size_data(self):
 
         estimated_size = self.get_estimated_size()
@@ -271,6 +291,18 @@ class file_movie(devedeng.interface_manager.interface_manager):
             else:
                 self.audio_rate_auto = 224
 
+        # DVD encode profiles override the auto audio rate (and, for the
+        # fixed-bitrate profiles, the video rate too). "high" leaves the video
+        # rate to the disc-fitting logic so it fills the disc.
+        profile = getattr(self.config, "encode_profile", "compatibility")
+        if (self.disc_type == "dvd") and (not self.sound5_1):
+            if profile == "compatibility":
+                self.audio_rate_auto = 192
+            elif profile == "high":
+                self.audio_rate_auto = 448
+            elif profile == "custom":
+                self.audio_rate_auto = self.config.custom_audio_kbps
+
         if self.is_mpeg_ps or self.no_reencode_audio_video:
             self.video_rate_final = self.original_videorate
             self.audio_rate_final = self.original_audiorate
@@ -279,6 +311,13 @@ class file_movie(devedeng.interface_manager.interface_manager):
                 self.video_rate_final = self.video_rate_auto
             else:
                 self.video_rate_final = self.video_rate
+
+            # fixed-bitrate DVD profiles pin the final video rate directly
+            if (self.disc_type == "dvd"):
+                if profile == "compatibility":
+                    self.video_rate_final = 4500
+                elif profile == "custom":
+                    self.video_rate_final = self.config.custom_video_kbps
 
             if self.copy_sound:
                 self.audio_rate_final = self.original_audiorate
@@ -491,6 +530,11 @@ class file_movie(devedeng.interface_manager.interface_manager):
         selection = self.wtreview_subtitles.get_selection()
         selection.set_mode(Gtk.SelectionMode.BROWSE)
 
+        # embedded-subtitle (hardsub) picker, built in code and packed at the
+        # top of the subtitles page (only meaningful for single-file editing)
+        if self.list_files is None:
+            self._build_hardsub_picker()
+
         # elements in page VIDEO OPTIONS
         self.wsize_1920x1080 = self.builder.get_object("size_1920x1080")
         self.wsize_1280x720 = self.builder.get_object("size_1280x720")
@@ -677,7 +721,73 @@ class file_movie(devedeng.interface_manager.interface_manager):
         else:
             self.wdel_subtitles.set_sensitive(True)
 
-    def do_conversion(self, output_path, duration=0):
+    def _build_hardsub_picker(self):
+        """ Build and pack a combobox that lets the user pick one embedded
+            subtitle track to burn into the picture (hardsub). The chosen track
+            is stored on self.hardsub_index / self.hardsub_kind. """
+        tracks = getattr(self, "embedded_subtitles", []) or []
+
+        box = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=6)
+        box.set_margin_top(6)
+        box.set_margin_bottom(6)
+        box.set_margin_start(6)
+        box.set_margin_end(6)
+
+        label = Gtk.Label(label=_("Burn in embedded subtitle:"))
+        box.pack_start(label, False, True, 0)
+
+        self.whardsub_combo = Gtk.ComboBoxText()
+        # entry 0 is always "None"; remaining entries map to tracks in order
+        self.whardsub_combo.append_text(_("None (no hardsub)"))
+        for track in tracks:
+            lang = track.get("language") or "und"
+            kind = _("image") if track["kind"] == "image" else _("text")
+            extra = []
+            if track.get("default"):
+                extra.append(_("default"))
+            if track.get("forced"):
+                extra.append(_("forced"))
+            suffix = (" [" + ", ".join(extra) + "]") if extra else ""
+            title = track.get("title")
+            title_part = (" - " + title) if title else ""
+            self.whardsub_combo.append_text(
+                "[%s] %s (%s)%s%s" % (lang, track.get("codec", ""), kind,
+                                      title_part, suffix))
+
+        # restore current selection
+        active = 0
+        for i, track in enumerate(tracks):
+            if track["index"] == self.hardsub_index:
+                active = i + 1
+                break
+        self.whardsub_combo.set_active(active)
+        self.whardsub_combo.connect("changed", self.on_hardsub_combo_changed)
+        box.pack_start(self.whardsub_combo, True, True, 0)
+
+        box.show_all()
+        if len(tracks) == 0:
+            # nothing to burn in; show a disabled hint instead of an empty combo
+            self.whardsub_combo.set_sensitive(False)
+
+        # pack at the top of the subtitles page (parent of the external-subs
+        # scrolled window)
+        page = self.wscrolledwindow_subtitles.get_parent()
+        if page is not None:
+            page.pack_start(box, False, True, 0)
+            page.reorder_child(box, 0)
+
+    def on_hardsub_combo_changed(self, combo):
+        idx = combo.get_active()
+        tracks = getattr(self, "embedded_subtitles", []) or []
+        if idx <= 0 or (idx - 1) >= len(tracks):
+            self.hardsub_index = -1
+            self.hardsub_kind = "text"
+        else:
+            track = tracks[idx - 1]
+            self.hardsub_index = track["index"]
+            self.hardsub_kind = track["kind"]
+
+    def do_conversion(self, output_path, duration=0, start_offset=0):
 
         self.converted_filename = output_path
         if self.is_mpeg_ps:
@@ -690,7 +800,8 @@ class file_movie(devedeng.interface_manager.interface_manager):
             cv = devedeng.converter.converter.get_converter()
             disc_converter = cv.get_disc_converter()
             converter = disc_converter()
-            converter.convert_file(self, output_path, duration)
+            converter.convert_file(self, output_path, duration,
+                                   start_offset=start_offset)
 
         if len(self.subtitles_list) != 0:
             last_process = converter
@@ -751,10 +862,21 @@ class file_movie(devedeng.interface_manager.interface_manager):
         if "files_to_set" in data:
             del data["files_to_set"]
         data["element_type"] = "file_movie"
+        # the hardsub selection isn't a registered interface variable, so
+        # serialize() doesn't capture it; store it explicitly. Skip it in
+        # group ("multiproperties") mode: the chosen stream index is per-file
+        # and must not be copied across a selection of different movies.
+        if self.list_files is None:
+            data["hardsub_index"] = self.hardsub_index
+            data["hardsub_kind"] = self.hardsub_kind
         return data
 
     def restore_element(self, data):
         self.unserialize(data)
+        if "hardsub_index" in data:
+            self.hardsub_index = data["hardsub_index"]
+        if "hardsub_kind" in data:
+            self.hardsub_kind = data["hardsub_kind"]
 
     def on_select_all_clicked(self, b):
         sel = self.wtreeview_multiproperties.get_selection()
