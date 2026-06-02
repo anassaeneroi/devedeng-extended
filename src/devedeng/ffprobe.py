@@ -80,6 +80,9 @@ class ffprobe(devedeng.executor.executor):
         self.audio_streams = 0
         self.video_list = []
         self.video_streams = 0
+        # embedded subtitle tracks: list of dicts with index, codec, language,
+        # title, default/forced flags, and "kind" ("text" or "image")
+        self.subtitle_tracks = []
         self.original_width = 0
         self.original_height = 0
         self.original_length = -1
@@ -134,6 +137,25 @@ class ffprobe(devedeng.executor.executor):
                         self.original_audiorate = int(float(element["bit_rate"])) / 1000
                     self.original_audiorate_uncompressed = int(
                         float(element["sample_rate"]))
+
+            elif (element["codec_type"] == "subtitle"):
+                codec = element.get("codec_name", "")
+                # bitmap (image) subtitles can't be burned with the text
+                # `subtitles` filter; they must be overlaid instead
+                image_codecs = ("hdmv_pgs_subtitle", "pgssub", "dvd_subtitle",
+                                "dvdsub", "xsub")
+                kind = "image" if codec in image_codecs else "text"
+                tags = element.get("tags", {})
+                disposition = element.get("disposition", {})
+                self.subtitle_tracks.append({
+                    "index": element["index"],
+                    "codec": codec,
+                    "language": tags.get("language", ""),
+                    "title": tags.get("title", ""),
+                    "default": bool(disposition.get("default", 0)),
+                    "forced": bool(disposition.get("forced", 0)),
+                    "kind": kind,
+                })
 
         self.original_size = str(self.original_width) + "x" + str(self.original_height)
         if (self.original_aspect_ratio is None):
