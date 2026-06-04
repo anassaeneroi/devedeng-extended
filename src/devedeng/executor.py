@@ -109,6 +109,12 @@ class executor(GObject.GObject):
         self.launch_process(self.command_var)
         if self.use_pulse_mode != self.pulse_mode:
             self.set_pulse_mode(self.use_pulse_mode)
+        # let subclasses start any timer-based progress polling (e.g. ffmpeg
+        # reads its -progress file on a GLib timer). No-op by default.
+        try:
+            self.start_progress_polling()
+        except AttributeError:
+            pass
 
     def remove_ansi(self, line):
 
@@ -308,6 +314,11 @@ class executor(GObject.GObject):
             retval = -1
 
         self.set_pulse_mode(False)
+        # stop any subclass progress polling timer
+        try:
+            self.stop_progress_polling()
+        except AttributeError:
+            pass
 
         # call, if it exists, the post-function
         try:
