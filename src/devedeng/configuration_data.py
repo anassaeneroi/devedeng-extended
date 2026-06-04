@@ -102,7 +102,9 @@ class configuration(GObject.GObject):
 
         self.PAL = True
         self.tmp_folder = "/var/tmp"
-        self.multicore = self.cores
+        # default to all-but-one core so a big parallel batch leaves the
+        # desktop responsive; the user can raise this in Preferences
+        self.multicore = max(1, self.cores - 1)
         self.final_folder = os.environ.get("HOME")
         self.sub_language = None
         self.sub_codepage = None
