@@ -596,11 +596,14 @@ class ffmpeg(devedeng.executor.executor):
         print(self.command_var)
 
     def _adjust_audio_bitrate(self, bitrate):
-        br = [32, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 384]
+        # includes AC3 rates above the MP2 ceiling (384) so the High profile's
+        # 448k AC3 isn't silently clamped down
+        br = [32, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 384,
+              448, 512, 640]
         for a in br:
             if a >= bitrate:
                 return a
-        return 384
+        return br[-1]
 
     @staticmethod
     def _escape_subtitle_path(path):
