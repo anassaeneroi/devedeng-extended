@@ -148,6 +148,10 @@ class avconv(devedeng.avbase.avbase):
         else:
             self.final_length = video_length
         self.command_var = []
+        # lower priority so the desktop stays responsive during the transcode
+        self.command_var.append("nice")
+        self.command_var.append("-n")
+        self.command_var.append("10")
         self.command_var.append("avconv")
         if start_offset and start_offset > 0:
             self.command_var.append("-ss")
@@ -228,16 +232,19 @@ class avconv(devedeng.avbase.avbase):
             if (file_project.width_midle != file_project.original_width) or (file_project.height_midle != file_project.original_height):
                 if (cmd_line != ""):
                     cmd_line += ",fifo,"
-                x = int((file_project.width_midle -
-                         file_project.original_width) / 2)
-                y = int((file_project.height_midle -
-                         file_project.original_height) / 2)
+                # MPEG-2 / yuv420p needs even dimensions; round to even so the
+                # aspect math can't produce an odd pad/crop target (e.g. 1079).
+                mid_w = file_project.width_midle - (file_project.width_midle % 2)
+                mid_h = file_project.height_midle - (file_project.height_midle % 2)
+                x = int((mid_w - file_project.original_width) / 2)
+                y = int((mid_h - file_project.original_height) / 2)
                 if (x > 0) or (y > 0):
-                    cmd_line += "pad=" + str(file_project.width_midle) + ":" + str(
-                        file_project.height_midle) + ":" + str(x) + ":" + str(y) + ":0x000000"
+                    cmd_line += "pad=" + str(mid_w) + ":" + str(
+                        mid_h) + ":" + str(x) + ":" + str(y) + ":0x000000"
                 else:
-                    cmd_line += "crop=" + str(file_project.width_midle) + ":" + str(
-                        file_project.height_midle) + ":" + str(x) + ":" + str(y)
+                    # crop x/y are the (positive) top-left offset into the source
+                    cmd_line += "crop=" + str(mid_w) + ":" + str(
+                        mid_h) + ":" + str(abs(x)) + ":" + str(abs(y))
 
             if (file_project.width_final != file_project.width_midle) or (file_project.height_final != file_project.height_midle):
                 if (cmd_line != ""):
