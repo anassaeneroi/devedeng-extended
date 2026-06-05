@@ -132,7 +132,7 @@ class runner(GObject.GObject):
             for element in self.proc_list:
                 element.cancel()
             self.wprogress.destroy()
-            devedeng.error.error_window()
+            devedeng.error.error_window(process)
             self.emit("done", 1)  # there was an error
             return
 
