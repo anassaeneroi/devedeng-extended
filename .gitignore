@@ -5,6 +5,7 @@ __pycache__/
 build/
 dist/
 *.egg-info/
+.pytest_cache/
 
 # Compiled translations (generated from po/ at build time)
 src/devedeng/data/locale/
