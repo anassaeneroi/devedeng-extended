@@ -20,7 +20,15 @@ from gi.repository import GLib, GObject
 import subprocess
 import os
 import signal
+import threading
 import devedeng.configuration_data
+
+# how often (ms) the main loop drains the reader threads' buffers
+_IO_POLL_MS = 150
+# cap on retained stdout/stderr text kept for the final log dump (bytes of
+# text); the child's output is still streamed to process_*/the UI in full, this
+# only bounds memory for the end-of-job log of very chatty processes
+_LOG_RETAIN_CHARS = 200000
 
 
 class executor(GObject.GObject):
@@ -33,9 +41,6 @@ class executor(GObject.GObject):
         GObject.GObject.__init__(self)
 
         self.config = devedeng.configuration_data.configuration.get_config()
-        self.channel_stdin = None
-        self.channel_stdout = None
-        self.channel_stderr = None
         self.text = ""
         self.stdout_data = ""
         self.stderr_data = ""
@@ -50,6 +55,20 @@ class executor(GObject.GObject):
         self.use_pulse_mode = False
         self.pulse_text = None
         self.handle = None
+
+        # --- background pipe draining state (see launch_process) -------------
+        # Reader threads drain the child's stdout/stderr into these buffers so
+        # the child can NEVER block on a full pipe, even if the GTK main loop
+        # stalls. A GLib timer on the main thread consumes the buffers and does
+        # all parsing/UI work (threads never touch GObject/GTK).
+        self._io_lock = threading.Lock()
+        self._io_buffers = {}     # key -> bytearray of undrained bytes
+        self._io_eof = {}         # key -> True once that stream hits EOF
+        self._io_line_buf = {}    # key -> str carry of a partial last line
+        self._io_threads = []
+        self._io_keys = []        # which streams are being drained
+        self._io_poll_id = None
+        self._io_finished = False
 
     def add_dependency(self, dep):
 
@@ -154,38 +173,17 @@ class executor(GObject.GObject):
         if command is not None:
             self.config.append_log(self.launch_command)
 
-        try:
-            if (self.stdin_file is not None):
-                self.handle = subprocess.Popen(
-                    command, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-                self.channel_stdin = GLib.IOChannel(self.handle.stdin.fileno())
-                self.channel_stdin.add_watch(
-                    GLib.IO_OUT | GLib.IO_HUP, self.read_stdin_from_file)
-                self.file_in = open(self.stdin_file, "rb")
-            else:
+        if not redirect_output:
+            # synchronous path (used by the analyzers): communicate() drains
+            # both pipes itself, so there is no deadlock risk here
+            try:
                 self.handle = subprocess.Popen(
                     command, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-        except Exception as error_launch:
-            self.handle = None
-            self.stderr_data += str(error_launch)
-            self.wait_end()
-            return
-
-        if (redirect_output):
-            self.stdout_buf = ""
-            self.stderr_buf = ""
-            self.channel_stdout = GLib.IOChannel(self.handle.stdout.fileno())
-            self.channel_stderr = GLib.IOChannel(self.handle.stderr.fileno())
-            if (self.stdout_file is not None):
-                self.channel_stdout.add_watch(
-                    GLib.IO_IN | GLib.IO_HUP, self.read_stdout_to_file)
-                self.file_out = open(self.stdout_file, "wb")
-            else:
-                self.channel_stdout.add_watch(
-                    GLib.IO_IN | GLib.IO_HUP, self.read_stdout)
-            self.channel_stderr.add_watch(
-                GLib.IO_IN | GLib.IO_HUP, self.read_stderr)
-        else:
+            except Exception as error_launch:
+                self.handle = None
+                self.stderr_data += str(error_launch)
+                self.wait_end()
+                return
             (stdout_r, stderr_r) = self.handle.communicate()
             self.handle = None
             self.config.append_log(self.launch_command)
@@ -198,6 +196,159 @@ class executor(GObject.GObject):
             except:
                 self.config.append_log(stderr_r.decode("latin-1"))
             return (stdout_r, stderr_r)
+
+        # asynchronous path: a process whose output we stream to the UI.
+        # stdout may be redirected straight to a file (the child writes it, so
+        # it never blocks); stderr (and stdout when parsed) are drained by
+        # background threads so a stalled main loop can't deadlock the child.
+        stdout_target = subprocess.PIPE
+        self._out_file = None
+        if self.stdout_file is not None:
+            self._out_file = open(self.stdout_file, "wb")
+            stdout_target = self._out_file
+        try:
+            if self.stdin_file is not None:
+                self.handle = subprocess.Popen(
+                    command, stdin=subprocess.PIPE,
+                    stdout=stdout_target, stderr=subprocess.PIPE)
+            else:
+                self.handle = subprocess.Popen(
+                    command, stdout=stdout_target, stderr=subprocess.PIPE)
+        except Exception as error_launch:
+            self.handle = None
+            if self._out_file is not None:
+                try:
+                    self._out_file.close()
+                except OSError:
+                    pass
+            self.stderr_data += str(error_launch)
+            self.wait_end()
+            return
+
+        # feed stdin from a file in a thread (writing can block if the child
+        # stops reading; blocking a worker thread is harmless)
+        if self.stdin_file is not None:
+            t = threading.Thread(target=self._stdin_writer, daemon=True)
+            self._io_threads.append(t)
+            t.start()
+
+        # start a draining thread for each pipe we own
+        if self.stdout_file is None:
+            self._start_reader("stdout", self.handle.stdout)
+        self._start_reader("stderr", self.handle.stderr)
+
+        # consume the drained buffers on the main loop
+        self._io_poll_id = GLib.timeout_add(_IO_POLL_MS, self._io_poll)
+
+    def _start_reader(self, key, fileobj):
+        self._io_keys.append(key)
+        self._io_buffers[key] = bytearray()
+        self._io_eof[key] = False
+        self._io_line_buf[key] = ""
+        t = threading.Thread(target=self._reader, args=(key, fileobj),
+                             daemon=True)
+        self._io_threads.append(t)
+        t.start()
+
+    def _reader(self, key, fileobj):
+        """ Runs in a background thread: drains a pipe with blocking reads into
+            a buffer until EOF. Never touches GObject/GTK. """
+        fd = fileobj.fileno()
+        try:
+            while True:
+                chunk = os.read(fd, 65536)  # returns b"" at EOF
+                if not chunk:
+                    break
+                with self._io_lock:
+                    self._io_buffers[key].extend(chunk)
+        except OSError:
+            pass
+        finally:
+            with self._io_lock:
+                self._io_eof[key] = True
+
+    def _stdin_writer(self):
+        try:
+            with open(self.stdin_file, "rb") as f:
+                while True:
+                    chunk = f.read(65536)
+                    if not chunk:
+                        break
+                    self.handle.stdin.write(chunk)
+                    self.handle.stdin.flush()
+        except (OSError, ValueError):
+            pass
+        finally:
+            try:
+                self.handle.stdin.close()
+            except (OSError, ValueError):
+                pass
+
+    def _io_poll(self):
+        """ Main-thread timer: pull whatever the reader threads have buffered,
+            split into lines, and dispatch to process_stdout/process_stderr.
+            Finishes the job once every stream has hit EOF. """
+        self._io_drain()
+        with self._io_lock:
+            all_eof = all(self._io_eof.get(k, True) for k in self._io_keys)
+        if all_eof:
+            self._io_drain(final=True)
+            self._io_poll_id = None
+            self._finish_io()
+            return False  # remove the timer
+        return True
+
+    def _io_drain(self, final=False):
+        for key in self._io_keys:
+            with self._io_lock:
+                if not self._io_buffers[key]:
+                    data_bytes = b""
+                else:
+                    data_bytes = bytes(self._io_buffers[key])
+                    self._io_buffers[key] = bytearray()
+            if not data_bytes and not final:
+                continue
+            try:
+                text = data_bytes.decode("utf-8")
+            except UnicodeDecodeError:
+                text = data_bytes.decode("latin-1")
+            self._dispatch_lines(key, text, final)
+
+    def _dispatch_lines(self, key, text, final):
+        line_data = self._io_line_buf[key] + text
+        # accumulate a bounded copy for the end-of-job log
+        if key == "stdout":
+            self.stdout_data = (self.stdout_data + line_data)[-_LOG_RETAIN_CHARS:]
+        else:
+            self.stderr_data = (self.stderr_data + line_data)[-_LOG_RETAIN_CHARS:]
+        parts = line_data.replace("\r", "\n").split("\n")
+        if final:
+            complete = [p for p in parts if p != ""]
+            self._io_line_buf[key] = ""
+        elif len(parts) == 1:
+            complete = []
+            self._io_line_buf[key] = parts[0]
+        else:
+            complete = parts[:-1]
+            self._io_line_buf[key] = parts[-1]
+        if complete:
+            if key == "stdout":
+                self.process_stdout(complete)
+            else:
+                self.process_stderr(complete)
+
+    def _finish_io(self):
+        # reader threads have signalled EOF; join them briefly then finish once
+        for t in self._io_threads:
+            t.join(timeout=1.0)
+        self._io_threads = []
+        if self._out_file is not None:
+            try:
+                self._out_file.close()
+            except OSError:
+                pass
+            self._out_file = None
+        self.wait_end()
 
     def set_pulse_mode(self, pulse_mode):
 
@@ -221,81 +372,6 @@ class executor(GObject.GObject):
         self.progress_bar[1].pulse()
         return True
 
-    def read_stdout_to_file(self, source, condition):
-
-        if (condition != GLib.IO_IN):
-            self.channel_stdout = None
-            if ((self.channel_stderr is None) and (self.channel_stdin is None)):
-                self.wait_end()
-            return False
-        else:
-            line_data = self.handle.stdout.read1(4096)
-            self.file_out.write(line_data)
-            return True
-
-    def read_stdin_from_file(self, source, condition):
-
-        line_data = self.file_in.read1(4096)
-        if (len(line_data) == 0):
-            self.channel_stdin = None
-            self.handle.stdin.close()
-            if ((self.channel_stderr is None) and (self.channel_stdout is None)):
-                self.wait_end()
-            return False
-        else:
-            self.handle.stdin.write(line_data)
-            return True
-
-    def read_stdout(self, source, condition):
-
-        if (condition != GLib.IO_IN):
-            self.channel_stdout = None
-            if ((self.channel_stderr is None) and (self.channel_stdin is None)):
-                self.wait_end()
-            return False
-        else:
-            read_data = self.handle.stdout.read1(4096)
-            try:
-                line_data = self.stdout_buf + (read_data.decode("utf-8"))
-            except:
-                line_data = self.stdout_buf + (read_data.decode("latin-1"))
-            self.stdout_data += line_data
-            data = (line_data).replace("\r", "\n").split("\n")
-            if (len(data) == 1):
-                final_data = []
-                self.stdout_buf = data[0]
-            else:
-                final_data = data[:-1]
-                self.stdout_buf = data[-1]
-            if (len(final_data) != 0):
-                self.process_stdout(final_data)
-            return True
-
-    def read_stderr(self, source, condition):
-
-        if (condition != GLib.IO_IN):
-            self.channel_stderr = None
-            if (((self.channel_stdout is None) or (self.stdout_file is not None)) and ((self.channel_stdin is None) or (self.stdin_file is not None))):
-                self.wait_end()
-            return False
-        else:
-            read_data = self.handle.stderr.read1(4096)
-            try:
-                line_data = self.stderr_buf + (read_data.decode("utf-8"))
-            except:
-                line_data = self.stderr_buf + (read_data.decode("latin-1"))
-            self.stderr_data += line_data
-            data = (line_data).replace("\r", "\n").split("\n")
-            if (len(data) == 1):
-                final_data = []
-                self.stderr_buf = data[0]
-            else:
-                final_data = data[:-1]
-                self.stderr_buf = data[-1]
-            if (len(final_data) != 0):
-                self.process_stderr(final_data)
-            return True
-
     def cancel(self):
         """ Called to kill this process. """
 
@@ -306,6 +382,11 @@ class executor(GObject.GObject):
         os.kill(self.handle.pid, signal.SIGKILL)
 
     def wait_end(self):
+
+        # guard against being entered twice (e.g. launch error + io finish)
+        if self._io_finished:
+            return
+        self._io_finished = True
 
         if self.handle is not None:
             retval = self.handle.wait()
