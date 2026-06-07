@@ -908,16 +908,16 @@ class devede_project:
                 if self.config.disc_type == "dvd":
                     try:
                         os.unlink(os.path.join(data.path, data.name + ".iso"))
-                    except:
+                    except OSError:
                         pass
                 if (self.config.disc_type == "vcd") or (self.config.disc_type == "svcd") or (self.config.disc_type == "cvd"):
                     try:
                         os.unlink(os.path.join(data.path, data.name + ".bin"))
-                    except:
+                    except OSError:
                         pass
                     try:
                         os.unlink(os.path.join(data.path, data.name + ".cue"))
-                    except:
+                    except OSError:
                         pass
             else:
                 return
@@ -968,7 +968,7 @@ class devede_project:
         movie_folder = os.path.join(data.path, "movies")
         try:
             os.makedirs(movie_folder)
-        except:
+        except OSError:
             pass
         counter = 0
         if self.disc_type == "divx":

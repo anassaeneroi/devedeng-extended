@@ -33,7 +33,7 @@ class dvdauthor_converter(devedeng.executor.executor):
         movie_path = os.path.join(path, "dvd_tree")
         try:
             os.makedirs(movie_path)
-        except:
+        except OSError:
             pass
 
         xml_file = self.create_dvdauthor_xml(path, file_movies, menu_entries, start_with_menu, play_all_opt, menuWide, segment_lengths)
@@ -73,7 +73,7 @@ class dvdauthor_converter(devedeng.executor.executor):
         datapath = os.path.join(movie_folder, "dvd_tree")
         try:
             os.makedirs(xmlpath)
-        except:
+        except OSError:
             pass
 
         if (len(file_movies) == 1) and (menu_entries is None):

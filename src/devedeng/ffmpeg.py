@@ -106,7 +106,7 @@ class ffmpeg(devedeng.executor.executor):
                 return True
             else:
                 return False
-        except:
+        except (OSError, subprocess.SubprocessError):
             return False
 
     def __init__(self):
@@ -124,7 +124,7 @@ class ffmpeg(devedeng.executor.executor):
                     if line.startswith("ffmpeg version "):
                         version_number = int(re.search(r"[0-9]+", line).group())
                         break
-        except:
+        except (OSError, subprocess.SubprocessError, ValueError, AttributeError):
             version_number = 7
             pass
         print(f"Detected ffmpeg version number: {version_number}")
@@ -829,7 +829,7 @@ class ffmpeg(devedeng.executor.executor):
                 for e in parts:
                     try:
                         v = float(e)
-                    except:
+                    except ValueError:
                         continue
                     t = t * 60.0 + v
                 t /= self.final_length

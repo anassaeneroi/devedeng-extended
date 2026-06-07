@@ -43,7 +43,7 @@ class ffprobe(devedeng.executor.executor):
                 return True
             else:
                 return False
-        except:
+        except (OSError, subprocess.SubprocessError):
             return False
 
     def __init__(self):
@@ -69,7 +69,7 @@ class ffprobe(devedeng.executor.executor):
         (stdout, stderr) = self.launch_process(command_line, False)
         try:
             stdout2 = stdout.decode("utf-8")
-        except:
+        except UnicodeDecodeError:
             stdout2 = stdout.decode("latin1")
         self.config.append_static_log("FFProbe JSON data: " + str(stdout2))
         return self.process_json(file_name, stdout2)
@@ -97,7 +97,9 @@ class ffprobe(devedeng.executor.executor):
             "Getting data for {:s} with ffprobe".format(file_name))
         try:
             video_data = json.loads(stdout2)
-        except:
+        except ValueError as e:
+            self.config.append_static_log(
+                "ffprobe returned unparseable JSON for %s: %s" % (file_name, e))
             return True  # There was an error reading the JSON data
 
         if not("streams" in video_data):
@@ -108,7 +110,7 @@ class ffprobe(devedeng.executor.executor):
             if (self.original_length == -1) and ("duration" in element):
                 try:
                     self.original_length = int(float(element["duration"]))
-                except:
+                except (ValueError, TypeError, KeyError):
                     self.original_length = -1
 
             if (element["codec_type"] == "video"):
@@ -176,7 +178,7 @@ class ffprobe(devedeng.executor.executor):
             try:
                 stdout2 = stdout.decode("utf-8") + \
                     "\n" + stderr.decode("utf-8")
-            except:
+            except UnicodeDecodeError:
                 stdout2 = stdout.decode("latin1") + \
                     "\n" + stderr.decode("latin1")
             self.config.append_static_log("Using ffprobe human readable format: " + str(stdout2))

@@ -43,7 +43,7 @@ class avprobe(devedeng.avbase.avbase):
                 return True
             else:
                 return False
-        except:
+        except (OSError, subprocess.SubprocessError):
             return False
 
     def __init__(self):
@@ -70,7 +70,7 @@ class avprobe(devedeng.avbase.avbase):
 
         try:
             stdout2 = stdout.decode("utf-8")
-        except:
+        except UnicodeDecodeError:
             stdout2 = stdout.decode("latin1")
         self.config.append_static_log("AVProbe JSON data: " + str(stdout2))
         return self.process_json(stdout2, file_name)
@@ -97,7 +97,9 @@ class avprobe(devedeng.avbase.avbase):
             "Getting data for {:s} with avprobe".format(file_name))
         try:
             video_data = json.loads(stdout2)
-        except:
+        except ValueError as e:
+            self.config.append_static_log(
+                "avprobe returned unparseable JSON for %s: %s" % (file_name, e))
             return True  # There was an error reading the JSON data
 
         if not("streams" in video_data):
@@ -108,7 +110,7 @@ class avprobe(devedeng.avbase.avbase):
             if (self.original_length == -1) and ("duration" in element):
                 try:
                     self.original_length = int(float(element["duration"]))
-                except:
+                except (ValueError, TypeError, KeyError):
                     self.original_length = -1
 
             if (element["codec_type"] == "video"):
@@ -173,7 +175,7 @@ class avprobe(devedeng.avbase.avbase):
             try:
                 stdout2 = stdout.decode("utf-8") + \
                     "\n" + stderr.decode("utf-8")
-            except:
+            except UnicodeDecodeError:
                 stdout2 = stdout.decode("latin1") + \
                     "\n" + stderr.decode("latin1")
             self.config.append_static_log(

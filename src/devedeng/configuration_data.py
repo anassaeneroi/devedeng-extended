@@ -210,8 +210,11 @@ class configuration(GObject.GObject):
                         pass
                     continue
             config_data.close()
-        except:
-            pass
+        except FileNotFoundError:
+            pass  # no config file yet (first run) — defaults are used
+        except (OSError, ValueError, UnicodeDecodeError) as e:
+            self.append_static_log(
+                "Error reading config file %s: %s" % (config_path, e))
 
         return False
 
@@ -285,8 +288,8 @@ class configuration(GObject.GObject):
             config_path = os.path.join(os.environ.get("HOME"), ".devedeng")
             if os.path.exists(config_path):
                 os.remove(config_path)
-        except:
-            pass
+        except OSError as e:
+            self.append_static_log("Error writing config file: %s" % e)
 
     def append_log(self, data, cr=True):
 

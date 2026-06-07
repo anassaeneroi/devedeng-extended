@@ -42,7 +42,7 @@ class genisoimage(devedeng.executor.executor):
                 return True
             else:
                 return False
-        except:
+        except (OSError, subprocess.SubprocessError):
             return False
 
     def __init__(self):

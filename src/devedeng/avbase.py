@@ -30,7 +30,7 @@ class avbase(devedeng.executor.executor):
             (stdout, stderr) = handle.communicate()
             if 0 != handle.wait():
                 return False
-        except:
+        except (OSError, subprocess.SubprocessError):
             return False
         self.check_version_txt(stdout)
 
@@ -54,7 +54,7 @@ class avbase(devedeng.executor.executor):
                     else:
                         major = int(line[15:pos1].strip())
                         minor = int(line[pos1 + 1:pos2].strip())
-                except:
+                except (ValueError, IndexError):
                     return False
                 self.major_version = major
                 self.minor_version = minor

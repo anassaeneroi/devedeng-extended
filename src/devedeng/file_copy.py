@@ -47,7 +47,7 @@ class file_copy(devedeng.executor.executor):
 
         try:
             copied = float(parts[0])
-        except:
+        except (ValueError, IndexError):
             return
 
         p = copied / self.file_size

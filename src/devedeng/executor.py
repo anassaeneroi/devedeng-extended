@@ -120,20 +120,20 @@ class executor(GObject.GObject):
         self.progress_bar[0].set_label(self.text)
         self.progress_bar[1].set_fraction(0.0)
         self.progress_bar[0].show_all()
-        # call, if it exists, the pre-function
-        try:
-            self.pre_function()
-        except:
-            pass
+        # call the pre-function if this process defines one
+        if hasattr(self, "pre_function"):
+            try:
+                self.pre_function()
+            except Exception as e:
+                self.config.append_static_log(
+                    "pre_function failed for %s: %s" % (self.text, e))
         self.launch_process(self.command_var)
         if self.use_pulse_mode != self.pulse_mode:
             self.set_pulse_mode(self.use_pulse_mode)
         # let subclasses start any timer-based progress polling (e.g. ffmpeg
         # reads its -progress file on a GLib timer). No-op by default.
-        try:
+        if hasattr(self, "start_progress_polling"):
             self.start_progress_polling()
-        except AttributeError:
-            pass
 
     def remove_ansi(self, line):
 
@@ -189,11 +189,11 @@ class executor(GObject.GObject):
             self.config.append_log(self.launch_command)
             try:
                 self.config.append_log(stdout_r.decode("utf-8"))
-            except:
+            except UnicodeDecodeError:
                 self.config.append_log(stdout_r.decode("latin-1"))
             try:
                 self.config.append_log(stderr_r.decode("utf-8"))
-            except:
+            except UnicodeDecodeError:
                 self.config.append_log(stderr_r.decode("latin-1"))
             return (stdout_r, stderr_r)
 
@@ -396,16 +396,16 @@ class executor(GObject.GObject):
 
         self.set_pulse_mode(False)
         # stop any subclass progress polling timer
-        try:
+        if hasattr(self, "stop_progress_polling"):
             self.stop_progress_polling()
-        except AttributeError:
-            pass
 
-        # call, if it exists, the post-function
-        try:
-            self.post_function(retval, self.killed)
-        except:
-            pass
+        # call the post-function if this process defines one
+        if hasattr(self, "post_function"):
+            try:
+                self.post_function(retval, self.killed)
+            except Exception as e:
+                self.config.append_static_log(
+                    "post_function failed for %s: %s" % (self.text, e))
 
         if self.killed:
             retval = 0
@@ -435,13 +435,13 @@ class executor(GObject.GObject):
         if (pos == -1):
             try:
                 return float(data)
-            except:
+            except (ValueError, TypeError):
                 return 0
         else:
             try:
                 data1 = float(data[:pos])
                 data2 = float(data[pos + 1:])
-            except:
+            except (ValueError, TypeError):
                 return 0
             if (data2 == 0):
                 return 0

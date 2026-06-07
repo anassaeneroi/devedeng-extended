@@ -201,7 +201,7 @@ class dvd_menu(devedeng.interface_manager.interface_manager):
 
         try:
             fontsize = float(font_elements[-1])
-        except:
+        except (ValueError, IndexError):
             fontsize = 12
 
         return fontname, fontstyle, fontslant, fontsize
@@ -635,7 +635,7 @@ class dvd_menu(devedeng.interface_manager.interface_manager):
         menu_folder = os.path.join(base_path, "menu")
         try:
             os.makedirs(menu_folder)
-        except:
+        except OSError:
             pass
         n_page = 0
         self.pages = 1

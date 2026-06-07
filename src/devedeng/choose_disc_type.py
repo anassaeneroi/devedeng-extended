@@ -103,7 +103,7 @@ class choose_disc_type(GObject.GObject):
             (stdout, stderr) = handle.communicate()
             retval = handle.wait()
             return True
-        except:
+        except (OSError, subprocess.SubprocessError):
             return False
 
     def set_type(self, disc_type):

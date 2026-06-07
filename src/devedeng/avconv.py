@@ -103,7 +103,7 @@ class avconv(devedeng.avbase.avbase):
                 return True
             else:
                 return False
-        except:
+        except (OSError, subprocess.SubprocessError):
             return False
 
     def __init__(self):
@@ -648,7 +648,7 @@ class avconv(devedeng.avbase.avbase):
                 for e in parts:
                     try:
                         v = float(e)
-                    except:
+                    except ValueError:
                         continue
                     t = t * 60.0 + v
                 t /= self.final_length
